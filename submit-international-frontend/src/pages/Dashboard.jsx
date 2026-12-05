@@ -4,7 +4,7 @@ import { useComplianceStore } from '../stores/complianceStore';
 import { useAuthStore } from '../stores/authStore';
 import { useAIInsightsStore } from '../stores/aiInsightsStore';
 import api from '../services/api';
-import complianceHero from '../assets/compliance-hero.svg';
+import Icon from '../components/Icon';
 import {
   LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer,
 } from 'recharts';
@@ -27,21 +27,21 @@ const MODULE_CONFIG = {
 const MATURITY_LABELS = ['', 'Ad-hoc', 'Reactive', 'Operationally', 'Managed', 'Optimized', 'Leading'];
 
 const FILING_PORTALS = [
-  { icon: '\u{1F1FF}\u{1F1E6}', name: 'SARS eFiling',                color: '#0066cc', url: 'https://www.sarsefiling.co.za' },
-  { icon: '\u{1F3E2}',          name: 'CIPC e-Services',              color: '#059669', url: 'https://eservices.cipc.co.za' },
-  { icon: '\u{1F6E1}',          name: 'CompEasy (COIDA)',              color: '#7c3aed', url: 'https://www.compeasy.co.za' },
-  { icon: '\u{1F477}',          name: 'UIF u-Filing',                 color: '#0891b2', url: 'https://www.ufiling.co.za' },
-  { icon: '\u{2696}',           name: 'Dept. of Employment & Labour', color: '#d97706', url: 'https://www.labour.gov.za' },
-  { icon: '\u{1F4CA}',          name: 'SANAS / B-BBEE Verification',  color: '#be185d', url: 'https://www.sanas.co.za' },
+  { icon: 'fileCheck', name: 'SARS eFiling',                color: '#0066cc', url: 'https://www.sarsefiling.co.za' },
+  { icon: 'building',  name: 'CIPC e-Services',              color: '#059669', url: 'https://eservices.cipc.co.za' },
+  { icon: 'shieldCheck', name: 'CompEasy (COIDA)',            color: '#7c3aed', url: 'https://www.compeasy.co.za' },
+  { icon: 'clipboardCheck', name: 'UIF u-Filing',             color: '#0891b2', url: 'https://www.ufiling.co.za' },
+  { icon: 'scale', name: 'Dept. of Employment & Labour', color: '#d97706', url: 'https://www.labour.gov.za' },
+  { icon: 'verified', name: 'SANAS / B-BBEE Verification', color: '#be185d', url: 'https://www.sanas.co.za' },
 ];
 
 const QUICK_NAV = [
-  { label: 'Risk Analytics',     path: '/risk',      icon: '\u{1F4C8}' },
-  { label: 'Maturity Roadmap',   path: '/roadmap',   icon: '\u{1F5FA}' },
-  { label: 'Compliance Calendar',path: '/calendar',  icon: '\u{1F4C5}' },
-  { label: 'Document Vault',     path: '/vault',     icon: '\u{1F4C1}' },
-  { label: 'Filing Workflows',   path: '/workflows', icon: '\u{1F4E4}' },
-  { label: 'Emma-i™ Chat',       path: '/chat',      icon: '\u{1F4AC}' },
+  { label: 'Risk Analytics',      path: '/risk',      icon: 'chart' },
+  { label: 'Maturity Roadmap',    path: '/roadmap',   icon: 'target' },
+  { label: 'Compliance Calendar', path: '/calendar',  icon: 'calendar' },
+  { label: 'Document Vault',      path: '/vault',     icon: 'folder' },
+  { label: 'Filing Workflows',    path: '/workflows', icon: 'fileCheck' },
+  { label: 'Emma-i™ Chat',        path: '/chat',      icon: 'sparkles' },
 ];
 
 // ── Gauge chart ───────────────────────────────────────────────────────────────
@@ -145,12 +145,20 @@ export default function Dashboard() {
     setChatLoading(false);
   }, [chatInput, chatLoading, chatMessages]);
 
-  if (loading) return <div className="dashboard-loading">Loading dashboard...</div>;
+  if (loading) {
+    return (
+      <div className="dashboard-loading">
+        <div className="dashboard-status">Loading dashboard...</div>
+      </div>
+    );
+  }
 
   if (error && !data) {
     return (
-      <div className="dashboard-loading" style={{ color: '#dc2626' }}>
-        Failed to load dashboard: {error}. Please refresh the page.
+      <div className="dashboard-loading">
+        <div className="dashboard-status dashboard-status--error">
+          Failed to load dashboard: {error}. Please refresh the page.
+        </div>
       </div>
     );
   }
@@ -204,13 +212,13 @@ export default function Dashboard() {
         <div className="alert-toasts">
           {activeAlerts.map((o, i) => (
             <div key={i} className="alert-toast">
-              <span className="alert-toast-icon">⚠</span>
+              <span className="alert-toast-icon"><Icon name="warning" size={18} /></span>
               <div className="alert-toast-content">
                 <div className="alert-toast-msg">Overdue: {o.regulationCode} — {o.name}</div>
                 <div className="alert-toast-detail">{o.daysOverdue} day{o.daysOverdue !== 1 ? 's' : ''} overdue{o.penaltyAmount ? ` · R${Number(o.penaltyAmount).toLocaleString()} potential penalty` : ''}</div>
               </div>
-              <button className="alert-toast-close"
-                onClick={() => setDismissedAlerts(prev => new Set([...prev, o.regulationCode || o.name]))}>✕</button>
+              <button className="alert-toast-close" aria-label="Dismiss alert"
+                onClick={() => setDismissedAlerts(prev => new Set([...prev, o.regulationCode || o.name]))}><Icon name="close" size={15} /></button>
             </div>
           ))}
         </div>
@@ -227,11 +235,11 @@ export default function Dashboard() {
           <p className="banner-description">Your all-in-one South African SMME compliance command center. Powered by Emma-i™ AI.</p>
         </div>
         <div className="hero-visual" aria-hidden="true">
-          <img src={complianceHero} alt="" />
+          <img src="/assets/brand/hero-team.webp" alt="" width="1672" height="941" />
         </div>
         <div className="banner-actions">
           <button className="notification-btn" onClick={() => setShowNotifications(true)}>
-            <span>{'\u{1F514}'}</span> Notifications
+            <Icon name="bell" size={16} /> Notifications
             {data?.overdue > 0 && <span className="badge">{data.overdue}</span>}
           </button>
         </div>
@@ -241,7 +249,7 @@ export default function Dashboard() {
       <div className="metrics-grid">
         <div className="metric-card">
           <div className="card-header">
-            <span className="card-icon score-icon">{'\u{1F6E1}'}</span>
+            <span className="card-icon score-icon"><Icon name="shieldCheck" /></span>
             <span className={`trend-badge ${(data?.complianceTrend ?? 0) >= 0 ? 'positive' : 'negative'}`}>
               {(data?.complianceTrend ?? 0) >= 0 ? '+' : ''}{data?.complianceTrend ?? 0}%
             </span>
@@ -253,7 +261,7 @@ export default function Dashboard() {
 
         <div className="metric-card">
           <div className="card-header">
-            <span className="card-icon pending-icon">{'\u{1F4CB}'}</span>
+            <span className="card-icon pending-icon"><Icon name="fileCheck" /></span>
             <span className={`trend-badge ${(data?.pendingTrend ?? 0) <= 0 ? 'positive' : 'negative'}`}>
               {(data?.pendingTrend ?? 0) > 0 ? '+' : ''}{data?.pendingTrend ?? 0}%
             </span>
@@ -265,7 +273,7 @@ export default function Dashboard() {
 
         <div className="metric-card urgent-card">
           <div className="card-header">
-            <span className="card-icon urgent-icon">{'\u{23F0}'}</span>
+            <span className="card-icon urgent-icon"><Icon name="clock" /></span>
             {(data?.overdue ?? 0) > 0
               ? <span className="trend-badge warning">Action Required</span>
               : <span className="trend-badge positive">On Track</span>}
@@ -277,7 +285,7 @@ export default function Dashboard() {
 
         <div className="metric-card">
           <div className="card-header">
-            <span className="card-icon vault-icon">✔</span>
+            <span className="card-icon vault-icon"><Icon name="clipboardCheck" /></span>
             <span className={`trend-badge ${(data?.upToDateTrend ?? 0) >= 0 ? 'positive' : 'negative'}`}>
               {(data?.upToDateTrend ?? 0) >= 0 ? '+' : ''}{data?.upToDateTrend ?? 0}%
             </span>
@@ -292,7 +300,7 @@ export default function Dashboard() {
       {insights.length > 0 && (
         <div className="section-card insights-card">
           <div className="section-header">
-            <h3 className="section-title">{'\u{1F9E0}'} Emma-i Smart Insights</h3>
+            <h3 className="section-title"><Icon name="sparkles" size={18} /> Emma-i Smart Insights</h3>
             <button className="link-btn" onClick={fetchInsights} disabled={insightsLoading}>
               {insightsLoading ? 'Analyzing...' : 'Refresh'}
             </button>
@@ -301,7 +309,10 @@ export default function Dashboard() {
             {insights.map((insight, i) => (
               <div key={i} className={`insight-item insight-item-${insight.type}`}>
                 <div className="insight-title">
-                  {insight.type === 'warning' ? '⚠' : insight.type === 'action' ? '→' : insight.type === 'success' ? '✓' : 'ℹ'} {insight.title}
+                  <Icon
+                    name={insight.type === 'warning' ? 'warning' : insight.type === 'action' ? 'arrowRight' : insight.type === 'success' ? 'check' : 'verified'}
+                    size={15}
+                  /> {insight.title}
                   {insight.module && <span className="insight-module">{insight.module}</span>}
                 </div>
                 <div className="insight-message">{insight.message}</div>
@@ -395,7 +406,9 @@ export default function Dashboard() {
             const lvl = i + 1;
             return (
               <div key={i} className={`maturity-step ${lvl <= maturityLevel ? 'completed' : ''} ${lvl === maturityLevel ? 'current' : ''}`}>
-                <div className="maturity-dot">{lvl <= maturityLevel ? '✔' : (lvl === maturityLevel + 1 ? '→' : '')}</div>
+                <div className="maturity-dot">
+                  {lvl <= maturityLevel ? <Icon name="check" size={15} /> : (lvl === maturityLevel + 1 ? <Icon name="arrowRight" size={14} /> : '')}
+                </div>
                 <div className="maturity-label">{label}</div>
               </div>
             );
@@ -432,7 +445,7 @@ export default function Dashboard() {
       {fineRisks.length > 0 && (
         <div className="section-card">
           <div className="section-header">
-            <h3 className="section-title">⚠ Predictive Fine Probability</h3>
+            <h3 className="section-title"><Icon name="warning" size={18} /> Predictive Fine Probability</h3>
             <button className="link-btn" onClick={() => navigate('/risk')}>Full Analysis</button>
           </div>
           <div className="fines-grid">
@@ -468,7 +481,7 @@ export default function Dashboard() {
         <div className="filing-grid">
           {FILING_PORTALS.map((f, i) => (
             <div key={i} className="filing-card">
-              <span className="filing-icon">{f.icon}</span>
+              <span className="filing-icon"><Icon name={f.icon} size={22} /></span>
               <div className="filing-name">{f.name}</div>
               <a
                 href={f.url}
@@ -490,7 +503,7 @@ export default function Dashboard() {
         <div className="quick-nav-grid">
           {QUICK_NAV.map((n, i) => (
             <button key={i} className="quick-nav-btn" onClick={() => navigate(n.path)}>
-              <span className="quick-nav-icon">{n.icon}</span>
+              <span className="quick-nav-icon"><Icon name={n.icon} size={18} /></span>
               <span>{n.label}</span>
             </button>
           ))}

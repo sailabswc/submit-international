@@ -4,42 +4,148 @@
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>SubMIT International setup</title>
+  <meta name="color-scheme" content="dark">
+  <title>Welcome to SubMIT International</title>
   <style>
-    body{font:15px Segoe UI,Arial;background:#101923;color:#eef4fa;margin:0;padding:40px}
-    main{max-width:760px;margin:auto}h1{font-size:30px}
-    section{background:#1a2938;border:1px solid #30465b;border-radius:12px;padding:22px;margin:18px 0}
-    button{background:#20a37a;color:white;border:0;border-radius:7px;padding:12px 18px;margin:5px;cursor:pointer}
-    button.secondary{background:#38516a}button:disabled{opacity:.5;cursor:wait}
-    pre{white-space:pre-wrap;background:#0b121a;padding:12px;border-radius:8px;max-height:180px;overflow:auto}
-    .muted{color:#aebdca}.notice{line-height:1.5}.launch{font-size:17px;padding:15px 24px}
-    #launchStatus{min-height:22px}
+    :root{font:15px/1.55 "Segoe UI",Arial,sans-serif;color:#e9f1fb;background:#0b1420;font-synthesis:none;text-rendering:optimizeLegibility}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:#0b1420}
+    main{width:min(920px,100%);margin:0 auto;padding:40px 32px 28px}
+    .brand{display:flex;align-items:center;gap:12px;margin-bottom:32px}
+    .brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#1e9e7b;font-size:21px;font-weight:800;color:#062219;box-shadow:0 8px 18px #0003}
+    .brand-name{font-weight:700;letter-spacing:.01em}.brand-caption{color:#91a4b9;font-size:12px}
+    h1{font-size:32px;line-height:1.15;margin:0 0 10px;letter-spacing:-.03em}
+    h2{font-size:20px;margin:0 0 8px}
+    h3{font-size:15px;margin:0 0 5px}
+    p{margin:0 0 12px;color:#afbed0}
+    .intro{max-width:680px;margin-bottom:26px}
+    .stepper{display:flex;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+    .stepper li{display:flex;align-items:center;gap:8px;flex:1;min-width:0;color:#768ba2;font-size:12px}
+    .stepper li:after{content:"";height:1px;flex:1;background:#263a4d;margin-left:4px}
+    .stepper li:last-child:after{display:none}
+    .step-number{display:grid;place-items:center;flex:none;width:26px;height:26px;border:1px solid #34495d;border-radius:50%;font-weight:700}
+    .stepper li[aria-current="step"]{color:#e9f1fb}
+    .stepper li[aria-current="step"] .step-number{background:#1b9b76;border-color:#1b9b76;color:#062219}
+    .stepper li.complete .step-number{border-color:#1b9b76;color:#5ee0ae}
+    .card{min-height:310px;padding:28px;border:1px solid #263a4d;border-radius:18px;background:linear-gradient(145deg,#142334,#101c2a);box-shadow:0 24px 70px #0004}
+    .step-panel[hidden]{display:none}
+    .eyebrow{color:#61d5ae;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:7px}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+    .feature{padding:16px;border:1px solid #2a4054;border-radius:12px;background:#102030}
+    .feature-icon{font-size:21px;margin-bottom:8px}
+    .feature p{font-size:13px;margin:0}
+    .notice{padding:14px 16px;border:1px solid #77622f;border-radius:10px;background:#372d1d;color:#f5ddb0}
+    .notice strong{display:block;color:#ffdf9a;margin-bottom:3px}
+    .notice p{margin:0;color:#e7d4ad;font-size:13px}
+    .privacy-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+    .privacy-item{padding:15px;border:1px solid #2a4054;border-radius:12px;background:#102030}
+    .privacy-item p{font-size:13px;margin:0}
+    .ai-status{padding:13px 15px;border-radius:10px;background:#102030;border:1px solid #2a4054;margin:16px 0}
+    .actions{display:flex;align-items:center;gap:10px;margin-top:24px}
+    .actions .spacer{flex:1}
+    button{font:600 14px "Segoe UI",Arial,sans-serif;color:#edf6ff;background:#1a3043;border:1px solid #3b566d;border-radius:9px;padding:11px 16px;cursor:pointer;transition:background .16s ease,transform .16s ease}
+    button:hover:not(:disabled){background:#25445b;transform:translateY(-1px)}
+    button:focus-visible{outline:3px solid #5ccfac;outline-offset:2px}
+    button:disabled{opacity:.55;cursor:not-allowed}
+    button.primary{background:#22a87d;color:#062219;border-color:#22a87d}
+    button.primary:hover:not(:disabled){background:#42c99e}
+    button.quiet{background:transparent;border-color:transparent;color:#a8b8cb}
+    button.small{padding:8px 11px;font-size:13px}
+    .helper{font-size:13px;color:#90a4b9}
+    .taskbar-guide{padding:13px 15px;background:#102030;border:1px solid #2a4054;border-radius:10px}
+    .taskbar-guide p{font-size:13px;margin:0}
+    .log{white-space:pre-wrap;background:#08111b;border-radius:8px;padding:11px;max-height:120px;overflow:auto;color:#a8c4d2;font-size:12px}
+    #launchStatus{min-height:23px;margin-top:12px}
+    footer{margin-top:18px;color:#73869b;font-size:12px}
+    @media(max-width:680px){main{padding:26px 18px}.feature-grid,.privacy-grid{grid-template-columns:1fr}.card{padding:20px}.stepper li{font-size:0}.stepper li .step-number{font-size:12px}.stepper li:after{margin-left:0}h1{font-size:27px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
 <body>
 <main>
-  <h1>SubMIT International</h1>
-  <p class="muted">First-run setup · Local-first · AI is optional. Your application can run without Ollama.</p>
-  <section>
-    <h2>1. Local AI assistant (optional)</h2>
-    <p id="status">Checking local Ollama service…</p>
-    <button id="check">Check again</button>
-    <button class="secondary" id="install">Install / open official Ollama download</button>
+  <header class="brand">
+    <span class="brand-mark" aria-hidden="true">S</span>
+    <div><div class="brand-name">SubMIT International</div><div class="brand-caption">COMPLIANCE WORKSPACE</div></div>
+  </header>
+
+  <div class="intro">
+    <p class="eyebrow">Getting started</p>
+    <h1>Welcome to a clearer compliance workflow.</h1>
+    <p>Take a moment to learn what this build can do, review how local services work, and choose whether to enable optional AI before opening the application.</p>
+  </div>
+
+  <ol class="stepper" aria-label="Setup progress">
+    <li aria-current="step"><span class="step-number">1</span><span>Welcome</span></li>
+    <li><span class="step-number">2</span><span>Your data</span></li>
+    <li><span class="step-number">3</span><span>Optional AI</span></li>
+    <li><span class="step-number">4</span><span>Launch</span></li>
+  </ol>
+
+  <section class="card">
+    <div class="step-panel" data-step="0">
+      <p class="eyebrow">Your workspace</p>
+      <h2>One place to explore your compliance operations</h2>
+      <p>SubMIT brings key workflows into a single desktop experience. You can continue without an AI service; the core application does not require Ollama.</p>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon" aria-hidden="true">▦</div><h3>Compliance overview</h3><p>Review dashboard areas, jurisdiction information, and workflow navigation.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">▤</div><h3>Document workspace</h3><p>Explore the vault interface. Durable document storage is not enabled in this demo build.</p></article>
+        <article class="feature"><div class="feature-icon" aria-hidden="true">✦</div><h3>Optional local AI</h3><p>Connect an Ollama model for local assistant features. No cloud AI fallback is enabled.</p></article>
+      </div>
+    </div>
+
+    <div class="step-panel" data-step="1" hidden>
+      <p class="eyebrow">Before you continue</p>
+      <h2>Know where your data goes</h2>
+      <div class="notice" role="note">
+        <strong>Demo build: do not enter real customer or confidential information.</strong>
+        <p>This desktop package currently uses a demo profile. Registration and uploaded vault documents are not yet persisted to a production database or protected document store.</p>
+      </div>
+      <div class="privacy-grid">
+        <article class="privacy-item"><h3>Application service</h3><p>The local backend runs on this computer and serves the desktop interface over a loopback address.</p></article>
+        <article class="privacy-item"><h3>Accounts and files</h3><p>Durable multi-user accounts, access controls, and secure file retention need a configured production data service; this demo does not provide them.</p></article>
+        <article class="privacy-item"><h3>AI processing</h3><p>Local Ollama requests stay on this computer. Do not send sensitive records to an AI model unless your organization has approved that processing.</p></article>
+        <article class="privacy-item"><h3>Legal accuracy</h3><p>AI output is assistive, can be incorrect or out of date, and is not legal advice or proof of compliance.</p></article>
+      </div>
+    </div>
+
+    <div class="step-panel" data-step="2" hidden>
+      <p class="eyebrow">Optional service</p>
+      <h2>Set up local AI, or skip it for now</h2>
+      <p>Emma-i can use Ollama running locally. You choose whether to install Ollama and download the starter model. Nothing is installed or downloaded automatically.</p>
+      <div class="ai-status"><strong id="status" role="status">Checking Ollama…</strong><p class="helper" id="aiHelp">Ollama is optional. SubMIT can open without it.</p></div>
+      <div class="actions" style="margin-top:0">
+        <button id="check" class="small">Check again</button>
+        <button id="install" class="small">Open official Ollama download</button>
+        <button id="pull" class="small" disabled>Download starter model</button>
+        <button id="cancel" class="small quiet">Cancel download</button>
+      </div>
+      <pre id="log" class="log" aria-live="polite">No model download started.</pre>
+    </div>
+
+    <div class="step-panel" data-step="3" hidden>
+      <p class="eyebrow">Ready when you are</p>
+      <h2>Start the local application</h2>
+      <p>SubMIT starts its local service only when you choose to launch. You can return to this setup screen later to review the guidance.</p>
+      <button id="launch" class="primary">Start SubMIT International</button>
+      <p id="launchStatus" class="helper" role="status" aria-live="polite"></p>
+      <div id="readyPanel" hidden>
+        <div class="taskbar-guide">
+          <h3>Keep SubMIT close at hand</h3>
+          <p>To pin it, right-click the running SubMIT icon on the Windows taskbar and choose <strong>Pin to taskbar</strong>. Windows asks you to approve this; the installer will not change your taskbar automatically.</p>
+        </div>
+        <div class="actions"><span class="spacer"></span><button id="openApp" class="primary">Open the application</button></div>
+      </div>
+    </div>
+
+    <nav class="actions" aria-label="Setup navigation">
+      <button id="back" class="quiet" disabled>Back</button>
+      <span class="spacer"></span>
+      <span id="stepStatus" class="helper" aria-live="polite">Step 1 of 4</span>
+      <button id="next" class="primary">Continue</button>
+    </nav>
   </section>
-  <section>
-    <h2>2. Emma-i starter model (optional)</h2>
-    <p>Model: <b>qwen2.5:1.5b</b>. A compact general-purpose assistant model; it is not a legal authority. Downloading requires an internet connection and disk space.</p>
-    <button id="pull">Download model</button>
-    <button class="secondary" id="cancel">Cancel download</button>
-    <pre id="log">Waiting for setup…</pre>
-  </section>
-  <section>
-    <h2>3. Open SubMIT</h2>
-    <p class="notice">The local application service will start on this PC. You can continue without AI and configure Ollama later. This build uses demo-mode data when no database is configured; it does not yet provide persistent company records.</p>
-    <button class="launch" id="launch">Continue to SubMIT International</button>
-    <p id="launchStatus" class="muted" role="status"></p>
-  </section>
-  <p class="muted">Cloud AI is never enabled automatically. Cloud services require explicit setup and may incur usage charges. SubMIT does not uninstall Ollama or delete your local models.</p>
+
+  <footer>Install shortcuts are selected in the Windows installer. Your Start menu shortcut opens the installed application directly.</footer>
 </main>
 <script src="setup.js"></script>
 </body>

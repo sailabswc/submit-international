@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { PieChart, Pie, Cell, ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'recharts';
 import { useAIInsightsStore } from '../stores/aiInsightsStore';
 import { useComplianceStore } from '../stores/complianceStore';
+import Icon from '../components/Icon';
 import './PageStyles.css';
 
 // Statutory penalty descriptions per module — these are fixed SA regulations, not user-specific figures.
@@ -75,20 +76,20 @@ export default function RiskAnalytics() {
   return (
     <div className="page-container">
       <div className="page-header">
-        <h1>📊 Risk Analytics</h1>
+        <h1><Icon name="chart" size={24} /> Risk Analytics</h1>
         <p>Compliance risk assessment derived from your real-time compliance data</p>
       </div>
 
       {/* AI Risk Analysis */}
-      <div className="section-card" style={{ borderLeft: '4px solid #6366f1', marginBottom: '24px' }}>
+      <div className="section-card ai-guidance-card">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-          <h3 style={{ margin: 0, fontSize: '1.05rem' }}>🧠 Emma-i Risk Intelligence</h3>
+          <h3 style={{ margin: 0, fontSize: '1.05rem' }}><Icon name="sparkles" size={18} /> Emma-i Risk Intelligence</h3>
           <button
             onClick={fetchRiskAnalysis}
             disabled={riskLoading}
-            style={{ padding: '6px 14px', border: '1px solid #d1d5db', borderRadius: '6px', background: '#fff', cursor: 'pointer', fontSize: '0.82rem' }}
+            className="btn-secondary"
           >
-            {riskLoading ? 'Analyzing…' : 'Re-analyze'}
+            <Icon name="refresh" size={14} /> {riskLoading ? 'Analyzing…' : 'Re-analyze'}
           </button>
         </div>
         {riskLoading && <div style={{ textAlign: 'center', padding: '16px', color: '#64748b' }}>Emma-i is analyzing your risk profile…</div>}
@@ -210,7 +211,7 @@ export default function RiskAnalytics() {
                     <span className="risk-module">{r.label}</span>
                     <span>
                       <div className="risk-bar-bg">
-                        <div className="risk-bar-fill" style={{ width: `${r.risk}%`, background: RISK_COLORS[r.status] }} />
+                        <div className="risk-bar-fill" style={{ transform: `scaleX(${r.risk / 100})`, background: RISK_COLORS[r.status] }} />
                       </div>
                       <small>{r.risk}% risk</small>
                     </span>

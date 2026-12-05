@@ -41,15 +41,15 @@ describe('useComplianceStore', () => {
       expect(useComplianceStore.getState().loading).toBe(false);
     });
 
-    it('should use fallback data on API failure', async () => {
+    it('should expose API failures instead of substituting dashboard data', async () => {
       const { default: api } = await import('../services/api');
       api.get.mockRejectedValue(new Error('Network Error'));
 
       await useComplianceStore.getState().fetchDashboardData();
 
       const state = useComplianceStore.getState();
-      expect(state.dashboardData).toBeDefined();
-      expect(state.dashboardData.complianceScore).toBe(87);
+      expect(state.dashboardData).toBeNull();
+      expect(state.error).toBe('Network Error');
       expect(state.loading).toBe(false);
     });
   });

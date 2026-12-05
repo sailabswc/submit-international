@@ -2,12 +2,13 @@ import { NavLink } from 'react-router-dom';
 import './Sidebar.css';
 import { useAuthStore } from '../../stores/authStore';
 import { getNavigationText } from '../../i18n/africaLocales';
+import Icon from '../Icon';
 
 const NAVIGATION_ITEMS = [
-  { path: '/', label: 'Dashboard', icon: '\u{1F4CA}' },
+  { path: '/', label: 'Dashboard', icon: 'dashboard' },
   {
     label: 'Compliance',
-    icon: '\u{2713}',
+    icon: 'shieldCheck',
     submenu: [
       { path: '/compliance/cipc', label: 'CIPC' },
       { path: '/compliance/sars', label: 'SARS Tax' },
@@ -21,18 +22,18 @@ const NAVIGATION_ITEMS = [
       { path: '/compliance/tax-engine', label: 'Tax Engine' },
     ],
   },
-  { path: '/africa-expansion', label: 'Africa Expansion', icon: '\u{1F30D}' },
-  { path: '/calendar', label: 'Calendar', icon: '\u{1F4C5}' },
-  { path: '/filing-workflows', label: 'Filing Workflows', icon: '\u{1F4DD}' },
-  { path: '/risk-analytics', label: 'Risk Analytics', icon: '\u{1F4C8}' },
-  { path: '/maturity-roadmap', label: 'Maturity Roadmap', icon: '\u{1F3AF}' },
-  { path: '/audit', label: 'Audit Report', icon: '\u{1F4CB}' },
-  { path: '/industry-intel', label: 'Industry Intel', icon: '\u{1F3ED}' },
-  { path: '/vault', label: 'Vault', icon: '\u{1F512}' },
-  { path: '/integrations', label: 'Integrations', icon: '\u{1F50C}' },
-  { path: '/whatsapp-alerts', label: 'WhatsApp Alerts', icon: '\u{1F4F1}' },
-  { path: '/emma-i', label: 'Emma-i\u{2122} Chat', icon: '\u{1F916}' },
-  { path: '/settings', label: 'Settings', icon: '\u{2699}' },
+  { path: '/africa-expansion', label: 'Africa Expansion', icon: 'globe' },
+  { path: '/calendar', label: 'Calendar', icon: 'calendar' },
+  { path: '/filing-workflows', label: 'Filing Workflows', icon: 'fileCheck' },
+  { path: '/risk-analytics', label: 'Risk Analytics', icon: 'chart' },
+  { path: '/maturity-roadmap', label: 'Maturity Roadmap', icon: 'target' },
+  { path: '/audit', label: 'Audit Report', icon: 'clipboardCheck' },
+  { path: '/industry-intel', label: 'Industry Intel', icon: 'building' },
+  { path: '/vault', label: 'Vault', icon: 'lock' },
+  { path: '/integrations', label: 'Integrations', icon: 'plug' },
+  { path: '/whatsapp-alerts', label: 'WhatsApp Alerts', icon: 'smartphone' },
+  { path: '/emma-i', label: 'Emma-i\u{2122} Chat', icon: 'sparkles' },
+  { path: '/settings', label: 'Settings', icon: 'settings' },
 ];
 
 export default function Sidebar({ isOpen, onClose }) {
@@ -43,11 +44,11 @@ export default function Sidebar({ isOpen, onClose }) {
     <aside className={`sidebar ${isOpen ? 'open' : 'closed'}`}>
       <div className="sidebar-header">
         <div className="logo">
-          <span className="logo-icon">🏢</span>
+          <span className="logo-icon"><Icon name="brand" size={22} strokeWidth={2} /></span>
           <span className="logo-text">SubMIT™ International</span>
         </div>
-        <button className="close-btn" onClick={onClose} aria-label="Close sidebar">
-          ✕
+        <button type="button" className="close-btn" onClick={onClose} aria-label="Close sidebar">
+          <Icon name="close" />
         </button>
       </div>
 
@@ -56,7 +57,10 @@ export default function Sidebar({ isOpen, onClose }) {
           <div key={item.label} className="nav-item-group">
             {item.submenu ? (
               <>
-                <div className="nav-label">{item.icon} {navText.compliance}</div>
+                <div className="nav-label nav-group-title">
+                  <Icon name={item.icon} size={15} />
+                  <span>{navText.compliance}</span>
+                </div>
                 <div className="submenu">
                   {item.submenu.map((sub) => (
                     <NavLink
@@ -77,7 +81,7 @@ export default function Sidebar({ isOpen, onClose }) {
                 className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}
                 onClick={() => onClose()}
               >
-                <span className="nav-icon" aria-hidden="true">{item.icon}</span>
+                <span className="nav-icon"><Icon name={item.icon} size={16} /></span>
                 <span className="nav-label">{translatedLabels[item.path] || item.label}</span>
               </NavLink>
             )}

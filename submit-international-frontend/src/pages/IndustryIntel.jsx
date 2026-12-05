@@ -1,3 +1,4 @@
+import Icon from '../components/Icon';
 import './PageStyles.css';
 
 const SECTOR_UPDATES = [
@@ -49,27 +50,29 @@ const SECTOR_COMPLIANCE = [
 ];
 
 const SEVERITY_MAP = {
-  critical: { color: '#e74c3c', icon: '🔴' },
-  important: { color: '#f39c12', icon: '🟠' },
-  moderate: { color: '#3498db', icon: '🔵' },
-  info: { color: '#2ecc71', icon: '🟢' },
+  critical: { color: '#b42318', icon: 'warning' },
+  important: { color: '#a15c07', icon: 'clock' },
+  moderate: { color: '#1769aa', icon: 'globe' },
+  info: { color: '#16794b', icon: 'verified' },
 };
 
 export default function IndustryIntel() {
   return (
     <div className="page-container">
-      <div className="page-header">
-        <h1>{'\u{1F3ED}'} Industry Intelligence</h1>
+      <div className="page-header page-header--industry">
+        <h1><Icon name="building" size={24} /> Industry Intelligence</h1>
         <p>Sector-specific regulatory updates and compliance insights for South African businesses</p>
       </div>
 
       <div className="intel-alerts">
-        <h2>{'\u{1F4E2}'} Latest Regulatory Updates</h2>
+        <h2><Icon name="bell" size={19} /> Latest Regulatory Updates</h2>
         {SECTOR_UPDATES.map((update, i) => (
           <div key={i} className={`intel-card ${update.severity}`}>
             <div className="intel-card-header">
               <div className="intel-severity">
-                <span>{SEVERITY_MAP[update.severity].icon}</span>
+                <span className="intel-severity-icon" style={{ color: SEVERITY_MAP[update.severity].color }}>
+                  <Icon name={SEVERITY_MAP[update.severity].icon} size={16} />
+                </span>
                 <span className="intel-date">{update.date}</span>
               </div>
               <span className="intel-sector-badge">{update.sector}</span>
@@ -77,14 +80,14 @@ export default function IndustryIntel() {
             <h3>{update.title}</h3>
             <p className="intel-summary">{update.summary}</p>
             <div className="intel-impact">
-              <strong>{'\u{1F4A1}'} Impact:</strong> {update.impact}
+              <strong><Icon name="sparkles" size={14} /> Impact:</strong> {update.impact}
             </div>
           </div>
         ))}
       </div>
 
       <div className="section-card">
-        <h2>{'\u{1F4CA}'} Sector Compliance Benchmarks</h2>
+        <h2><Icon name="chart" size={19} /> Sector Compliance Benchmarks</h2>
         <p>How your industry peers compare in compliance performance</p>
         <div className="sector-benchmarks">
           {SECTOR_COMPLIANCE.map((sector, i) => (
@@ -98,7 +101,7 @@ export default function IndustryIntel() {
                   <div
                     className="benchmark-fill"
                     style={{
-                      width: `${sector.score}%`,
+                      transform: `scaleX(${sector.score / 100})`,
                       background: sector.score >= 80 ? '#2ecc71' : sector.score >= 60 ? '#f39c12' : '#e74c3c',
                     }}
                   />
@@ -111,18 +114,18 @@ export default function IndustryIntel() {
       </div>
 
       <div className="section-card">
-        <h2>{'\u{1F4DA}'} Compliance Resources</h2>
+        <h2><Icon name="book" size={19} /> Compliance Resources</h2>
         <div className="resources-grid">
           {[
-            { title: 'SARS SMME Guide', desc: 'Complete tax guide for small businesses', icon: '📋' },
-            { title: 'Labour Law Handbook', desc: 'Employment regulations summary', icon: '📖' },
-            { title: 'B-BBEE Calculator', desc: 'Calculate your B-BBEE level', icon: '🧮' },
-            { title: 'POPIA Toolkit', desc: 'Data protection compliance checklist', icon: '🔐' },
-            { title: 'OHS Templates', desc: 'Health & safety document templates', icon: '⛑️' },
-            { title: 'CIPC Filing Guide', desc: 'Step-by-step annual return guide', icon: '🏢' },
+            { title: 'SARS SMME Guide', desc: 'Complete tax guide for small businesses', icon: 'fileCheck' },
+            { title: 'Labour Law Handbook', desc: 'Employment regulations summary', icon: 'book' },
+            { title: 'B-BBEE Calculator', desc: 'Calculate your B-BBEE level', icon: 'calculator' },
+            { title: 'POPIA Toolkit', desc: 'Data protection compliance checklist', icon: 'lock' },
+            { title: 'OHS Templates', desc: 'Health & safety document templates', icon: 'shieldCheck' },
+            { title: 'CIPC Filing Guide', desc: 'Step-by-step annual return guide', icon: 'building' },
           ].map((res, i) => (
             <button key={i} className="resource-card">
-              <span className="resource-icon">{res.icon}</span>
+              <span className="resource-icon"><Icon name={res.icon} size={22} /></span>
               <h4>{res.title}</h4>
               <p>{res.desc}</p>
             </button>

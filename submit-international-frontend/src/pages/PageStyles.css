@@ -39,8 +39,8 @@
 .metric-card h3 { font-size: 0.85rem; color: #64748b; margin: 0 0 8px; font-weight: 500; }
 .metric-value { font-size: 1.75rem; font-weight: 700; color: #0f172a; }
 .metric-sub { font-size: 0.8rem; color: #94a3b8; margin-top: 4px; }
-.metric-card.risk-high { border-left: 4px solid #e74c3c; }
-.metric-card.accent-green { border-left: 4px solid #2ecc71; }
+.metric-card.risk-high { border-color: #efcfcb; background: #fff8f7; }
+.metric-card.accent-green { border-color: #cfe4d8; background: #f6fbf8; }
 
 /* ─── Section Cards ─── */
 .section-card {
@@ -50,6 +50,8 @@
   border: 1px solid #e2e8f0;
   margin-bottom: 20px;
 }
+.ai-guidance-card { margin-bottom: 24px; }
+.ai-guidance-card h3 { display: flex; align-items: center; gap: 9px; color: #17364b; }
 .section-card h2, .section-card h3 {
   margin: 0 0 16px;
   color: #0f172a;
@@ -115,7 +117,7 @@
   font-size: 0.85rem;
   font-weight: 500;
   color: #64748b;
-  transition: all 0.2s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;
 }
 .filter-btn.active {
   background: #2563eb;
@@ -203,8 +205,8 @@
   transition: box-shadow 0.15s;
 }
 .event-card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-.event-card.overdue { border-left: 4px solid #e74c3c; }
-.event-card.upcoming { border-left: 4px solid #f39c12; }
+.event-card.overdue { border-color: #e8c9c5; background: #fff9f8; }
+.event-card.upcoming { border-color: #eadbb8; background: #fffdf7; }
 .event-color-bar { width: 4px; border-radius: 4px; flex-shrink: 0; }
 .event-details h4 { margin: 0 0 4px; font-size: 0.95rem; }
 .event-details p { margin: 0 0 6px; color: #64748b; font-size: 0.82rem; }
@@ -214,10 +216,10 @@
   display: flex; align-items: center; gap: 16px;
   padding: 14px 16px; border: 1px solid #e2e8f0; border-radius: 8px; margin-bottom: 8px; background: #fff;
 }
-.event-list-item.overdue { border-left: 4px solid #e74c3c; background: #fef2f2; }
+.event-list-item.overdue { border-color: #e8c9c5; background: #fff7f5; }
 .event-date-badge {
   min-width: 60px; text-align: center; font-weight: 700; font-size: 0.85rem;
-  border-left: 3px solid #ccc; padding-left: 8px; color: #334155;
+  border: 1px solid #dbe3e8; border-radius: 8px; padding: 7px 8px; color: #334155;
 }
 .event-info { flex: 1; }
 .event-info strong { display: block; font-size: 0.9rem; }
@@ -388,7 +390,7 @@
 .risk-table-row:hover { background: #f8fafc; }
 .risk-module { font-weight: 600; color: #0f172a; }
 .risk-bar-bg { height: 8px; background: #f1f5f9; border-radius: 4px; margin-bottom: 4px; }
-.risk-bar-fill { height: 100%; border-radius: 4px; transition: width 0.5s; }
+.risk-bar-fill { width: 100%; height: 100%; border-radius: 4px; transform-origin: left center; transition: transform 0.5s; }
 .risk-penalty { font-weight: 600; color: #0f172a; }
 .risk-detail { font-size: 0.82rem; color: #64748b; }
 
@@ -411,7 +413,7 @@
 .maturity-current p { margin: 4px 0 0; color: #94a3b8; }
 .maturity-progress-bar span { font-size: 0.85rem; color: #94a3b8; margin-top: 6px; display: block; }
 .progress-track { height: 10px; background: rgba(255,255,255,0.15); border-radius: 5px; overflow: hidden; }
-.progress-fill { height: 100%; background: #2563eb; border-radius: 5px; transition: width 0.5s; }
+.progress-fill { width: 100%; height: 100%; background: #2563eb; border-radius: 5px; transform-origin: left center; transition: transform 0.5s; }
 
 .roadmap-timeline { position: relative; }
 .roadmap-level {
@@ -487,9 +489,9 @@
 .workflow-card {
   background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden;
 }
-.workflow-card.overdue { border-left: 4px solid #e74c3c; }
-.workflow-card.upcoming { border-left: 4px solid #f39c12; }
-.workflow-card.future { border-left: 4px solid #3498db; }
+.workflow-card.overdue { border-color: #e8c9c5; background: #fffdfc; }
+.workflow-card.upcoming { border-color: #eadbb8; background: #fffefb; }
+.workflow-card.future { border-color: #d3e1e9; background: #fcfdfe; }
 
 .workflow-header {
   display: flex; justify-content: space-between; align-items: center;
@@ -705,12 +707,13 @@
   padding: 20px; margin-bottom: 12px; transition: box-shadow 0.15s;
 }
 .intel-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.intel-card.critical { border-left: 4px solid #e74c3c; }
-.intel-card.important { border-left: 4px solid #f39c12; }
-.intel-card.moderate { border-left: 4px solid #3498db; }
-.intel-card.info { border-left: 4px solid #2ecc71; }
+.intel-card.critical { border-color: #e9cbc7; background: #fffafa; }
+.intel-card.important { border-color: #ecdfc3; background: #fffdf8; }
+.intel-card.moderate { border-color: #d5e2e9; background: #fbfdfe; }
+.intel-card.info { border-color: #d2e6db; background: #fbfefc; }
 .intel-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
 .intel-severity { display: flex; align-items: center; gap: 8px; }
+.intel-severity-icon { display: inline-flex; flex: 0 0 auto; }
 .intel-date { font-size: 0.82rem; color: #64748b; }
 .intel-sector-badge { padding: 3px 10px; background: #f1f5f9; border-radius: 12px; font-size: 0.75rem; color: #475569; }
 .intel-card h3 { margin: 0 0 8px; font-size: 1rem; }
@@ -730,7 +733,7 @@
 .benchmark-info small { color: #64748b; font-size: 0.78rem; }
 .benchmark-bar-container { flex: 1; display: flex; align-items: center; gap: 12px; }
 .benchmark-bar { flex: 1; height: 10px; background: #f1f5f9; border-radius: 5px; }
-.benchmark-fill { height: 100%; border-radius: 5px; transition: width 0.5s; }
+.benchmark-fill { width: 100%; height: 100%; border-radius: 5px; transform-origin: left center; transition: transform 0.5s; }
 .benchmark-score { font-weight: 700; font-size: 0.9rem; min-width: 40px; }
 
 .resources-grid {
@@ -738,10 +741,10 @@
 }
 .resource-card {
   background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px;
-  padding: 16px; cursor: pointer; text-align: center; transition: all 0.15s;
+  padding: 16px; cursor: pointer; text-align: center; transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.15s;
 }
 .resource-card:hover { background: #eff6ff; border-color: #2563eb; }
-.resource-icon { font-size: 1.8rem; display: block; margin-bottom: 8px; }
+.resource-icon { width: 42px; height: 42px; display: grid; place-items: center; margin: 0 auto 10px; color: #075b81; background: #eaf3f7; border-radius: 12px; }
 .resource-card h4 { margin: 0 0 4px; font-size: 0.9rem; }
 .resource-card p { margin: 0; font-size: 0.78rem; color: #64748b; }
 
@@ -762,7 +765,7 @@
 .clear-chat-btn {
   margin: 12px 16px; padding: 8px;
   background: none; border: 1px solid #e2e8f0; border-radius: 8px;
-  color: #64748b; font-size: 0.82rem; cursor: pointer; transition: all 0.15s;
+  color: #64748b; font-size: 0.82rem; cursor: pointer; transition: background-color 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
 }
 .clear-chat-btn:hover { background: #fee2e2; border-color: #fca5a5; color: #dc2626; }
 

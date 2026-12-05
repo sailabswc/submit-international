@@ -27,10 +27,19 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="login-container">
-      <div className="login-card">
+    <main className="login-container">
+      <div className="login-showcase">
+        <img
+          src="/assets/brand/hero-modern-compliance.png"
+          alt="SubMIT International promotional artwork showing a team reviewing a compliance dashboard."
+          width="1672"
+          height="941"
+          fetchPriority="high"
+        />
+      </div>
+      <section className="login-card" aria-labelledby="login-title">
         <div className="login-header">
-          <h1>SubMIT™ International</h1>
+          <h1 id="login-title">SubMIT™ International</h1>
           <p>SA-iLabs™ Compliance &amp; Regulatory Intelligence</p>
         </div>
         <div style={{ margin: '0 0 22px', padding: '14px 16px', borderRadius: 10, background: '#eff6ff', border: '1px solid #bfdbfe', color: '#1e3a8a' }}>
@@ -53,7 +62,7 @@ export default function LoginPage() {
         <div className="login-footer">
           <p className="compliance-note">Emma-i™ AI Engine · International compliance workspace</p>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 }
