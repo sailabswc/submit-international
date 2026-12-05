@@ -54,7 +54,7 @@ The `feature/electron-ollama-wizard` branch now includes the first end-to-end de
 - Electron main/preload process with context isolation, sandboxing and a restricted setup IPC bridge.
 - First-run screen checks the local Ollama API, opens the official Ollama Windows download page, and can pull `qwen2.5:1.5b` with progress and cancellation. AI setup is optional; the user can continue without Ollama.
 - Selecting **Continue to SubMIT International** starts the Express backend as a child process using Electron's bundled Node runtime, waits for its health endpoint, and opens the React application and its local API on `127.0.0.1:5100` (separate from the existing CMD development server on port 5000).
-- The desktop build packages backend production dependencies and the built frontend. The NSIS installer preserves Ollama and its model directory on uninstall.
+- The desktop build packages backend production dependencies and the built frontend outside the ASAR archive so Windows can launch the service with a real working directory. The NSIS installer preserves Ollama and its model directory on uninstall.
 - Backend AI endpoints call local Ollama at `127.0.0.1:11434` and return explicit unavailable/model-missing errors rather than fake success.
 - A Windows GitHub Actions workflow builds the x64 NSIS installer and publishes it as a workflow artifact. The installer is not yet signed.
 
