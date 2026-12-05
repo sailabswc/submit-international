@@ -1,7 +1,25 @@
 import { Router } from 'express';
 import { generateLocal, ollamaStatus, safeText } from '../services/ollama.js';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const router = Router();
+const dataDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../data/compliance');
+async function jurisdictionContext(req) {
+  const code = String(req.body?.countryCode || 'ZA').toUpperCase();
+  const locale = safeText(req.body?.locale, 'en-ZA');
+  if (!/^[A-Z]{2}$/.test(code)) return 'Jurisdiction: unspecified. Ask the user to select a country before giving country-specific guidance.';
+  if (code === 'ZA') return `Active jurisdiction: South Africa (ZA). Respond in locale ${locale}. Use only South African context.`;
+  let profile = null;
+  for (const batch of ['001','002','003']) {
+    try {
+      const data = JSON.parse(await readFile(path.join(dataDir, `africa-batch-${batch}.json`), 'utf8'));
+      profile = data.countries?.find((item) => item.code === code) || profile;
+    } catch { /* optional batch not installed */ }
+  }
+  return `ACTIVE JURISDICTION: ${code}. RESPONSE LOCALE: ${locale}. Never import South African or another country's law. ${profile ? `A research-only draft profile is supplied below; it is NOT legally verified. Do not treat rates, thresholds, deadlines, penalties or legal status as authoritative. If a value conflicts, is null, lacks an official source, or lacks effective-date confirmation, say it is unverified and do not calculate from it. Ask for official source material or recommend local counsel.\nDRAFT PROFILE: ${JSON.stringify(profile).slice(0,14000)}` : 'No country compliance profile is available. Do not invent country-specific laws, rates, deadlines, filing rules or penalties; provide only general administrative guidance and clearly state the limitation.'}`;
+}
 
 router.get('/health', async (req, res) => {
   const status = await ollamaStatus();
@@ -32,6 +50,7 @@ router.get('/providers', async (req, res) => {
 router.post('/chat', async (req, res) => {
   try {
     const messages = Array.isArray(req.body?.messages) ? req.body.messages : [];
+    const jurisdiction = await jurisdictionContext(req);
     const history = messages.slice(-12).map((item) => ({
       role: item?.role === 'assistant' ? 'assistant' : 'user',
       content: safeText(item?.content),
@@ -39,7 +58,7 @@ router.post('/chat', async (req, res) => {
     if (!history.length) {
       return res.status(400).json({ status: 'error', message: 'Enter a message to start a conversation.' });
     }
-    const prompt = history.map((item) => `${item.role === 'assistant' ? 'Emma-i' : 'User'}: ${item.content}`).join('\n\n');
+    const prompt = `${jurisdiction}\n\nSafety: This is informational assistance, not legal advice. Cite only sources explicitly present in supplied material; never fabricate citations. If source support is missing, say so.\n\n` + history.map((item) => `${item.role === 'assistant' ? 'Emma-i' : 'User'}: ${item.content}`).join('\n\n');
     const result = await generateLocal(prompt);
     res.json({ status: 'success', provider: 'Ollama (Local)', message: result.text, model: result.model });
   } catch (error) {
@@ -49,7 +68,8 @@ router.post('/chat', async (req, res) => {
 
 async function run(req, res, prompt, outputKey) {
   try {
-    const result = await generateLocal(prompt);
+    const jurisdiction = await jurisdictionContext(req);
+    const result = await generateLocal(`${jurisdiction}\n\n${prompt}`);
     const value = outputKey === 'insights'
       ? [{ title: 'Emma-i recommendations', description: result.text, priority: 'info' }]
       : result.text;

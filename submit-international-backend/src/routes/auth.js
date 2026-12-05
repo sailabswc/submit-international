@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { login, register, refreshToken, logout, getCurrentUser } from '../controllers/authController.js';
+import { login, register, refreshToken, logout, getCurrentUser, updatePreferences } from '../controllers/authController.js';
 import { requireAuth } from '../middleware/auth.js';
 
 const router = Router();
@@ -13,6 +13,8 @@ const demoUser = {
   companyName: 'SA-iLabs',
   role: 'admin',
   companyId: 'local-demo-company',
+  preferredCountryCode: 'ZA',
+  preferredLocale: 'en-ZA',
 };
 
 router.post('/login', (req, res, next) => {
@@ -24,6 +26,7 @@ router.post('/register', (req, res, next) => demoMode
   : register(req, res, next));
 router.post('/refresh', refreshToken);
 router.post('/logout', logout);
+router.put('/preferences', (req, res, next) => requireAuth(req, res, () => updatePreferences(req, res, next)));
 router.get('/me', (req, res, next) => {
   if (demoMode && req.headers.authorization === 'Bearer local-demo-session') return res.json(demoUser);
   return requireAuth(req, res, () => getCurrentUser(req, res, next));
