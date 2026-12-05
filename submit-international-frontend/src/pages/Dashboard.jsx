@@ -83,7 +83,8 @@ export default function Dashboard() {
   const [chatLoading, setChatLoading] = useState(false);
   const { insights, insightsLoading, fetchInsights } = useAIInsightsStore();
 
-  useEffect(() => { fetchDashboardData(); fetchInsights(); }, []);
+  useEffect(() => { fetchDashboardData(); }, [fetchDashboardData]);
+  useEffect(() => { fetchInsights(); }, [fetchInsights, user?.preferredCountryCode, user?.preferredLocale]);
 
   useEffect(() => {
     const code = user?.preferredCountryCode || 'ZA';
