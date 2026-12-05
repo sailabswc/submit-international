@@ -74,6 +74,7 @@ export default function Dashboard() {
   const navigate = useNavigate();
   const { fetchDashboardData, dashboardData: data, loading, error } = useComplianceStore();
   const user = useAuthStore((s) => s.user);
+  const [jurisdictionProfile, setJurisdictionProfile] = useState(null);
   const [showNotifications, setShowNotifications] = useState(false);
   const [dismissedAlerts, setDismissedAlerts] = useState(new Set());
   const [showChat, setShowChat] = useState(false);
@@ -83,6 +84,14 @@ export default function Dashboard() {
   const { insights, insightsLoading, fetchInsights } = useAIInsightsStore();
 
   useEffect(() => { fetchDashboardData(); fetchInsights(); }, []);
+
+  useEffect(() => {
+    const code = user?.preferredCountryCode || 'ZA';
+    if (code === 'ZA') { setJurisdictionProfile(null); return; }
+    let active = true;
+    api.get(`/regions/runtime/${code}`).then(({ data: response }) => { if (active) setJurisdictionProfile(response.data); }).catch(() => { if (active) setJurisdictionProfile(null); });
+    return () => { active = false; };
+  }, [user?.preferredCountryCode]);
 
   // ── Derived data from real API ──
   const score           = data?.complianceScore ?? 0;
@@ -143,6 +152,7 @@ export default function Dashboard() {
   return (
     <div className="dashboard-container">
       <div className="jurisdiction-context-banner"><div><strong>Active jurisdiction: {user?.preferredCountryCode || 'ZA'}</strong><span> · Interface language: {user?.preferredLocale || 'en-ZA'}</span><p>{(user?.preferredCountryCode || 'ZA') === 'ZA' ? 'South African compliance workspace remains active.' : 'Country profile context selected. The current core dashboard workflows remain South Africa-specific until each country module passes legal and functional release review.'}</p></div><Link to="/africa-expansion">Manage country & language</Link></div>
+      {jurisdictionProfile?.profile && <section className="jurisdiction-profile-summary"><div><span className="dashboard-section-eyebrow">ACTIVE COUNTRY PROFILE</span><h2>{jurisdictionProfile.catalogue?.name || user?.preferredCountryCode} · Research coverage</h2><p>Draft research profile only — statutory rules, calculations and filing schedules are not activated pending primary-source and local legal review.</p></div><div className="jurisdiction-profile-domains">{[['businessFormation','Company formation'],['tax','Tax & finance'],['payrollAndSocialSecurity','Payroll & social security'],['employmentAndOhs','Employment & OHS'],['dataProtectionAndCyber','Data protection'],['amlAndBeneficialOwnership','AML & ownership'],['accountingAuditAndRecords','Accounting & audit'],['sectorCustomsEnvironment','Sector & customs'],['enforcementAndPenalties','Enforcement']].map(([key,label]) => <div key={key}><strong>{label}</strong><span>{jurisdictionProfile.profile[key]?.status || 'Research draft'}</span></div>)}</div><Link to="/africa-expansion">Open full country profile</Link></section>}
 
       {/* Overdue Alert Toasts — from real data */}
       {activeAlerts.length > 0 && (
