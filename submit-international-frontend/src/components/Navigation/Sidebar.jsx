@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import './Sidebar.css';
+import { useAuthStore } from '../../stores/authStore';
+import { getNavigationText } from '../../i18n/africaLocales';
 
 const NAVIGATION_ITEMS = [
   { path: '/', label: 'Dashboard', icon: '\u{1F4CA}' },
@@ -34,6 +36,9 @@ const NAVIGATION_ITEMS = [
 ];
 
 export default function Sidebar({ isOpen, onClose }) {
+  const locale = useAuthStore((state) => state.user?.preferredLocale || 'en-ZA');
+  const navText = getNavigationText(locale);
+  const translatedLabels = { '/': navText.dashboard, '/africa-expansion': navText.africa, '/calendar': navText.calendar, '/filing-workflows': navText.filings, '/risk-analytics': navText.risk, '/maturity-roadmap': navText.roadmap, '/audit': navText.audit, '/industry-intel': navText.industry, '/vault': navText.vault, '/integrations': navText.integrations, '/whatsapp-alerts': navText.whatsapp, '/emma-i': navText.emma, '/settings': navText.settings };
   return (
     <aside className={`sidebar ${isOpen ? 'open' : 'closed'}`}>
       <div className="sidebar-header">
@@ -51,7 +56,7 @@ export default function Sidebar({ isOpen, onClose }) {
           <div key={item.label} className="nav-item-group">
             {item.submenu ? (
               <>
-                <div className="nav-label">{item.icon} {item.label}</div>
+                <div className="nav-label">{item.icon} {navText.compliance}</div>
                 <div className="submenu">
                   {item.submenu.map((sub) => (
                     <Link
@@ -72,7 +77,7 @@ export default function Sidebar({ isOpen, onClose }) {
                 onClick={() => onClose()}
               >
                 <span className="nav-icon">{item.icon}</span>
-                <span className="nav-label">{item.label}</span>
+                <span className="nav-label">{translatedLabels[item.path] || item.label}</span>
               </Link>
             )}
           </div>

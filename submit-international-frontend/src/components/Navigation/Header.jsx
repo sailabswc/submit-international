@@ -1,8 +1,10 @@
 import { useState } from 'react';
 import './Header.css';
+import { getNavigationText } from '../../i18n/africaLocales';
 
 export default function Header({ onMenuClick, user, onLogout }) {
   const [showUserMenu, setShowUserMenu] = useState(false);
+  const labels = getNavigationText(user?.preferredLocale || 'en-ZA');
 
   return (
     <header className="header">
@@ -27,7 +29,7 @@ export default function Header({ onMenuClick, user, onLogout }) {
           <button
             className="user-button"
             onClick={() => setShowUserMenu(!showUserMenu)}
-            aria-label="User menu"
+            aria-label={labels.profile}
           >
             <span className="user-avatar">👤</span>
             <span className="user-name">{user?.email || 'User'}</span>
@@ -35,8 +37,8 @@ export default function Header({ onMenuClick, user, onLogout }) {
 
           {showUserMenu && (
             <div className="user-dropdown">
-              <a href="#profile" className="dropdown-item">Profile</a>
-              <a href="#settings" className="dropdown-item">Settings</a>
+              <a href="#profile" className="dropdown-item">{labels.profile}</a>
+              <a href="#settings" className="dropdown-item">{labels.settings}</a>
               <hr />
               <button
                 className="dropdown-item logout-btn"
@@ -45,7 +47,7 @@ export default function Header({ onMenuClick, user, onLogout }) {
                   onLogout();
                 }}
               >
-                Logout
+                {labels.logout}
               </button>
             </div>
           )}
