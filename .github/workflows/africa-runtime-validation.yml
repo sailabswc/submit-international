@@ -44,8 +44,15 @@ jobs:
           }
           assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5,5,5,5,5,5,5,5,3]);
           const catalogue = fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js', 'utf8');
-          for (const code of codes) assert.ok(catalogue.includes(`"code": "${code}"`), `Catalogue missing ${code}`);
-          console.log('Validated 53 unique country profiles, nine compliance domains, subnational models and catalogue entries.');
+          const catalogueCodes = Array.from(catalogue.matchAll(/\"code\": \"([A-Z]{2})\"/g), (match) => match[1]);
+          assert.equal(catalogueCodes.length, 54, 'Expected the complete 54-country catalogue');
+          assert.equal(new Set(catalogueCodes).size, 54, 'Catalogue country codes must be unique');
+          for (const code of codes) assert.ok(catalogueCodes.includes(code), `Catalogue missing ${code}`);
+          assert.ok(catalogueCodes.includes('ZA'), 'South Africa baseline must remain in the catalogue');
+          const regionsRoutes = fs.readFileSync('submit-international-backend/src/routes/regions.js', 'utf8');
+          assert.ok(regionsRoutes.includes('getComplianceBatch011'), 'Unified runtime must load the final research batch');
+          assert.ok(regionsRoutes.includes('eleven.countries'), 'Unified runtime must include all eleven batches');
+          console.log('Validated 53 unique country profiles across all nine domains, complete 54-country catalogue, subnational models and runtime batch loading.');
           NODE
   frontend:
     runs-on: ubuntu-latest
