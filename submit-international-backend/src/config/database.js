@@ -1,52 +1,10 @@
 import pgPromise from 'pg-promise';
 import dotenv from 'dotenv';
-
 dotenv.config();
-
-const pgp = pgPromise();
-
-const cn = {
-  host: process.env.DATABASE_HOST || 'localhost',
-  port: process.env.DATABASE_PORT || 5432,
-  database: process.env.DATABASE_NAME || 'submit_international_db',
-  user: process.env.DATABASE_USER || 'postgres',
-  password: process.env.DATABASE_PASSWORD || 'password',
-};
-
-// Connection pool configuration
-const db = pgp({
-  ...cn,
-  // Connection pool settings
-  max: 30, // max pool size
-  idleTimeoutMillis: 30000, // close idle clients after 30s
-  connectionTimeoutMillis: 2000, // return an error after 2s if connection could not be established
-});
-
-// Test connection on startup
-export const testConnection = async () => {
-  try {
-    const result = await db.one('SELECT NOW()');
-    console.log('✓ Database connected successfully at:', result.now);
-    return true;
-  } catch (error) {
-    console.error('✗ Database connection failed:', error.message);
-    return false;
-  }
-};
-
-// Health check query
-export const healthCheck = async () => {
-  try {
-    await db.one('SELECT 1');
-    return true;
-  } catch {
-    return false;
-  }
-};
-
-// Close database connection
-export const closeConnection = async () => {
-  await pgp.end();
-};
-
+const pgp=pgPromise();
+const connection=process.env.DATABASE_URL ? {connectionString:process.env.DATABASE_URL,ssl:process.env.DATABASE_SSL==='true'?{rejectUnauthorized:process.env.DATABASE_SSL_REJECT_UNAUTHORIZED!=='false'}:undefined} : {host:process.env.DATABASE_HOST||'localhost',port:Number(process.env.DATABASE_PORT||5432),database:process.env.DATABASE_NAME||'submit_international_db',user:process.env.DATABASE_USER||'postgres',password:process.env.DATABASE_PASSWORD||'',ssl:process.env.DATABASE_SSL==='true'?{rejectUnauthorized:process.env.DATABASE_SSL_REJECT_UNAUTHORIZED!=='false'}:undefined};
+const db=pgp({...connection,max:30,idleTimeoutMillis:30000,connectionTimeoutMillis:5000});
+export const testConnection=async()=>{try{const r=await db.one('SELECT NOW()');console.log('Database connected:',r.now);return true;}catch(e){console.error('Database connection failed:',e.message);return false;}};
+export const healthCheck=async()=>{try{await db.one('SELECT 1');return true;}catch{return false;}};
+export const closeConnection=async()=>pgp.end();
 export default db;

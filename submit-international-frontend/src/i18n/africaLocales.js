@@ -42,3 +42,12 @@ export function getAfricaText(locale) {
   return { ...africaTranslations['en-ZA'], ...africaTranslations[key] };
 }
 export function isRtlLocale(locale) { return String(locale || '').toLowerCase().startsWith('ar'); }
+
+export const getNavigationText = (locale = 'en-ZA') => {
+ const labels = {
+ 'en-ZA':{dashboard:'Dashboard',compliance:'Compliance',africa:'Africa Expansion',calendar:'Calendar',filings:'Filing Workflows',risk:'Risk Analytics',roadmap:'Maturity Roadmap',audit:'Audit Report',industry:'Industry Intel',vault:'Vault',integrations:'Integrations',whatsapp:'WhatsApp Alerts',emma:'Emma-i™ Chat',settings:'Settings'},
+ 'af-ZA':{dashboard:'Kontroleskerm',compliance:'Nakoming',africa:'Afrika-uitbreiding',calendar:'Kalender',filings:'Indieningswerkvloeie',risk:'Risiko-analise',roadmap:'Volwassenheidsroetekaart',audit:'Ouditverslag',industry:'Bedryfsinsigte',vault:'Kluis',integrations:'Integrasies',whatsapp:'WhatsApp-waarskuwings',emma:'Emma-i™ Klets',settings:'Instellings'},
+ 'zu-ZA':{dashboard:'Ideshibhodi',compliance:'Ukuthobela',africa:'Ukunwetshwa e-Afrika',calendar:'Ikhalenda',filings:'Ukuhanjiswa kwamafomu',risk:'Ukuhlaziywa kobungozi',roadmap:'Imephu yentuthuko',audit:'Umbiko wokuhlola',industry:'Ulwazi lwemboni',vault:'Isitoreji',integrations:'Ukuhlanganiswa',whatsapp:'Izaziso ze-WhatsApp',emma:'Ingxoxo ye-Emma-i™',settings:'Izilungiselelo'},
+ 'xh-ZA':{dashboard:'Ideshibhodi',compliance:'Ukuthotyelwa',africa:'Ukwandiswa kwe-Afrika',calendar:'Ikhalenda',filings:'Iinkqubo zokufayila',risk:'Uhlalutyo lomngcipheko',roadmap:'Imephu yenkqubela',audit:'Ingxelo yophicotho',industry:'Ulwazi lweshishini',vault:'Indawo ekhuselekileyo',integrations:'Udibaniso',whatsapp:'Izilumkiso ze-WhatsApp',emma:'Incoko ka-Emma-i™',settings:'Iisetingi'}
+ }; return labels[locale]||labels['en-ZA'];
+};
