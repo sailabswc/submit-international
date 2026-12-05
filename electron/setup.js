@@ -49,7 +49,7 @@ $('launch').onclick = async () => {
   try {
     await window.submitSetup.launchApp();
     $('launchStatus').textContent = 'Service ready. Opening SubMIT…';
-    window.location.href = 'http://127.0.0.1:5000/';
+    window.location.href = 'http://127.0.0.1:5100/';
   } catch (error) {
     $('launchStatus').textContent = `Could not start SubMIT: ${error.message}`;
     $('launch').disabled = false;
