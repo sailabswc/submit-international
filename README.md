@@ -49,13 +49,32 @@ The SubMIT name is provisional pending a proper trademark clearance in the inten
 
 ## Electron + Emma-i local AI (active development)
 
-The `feature/electron-ollama-wizard` branch begins the Windows desktop migration and local Ollama integration.
+The `feature/electron-ollama-wizard` branch now includes the first end-to-end desktop launch path:
 
 - Electron main/preload process with context isolation, sandboxing and a restricted setup IPC bridge.
-- First-run setup screen checks the local Ollama API, opens the official Ollama Windows download page when needed, and can pull `qwen2.5:1.5b` with progress and cancellation.
-- Backend AI endpoints now call the local Ollama API at loopback address `127.0.0.1:11434`; they return explicit unavailable/model-missing errors rather than fake success.
-- The backend model defaults to `qwen2.5:1.5b`; override with `OLLAMA_MODEL`. Optional `OLLAMA_BASE_URL` is restricted to loopback for this local-only milestone.
+- First-run screen checks the local Ollama API, opens the official Ollama Windows download page, and can pull `qwen2.5:1.5b` with progress and cancellation. AI setup is optional; the user can continue without Ollama.
+- Selecting **Continue to SubMIT International** starts the Express backend as a child process using Electron's bundled Node runtime, waits for its health endpoint, and opens the React application at `127.0.0.1:5000`.
+- The desktop build packages backend production dependencies and the built frontend. The NSIS installer preserves Ollama and its model directory on uninstall.
+- Backend AI endpoints call local Ollama at `127.0.0.1:11434` and return explicit unavailable/model-missing errors rather than fake success.
+- A Windows GitHub Actions workflow builds the x64 NSIS installer and publishes it as a workflow artifact. The installer is not yet signed.
 
-**Important development status:** this is an integration milestone, not a finished customer installer. The current wizard opens the official Ollama download page rather than silently installing software. Electron packaging, backend process/runtime bundling, a complete in-app transition from setup to the React app, cloud account authorization, persistent AI preferences, and Windows clean-machine testing remain outstanding. The root package manifest has changed; run `npm install` at repository root to generate/update the root lockfile before attempting a reproducible Electron build. Do not use `npm ci` until that lockfile is committed.
+### Build locally
+
+Use Node.js 22 LTS or newer on Windows:
+
+```cmd
+npm install
+npm run dist:win
+```
+
+The installer is written to `release\\`. The build installs backend/frontend dependencies and compiles the frontend before packaging. The GitHub Actions workflow performs the same build on a Windows runner.
+
+### Current functional limitations
+
+- First-run setup opens the official Ollama download page; it does not silently install Ollama. After installing Ollama, restart the setup screen/app if Windows has not refreshed PATH.
+- The current desktop backend deliberately runs in local demo mode. Demo login: `admin@submit.local` / `demo`. Compliance screens are sample/empty data and are not persisted company records. PostgreSQL provisioning, migrations, durable company data, and production authentication are not yet complete in the desktop package.
+- AI endpoints currently provide generic assistance based on the supplied request body; they are not yet grounded in a customer's stored compliance records. Local AI requires Ollama and the model to be installed.
+- Ollama Cloud authorization, secure cloud credential storage, and persistent AI provider preferences are not implemented. No cloud fallback is enabled.
+- Windows installer compilation and clean-machine acceptance tests must pass before calling this a customer-ready release. GitHub Actions build output is a test artifact, not a signed production release.
 
 Local AI output is assistive and must not be treated as legal advice, proof of compliance, or an authoritative statement of current filing requirements. Cloud inference is not enabled as an automatic fallback.
