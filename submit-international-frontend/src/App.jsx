@@ -25,6 +25,7 @@ import SouthAfricaModuleGuard from './components/SouthAfricaModuleGuard';
 import { useAuthStore } from './stores/authStore';
 import { startUpdateCheck } from './services/updateService';
 import './App.css';
+import './theme.css';
 
 function App() {
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
