@@ -83,8 +83,11 @@ export default function Dashboard() {
   const [chatLoading, setChatLoading] = useState(false);
   const { insights, insightsLoading, fetchInsights } = useAIInsightsStore();
 
-  useEffect(() => { fetchDashboardData(); }, [fetchDashboardData]);
-  useEffect(() => { fetchInsights(); }, [fetchInsights, user?.preferredCountryCode, user?.preferredLocale]);
+  const isSouthAfricanWorkspace = (user?.preferredCountryCode || 'ZA') === 'ZA';
+
+  // South African operational data must never be requested for another active jurisdiction.
+  useEffect(() => { if (isSouthAfricanWorkspace) fetchDashboardData(); }, [fetchDashboardData, isSouthAfricanWorkspace]);
+  useEffect(() => { if (isSouthAfricanWorkspace) fetchInsights(); }, [fetchInsights, isSouthAfricanWorkspace, user?.preferredLocale]);
 
   useEffect(() => {
     const code = user?.preferredCountryCode || 'ZA';
