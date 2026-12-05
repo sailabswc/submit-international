@@ -1,0 +1,1049 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-005",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "No country profile becomes production-verified until consolidated primary law, commencement/effective dates, current regulator guidance, subnational scope and independent reviewer sign-off are complete. Unknown values remain null; do not infer rates, deadlines or penalties.",
+  "countries": [
+    {
+      "code": "GM",
+      "name": "The Gambia",
+      "currency": "GMD",
+      "officialWorkingLanguageForLegalSources": [
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Banjul",
+          "Kanifing",
+          "Brikama",
+          "Kerewan",
+          "Mansakonko",
+          "Kuntaur",
+          "Janjanbureh",
+          "Basse administrative areas; local councils"
+        ],
+        "legalEffect": "Core tax, company and labour laws are national. Local councils administer premises, trading, planning, health and local rates; location-specific approvals may apply.",
+        "jurisdictionCaptureRequired": [
+          "localGovernmentArea",
+          "district",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local council permits and rates require local authority confirmation; no local CIT variation asserted."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Gambia Investment and Export Promotion Agency (GIEPA)",
+          "Single Window Business Registration / Registrar of Companies",
+          "Gambia Revenue Authority"
+        ],
+        "framework": [
+          "Companies Act 2013 and amendments",
+          "Single Window Business Registration Act",
+          "Investment and Export Promotion Act"
+        ],
+        "requirements": [
+          "Choose legal form and register with the competent Registrar through the single-window process where available.",
+          "Obtain tax registration and relevant business/trading licences; foreign investors should check GIEPA eligibility and incentives.",
+          "Register employees with applicable social-security/pension and workers' compensation institutions.",
+          "Obtain local council premises/trading permits and activity-specific approvals."
+        ],
+        "sourceUrls": [
+          "https://www.gra.gm/legal",
+          "https://www.giepa.gm/"
+        ],
+        "status": "single-window-and-companies-framework-identified-current-registry-forms-and-annual-return-schedule-pending"
+      },
+      "tax": {
+        "authority": "Gambia Revenue Authority (GRA)",
+        "primaryLaw": [
+          "Income and Value Added Tax Act, 2012 (as amended)",
+          "Payroll Tax Act",
+          "Customs and Excise Act",
+          "Gambia Revenue Authority Act No. 13 of 2004, as amended",
+          "Annual Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "GRA law register confirms Income and VAT Act; reconcile current 2026 Finance Act and taxpayer schedules before loading corporate tax rates."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT is administered under the Income and Value Added Tax Act; confirm current rate, registration threshold, exemptions and filing periods from consolidated GRA guidance."
+        },
+        "obligations": [
+          "GRA administers taxpayer registration, Income and VAT Tax, Payroll Tax, Customs and Excise and Stamp duties.",
+          "Register for each applicable tax, file returns and pay by taxpayer-specific due dates.",
+          "GRA 2024 tax-law alignment project indicates the Income and VAT Tax Act 2012 was under review; confirm whether any replacement bill has since been enacted before relying on the 2012 text.",
+          "Maintain compliant invoices, payroll records, customs declarations and accounting books."
+        ],
+        "sourceUrls": [
+          "https://www.gra.gm/legal",
+          "https://www.gra.gm/media/job/eoi-tax-law-alignment-16012465ae8f450615f.pdf"
+        ],
+        "status": "revenue-law-framework-identified-current-finance-act-and-return-calendar-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Social Security and Housing Finance Corporation (SSHFC)",
+          "GRA for payroll tax"
+        ],
+        "framework": [
+          "Social Security and Housing Finance Corporation Act",
+          "National Provident Fund and industrial injury schemes"
+        ],
+        "requirements": [
+          "Register eligible employees with SSHFC schemes and comply with employer/employee contribution obligations.",
+          "Operate payroll tax withholding and reporting under the Payroll Tax Act and GRA rules.",
+          "Verify current contribution rates, wage ceilings, coverage categories, expatriate rules and payment calendar from SSHFC."
+        ],
+        "contributionRate": null,
+        "status": "sshfc-scheme-and-payroll-tax-rates-ceilings-and-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act, 2023",
+          "Factories Act and occupational safety provisions; current subsidiary regulations to confirm"
+        ],
+        "requirements": [
+          "Apply Labour Act 2023 rules for employment contracts, working conditions, equality, working time, leave, termination, disputes and migrant workers.",
+          "Maintain statutory employment records, wage records, workplace safety and accident reporting.",
+          "Map sector-specific factory, construction, mining and hazardous work rules from current regulations."
+        ],
+        "sourceUrls": [
+          "https://motie.gov.gm/actsandregulations/",
+          "https://dol.gov.gm/wp-content/uploads/2024/08/Labour-Act-2023-Copy.pdf"
+        ],
+        "status": "2023-labour-act-identified-regulations-and-penalty-matrix-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Information and Communications Act",
+          "Cybersecurity and data-protection instruments; current comprehensive personal-data statute and commencement to verify"
+        ],
+        "authority": "Public Utilities Regulatory Authority / competent communications regulator; data-protection supervisory designation requires confirmation",
+        "requirements": [
+          "Do not assume a comprehensive GDPR-style law without confirming enacted text and commencement.",
+          "Review telecom confidentiality, cybersecurity, electronic transactions, financial confidentiality and cross-border transfer obligations.",
+          "Obtain official legal position and regulator guidance before enabling data-subject or breach-notification workflows."
+        ],
+        "status": "comprehensive-data-protection-law-and-regulator-scope-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering and Combating the Financing of Terrorism Act, 2012, as amended"
+        ],
+        "authorities": [
+          "Gambia Financial Intelligence Unit",
+          "Central Bank of The Gambia and relevant sector supervisors"
+        ],
+        "requirements": [
+          "FIU is established under section 3 of the AML/CFT Act 2012.",
+          "Map covered entities, CDD/KYC, beneficial-owner identification, PEP screening, record retention, internal controls and STR reporting under current Act and FIU guidance.",
+          "Confirm company beneficial ownership disclosure and register filing separately from AML customer due diligence."
+        ],
+        "sourceUrls": [
+          "https://fiu.gov.gm/",
+          "https://fiu.gov.gm/downloads/"
+        ],
+        "status": "aml-act-and-fiu-identified-current-amendments-and-ubo-register-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2013",
+          "Applicable IFRS/IFRS for SMEs and professional accountancy requirements; entity-specific adoption to confirm"
+        ],
+        "requirements": [
+          "Maintain company books, statutory registers and annual financial statements.",
+          "Confirm audit exemptions/thresholds, annual return filing, financial statement filing and retention rules by entity type.",
+          "Check Gambia Institute of Chartered Accountants and sector regulators for professional and financial-sector requirements."
+        ],
+        "status": "companies-act-audit-thresholds-and-retention-periods-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and Excise Act",
+          "National Environment Management Act",
+          "Information and Communications Act",
+          "Sector licensing laws"
+        ],
+        "requirements": [
+          "Import/export requires customs registration, classification, valuation, origin and permits for restricted goods.",
+          "GRA administers National Environment Management Act and Information and Communications Act among other scheduled laws.",
+          "Tourism, banking, insurance, telecom, fisheries, mining, construction and gaming require activity-specific permits.",
+          "Local councils may impose planning, premises, public-health and trading licences."
+        ],
+        "sourceUrls": [
+          "https://www.gra.gm/legal"
+        ],
+        "status": "sector-and-local-council-permit-schedule-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "GRA tax audits, assessment, collection and tax penalties",
+          "Labour inspection and employment tribunal/court enforcement",
+          "FIU and financial-sector AML supervision",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No generic penalty amount loaded; article, amendment, taxpayer type and enforcement authority must be linked to each rule.",
+        "status": "article-level-sanctions-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "GRA administered revenue laws",
+          "sourceUrl": "https://www.gra.gm/legal",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official GRA legal department listing."
+        },
+        {
+          "instrument": "Labour Act 2023",
+          "sourceUrl": "https://motie.gov.gm/actsandregulations/",
+          "sourceDate": "2023",
+          "effectiveDate": null,
+          "verification": "Official ministry index; PDF copy also published by Department of Labour."
+        },
+        {
+          "instrument": "Anti-Money Laundering Act 2012 and FIU materials",
+          "sourceUrl": "https://fiu.gov.gm/downloads/",
+          "sourceDate": "2012",
+          "effectiveDate": null,
+          "verification": "Official FIU downloads page."
+        }
+      ],
+      "verificationIssues": [
+        "Confirm current Income and VAT Tax Act amendments and outcome of 2024 tax-law alignment project.",
+        "Obtain 2026 Finance Act, corporate tax/VAT rates, thresholds and GRA filing calendar.",
+        "Verify SSHFC contributions, coverage, wage bases and due dates.",
+        "Map Labour Act 2023 commencement, regulations, OHS and penalties.",
+        "Confirm personal-data/cybersecurity statute, regulator and cross-border transfer rules.",
+        "Verify AML amendments, UBO filings and sector FIU directives.",
+        "Confirm Companies Act annual returns, audit thresholds and local council schedules."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "currency": "GHS",
+      "officialWorkingLanguageForLegalSources": [
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "16 regions",
+          "Metropolitan, municipal and district assemblies"
+        ],
+        "legalEffect": "Core company and national taxes are national. Local assemblies impose property rates, business operating permits, signage, environmental health and local fees; sector and district permits vary.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "metropolitanMunicipalDistrictAssembly",
+          "district",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "National tax framework plus assembly-level business operating permits and property rates; obtain district schedules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Office of the Registrar of Companies (ORC)",
+          "Ghana Investment Promotion Centre (GIPC)",
+          "Ghana Revenue Authority (GRA)"
+        ],
+        "framework": [
+          "Companies Act, 2019 (Act 992)",
+          "Ghana Investment Promotion Centre Act, 2013 (Act 865)",
+          "Companies Regulations, 2023 (L.I. 2473)"
+        ],
+        "requirements": [
+          "Register entity and beneficial ownership particulars with ORC; comply with annual returns and change filings.",
+          "Foreign-owned enterprises must assess GIPC registration, minimum capital and reserved activity rules before commencement.",
+          "Register with GRA for tax and relevant VAT/PAYE/withholding obligations; obtain district and sector permits."
+        ],
+        "status": "company-and-investment-framework-identified-current-orc-filing-and-foreign-capital-threshold-review-pending"
+      },
+      "tax": {
+        "authority": "Ghana Revenue Authority",
+        "primaryLaw": [
+          "Income Tax Act, 2015 (Act 896), as amended including Income Tax (Amendment) Act 2026 (Act 1178)",
+          "Value Added Tax Act, 2025 (Act 1151)",
+          "Revenue Administration Act, 2016",
+          "Customs Act, 2015 (Act 891)",
+          "Annual Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not load a single headline rate: sector incentives and 2026 amendments require current Act 896/Act 1178 schedule review."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "GRA lists the replacement Value Added Tax Act 2025 (Act 1151); use that Act and its commencement/implementation notices rather than legacy Act 870 rate summaries."
+        },
+        "obligations": [
+          "GRA's official Acts page lists Income Tax Act 2015, 2026 amendment Act 1178, VAT Act 2025 Act 1151, Revenue Administration Act and Customs Act.",
+          "Determine corporate income tax, withholding, VAT, PAYE, levies, e-invoicing and return cadence from current GRA notices and amended statutes.",
+          "Annual Finance Act changes can alter rates, exemptions, levies and deadlines; maintain effective-dated rule versions."
+        ],
+        "sourceUrls": [
+          "https://gra.gov.gh/acts/",
+          "https://gra.gov.gh/implementation-of-new-tax-laws-and-amendments/"
+        ],
+        "status": "2025-vat-act-and-2026-income-tax-amendment-identified-consolidated-rate-and-filing-calendar-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Social Security and National Insurance Trust (SSNIT)",
+          "GRA for PAYE"
+        ],
+        "framework": [
+          "National Pensions Act, 2008 (Act 766), as amended",
+          "Income Tax Act 2015 and PAYE regulations"
+        ],
+        "requirements": [
+          "Register employer and employees with SSNIT and operate the mandatory pension tiers according to current law and SSNIT guidance.",
+          "Withhold PAYE and file payroll tax returns with GRA.",
+          "Verify contribution split, insurable earnings cap, due dates, expatriate coverage and private tier obligations before payroll calculation."
+        ],
+        "contributionRate": null,
+        "status": "pension-tier-rates-and-payroll-calendar-pending-current-ssnit-schedules"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act, 2003 (Act 651)",
+          "Factories, Offices and Shops Act, 1970 (Act 328) and sectoral OHS regulations"
+        ],
+        "requirements": [
+          "Apply rules on written employment particulars, wages, working time, leave, termination, redundancy, unions and dispute resolution.",
+          "Maintain occupational safety, accident reporting and workplace inspection controls.",
+          "Confirm sector-specific regulations and current minimum wage orders annually."
+        ],
+        "status": "principal-labour-act-identified-current-wage-orders-and-osh-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act, 2012 (Act 843)",
+          "Cybersecurity Act, 2020 (Act 1038)"
+        ],
+        "authority": "Data Protection Commission; Cyber Security Authority",
+        "requirements": [
+          "Register data controllers/processors where required and comply with data protection principles, rights, security and cross-border transfer controls.",
+          "Assess breach notification, DPO, processor contracts, retention and regulator registration from Act 843 and regulations.",
+          "Critical information infrastructure and cybersecurity service providers may have additional obligations under Act 1038."
+        ],
+        "status": "primary-data-and-cyber-statutes-identified-implementation-and-sector-rule-mapping-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering Act, 2020 (Act 1044)",
+          "Companies Act 2019 (Act 992) and Companies Regulations 2023 (L.I. 2473)",
+          "Anti-Terrorism Act 2008 and amendments"
+        ],
+        "authorities": [
+          "Financial Intelligence Centre",
+          "Bank of Ghana and sector supervisors",
+          "Office of the Registrar of Companies"
+        ],
+        "requirements": [
+          "Apply CDD, beneficial ownership, PEP screening, record retention, internal controls and STR reporting to obliged entities.",
+          "Maintain beneficial ownership particulars in company records and make statutory filings with ORC as required.",
+          "Ghana National AML/CFT/CPF Policy 2025–2029 lists key national statutes including AML Act 1044, Companies Act 992 and Data Protection Act 843."
+        ],
+        "sourceUrls": [
+          "https://www.bog.gov.gh/wp-content/uploads/2025/09/National-AML-CFT-CPF-Policy-2025-2029.pdf"
+        ],
+        "status": "aml-and-company-bo-framework-identified-current-fic-sector-directives-and-filing-process-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2019 (Act 992)",
+          "Ghana Accounting Standards/IFRS as adopted; Institute of Chartered Accountants Ghana and sector-specific standards"
+        ],
+        "requirements": [
+          "Maintain statutory accounting records and prepare annual financial statements under applicable accounting framework.",
+          "Audit requirements, exemptions, auditor eligibility and filing depend on company form, size, public interest and regulated status.",
+          "Confirm retention, annual return, financial statement lodgement and group reporting."
+        ],
+        "status": "companies-act-accounting-and-audit-thresholds-require-article-level-mapping"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Act 2015 (Act 891)",
+          "Environmental Protection Agency Act and environmental assessment regulations",
+          "GIPC Act, sector statutes and free-zone legislation"
+        ],
+        "requirements": [
+          "Import/export requires customs declarations, classification, valuation, origin, permits and applicable levies.",
+          "Mining, petroleum, banking, insurance, telecom, health, education, energy and other regulated activities require licences and reporting.",
+          "Environmental permits and impact assessment apply to prescribed projects; district assemblies administer local operating permits and rates."
+        ],
+        "status": "sector-regulator-and-district-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "GRA audit, assessment, penalties, interest and tax collection",
+          "ORC company filing enforcement",
+          "SSNIT contribution recovery",
+          "Data Protection Commission and Cyber Security Authority enforcement",
+          "FIC and sector supervisor AML enforcement",
+          "Labour and environmental inspection"
+        ],
+        "penaltyValues": null,
+        "note": "Rates and sanctions vary by statute and amendment; use current Act text and regulator notices before calculating.",
+        "status": "2026-amendment-aware-article-level-sanctions-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "GRA Acts register including Income Tax Amendment Act 2026 (Act 1178) and VAT Act 2025 (Act 1151)",
+          "sourceUrl": "https://gra.gov.gh/acts/",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official GRA legal index; retrieve full consolidated Acts and commencement notices."
+        },
+        {
+          "instrument": "Ghana National AML/CFT/CPF Policy 2025–2029",
+          "sourceUrl": "https://www.bog.gov.gh/wp-content/uploads/2025/09/National-AML-CFT-CPF-Policy-2025-2029.pdf",
+          "sourceDate": "2025",
+          "effectiveDate": null,
+          "verification": "Official Bank of Ghana policy document and statute inventory."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain full Act 1178 of 2026 and consolidated Income Tax Act 896 rate tables and effective dates.",
+        "Obtain VAT Act 1151 of 2025, commencement notice, regulations and current rate/threshold schedule.",
+        "Verify SSNIT tier contributions, insurable earnings ceiling and due dates.",
+        "Map current minimum wage order, labour/OHS regulations and penalties.",
+        "Verify ORC beneficial ownership filings, annual return and audit requirements.",
+        "Map district assembly fees and sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "currency": "GNF",
+      "officialWorkingLanguageForLegalSources": [
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "8 administrative regions and Conakry special zone; prefectures, communes and sub-prefectures"
+        ],
+        "legalEffect": "National OHADA company, tax and labour rules apply; local communes and prefectures administer premises, land, market, sanitation and business permits. Mining and local-content regimes can be project-specific.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "prefecture",
+          "commune",
+          "businessAddress",
+          "regulatedActivity",
+          "miningPermitArea"
+        ],
+        "subnationalRuleStatus": "No regional CIT variation asserted; local fees and mining/community obligations require locality and permit data."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence de Promotion des Investissements Privés (APIP-Guinée)",
+          "RCCM",
+          "Direction Nationale des Impôts"
+        ],
+        "framework": [
+          "OHADA Uniform Acts",
+          "Investment Code",
+          "National commercial and registration legislation"
+        ],
+        "requirements": [
+          "Register legal form and constitutive documents through APIP/one-stop shop and RCCM.",
+          "Obtain tax identification and business licence and register with social-security bodies where employing.",
+          "Foreign investors and regulated activities must comply with investment, local-content and sector authorisations.",
+          "File statutory changes and annual accounts under OHADA and national law."
+        ],
+        "sourceUrls": [
+          "https://apip.gov.gn/reglementation/",
+          "https://apip.gov.gn/portfolios/"
+        ],
+        "status": "apip-rccm-and-ohada-framework-identified-current-company-registration-timeline-and-fees-pending"
+      },
+      "tax": {
+        "authority": "Direction Nationale des Impôts; Customs Directorate",
+        "primaryLaw": [
+          "Code Général des Impôts (current consolidated edition and annual Finance Laws)",
+          "Code des Douanes",
+          "OHADA accounting framework"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not rely on secondary rate summaries; transcribe current CGI and latest Finance Law before activating CIT calculation."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Current VAT rate, thresholds, exemptions and return cadence require current consolidated CGI and DGI tax calendar verification."
+        },
+        "obligations": [
+          "Register for tax and obtain taxpayer identification before commencing taxable activity.",
+          "Apply current corporate tax, minimum tax, VAT, withholding, payroll taxes and customs duties by legal form and sector.",
+          "Keep statutory invoices and accounts; confirm e-filing and electronic invoice requirements from DGI circulars.",
+          "Finance Law changes must be effective-dated; no filing deadlines are asserted without the current official calendar."
+        ],
+        "sourceUrls": [
+          "https://apip.gov.gn/portfolios/",
+          "https://apip.gov.gn/reglementation/"
+        ],
+        "status": "official-code-index-identified-current-cgi-and-finance-law-rate-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "Direction Nationale des Impôts"
+        ],
+        "framework": [
+          "Social security legislation and Labour Code; current amendments and CNSS schedules required"
+        ],
+        "requirements": [
+          "Register employer and covered employees with CNSS and comply with contribution declarations and remittances.",
+          "Withhold payroll income taxes and maintain payroll records.",
+          "Verify contribution rates, ceilings, employee categories, foreign-worker coverage and remittance deadlines from current CNSS schedules."
+        ],
+        "contributionRate": null,
+        "status": "cnss-rates-and-payroll-tax-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code (Law L/2014/072/CNT of 10 January 2014; current amendments to verify)",
+          "Occupational safety and health and work injury provisions"
+        ],
+        "requirements": [
+          "Apply statutory employment contracts, wages, working time, leave, termination, collective relations, migrant worker and labour inspection rules.",
+          "Maintain workplace health and safety and accident reporting; apply sector-specific mining and construction OHS rules.",
+          "The APIP-published labour code copy should be checked against the official Gazette and all amendments."
+        ],
+        "sourceUrls": [
+          "https://apip.gov.gn/wp-content/uploads/2025/03/CODE-DU-TRAVAIL.pdf"
+        ],
+        "status": "labour-code-copy-identified-amendments-and-sanctions-review-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law L/2016/037/AN on Cybersecurity and Protection of Personal Data",
+          "Law on electronic transactions and telecommunications"
+        ],
+        "authority": "Agence Nationale de la Sécurité des Systèmes d'Information (ANSSI) / competent personal-data authority; institutional mandate and operational arrangements to confirm",
+        "requirements": [
+          "The law establishes personal-data protection principles, controller/processor responsibilities and restrictions on third-country transfers.",
+          "Map formalities, rights, security, breach notification, authorisation and regulator powers from full Law L/2016/037/AN and implementing texts.",
+          "Assess cybersecurity and electronic transactions obligations independently."
+        ],
+        "sourceUrls": [
+          "https://apip.gov.gn/wp-content/uploads/2025/03/LOI-L-2016-037-AN-Relative-a-la-Cybersecurite-et-la-Protection-des-donnees-a-caractere-personnel.pdf"
+        ],
+        "status": "2016-cybersecurity-and-data-law-identified-regulator-and-implementing-obligations-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "National AML/CFT legislation and WAEMU/GIABA regional instruments; current consolidated statute and amendments to verify"
+        ],
+        "authorities": [
+          "CENTIF-Guinée / national FIU (official designation and current reporting channel to verify)",
+          "BCEAO and sector supervisors where applicable"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, UBO identification, PEPs, record retention, internal controls and STR reporting under current national AML statute.",
+          "Confirm current beneficial ownership register and company disclosure duties separately from AML CDD."
+        ],
+        "status": "current-aml-statute-fiu-directives-and-ubo-register-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA",
+          "OHADA accounting law and financial information"
+        ],
+        "requirements": [
+          "Maintain books and prepare annual financial statements under SYSCOHADA where applicable.",
+          "Confirm statutory auditor appointment thresholds, exemptions, filing/publication and retention under current OHADA acts and national rules."
+        ],
+        "sourceUrls": [
+          "https://www.ohada.org/"
+        ],
+        "status": "ohada-framework-identified-audit-and-retention-threshold-mapping-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Guinea Customs Code",
+          "Mining Code and local-content legislation",
+          "Environmental Code and sectoral licensing"
+        ],
+        "requirements": [
+          "Customs declarations, valuation, classification, origin and restricted-goods permits apply to imports/exports.",
+          "Mining, petroleum, telecom, financial services, fisheries, forestry and construction require sector permits and may impose local content, reporting and community obligations.",
+          "Environmental impact assessment and land/water/waste approvals depend on project and locality."
+        ],
+        "sourceUrls": [
+          "https://apip.gov.gn/reglementation/"
+        ],
+        "status": "sectoral-code-index-identified-current-permit-and-environmental-schedule-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Tax assessment, penalties and collection by DGI",
+          "Labour inspection and employment sanctions",
+          "CNSS contribution recovery",
+          "Data protection/cybersecurity enforcement",
+          "AML/FIU and sector regulator supervision",
+          "Mining, customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No fine values are activated pending current article-level review and effective-date validation.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "APIP-Guinée official regulatory and legal catalogue",
+          "sourceUrl": "https://apip.gov.gn/reglementation/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official investment promotion agency repository; confirm individual Gazette texts."
+        },
+        {
+          "instrument": "Law L/2016/037/AN on Cybersecurity and Personal Data",
+          "sourceUrl": "https://apip.gov.gn/wp-content/uploads/2025/03/LOI-L-2016-037-AN-Relative-a-la-Cybersecurite-et-la-Protection-des-donnees-a-caractere-personnel.pdf",
+          "sourceDate": "2016",
+          "effectiveDate": null,
+          "verification": "Full law PDF hosted by APIP; confirm regulator implementation."
+        },
+        {
+          "instrument": "Guinea Labour Code",
+          "sourceUrl": "https://apip.gov.gn/wp-content/uploads/2025/03/CODE-DU-TRAVAIL.pdf",
+          "sourceDate": "2014",
+          "effectiveDate": null,
+          "verification": "APIP-hosted text; verify amendments and official Gazette."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain latest consolidated CGI and current Finance Law with effective dates, tax rates and deadlines.",
+        "Confirm VAT registration threshold, filing cadence and electronic invoice requirements.",
+        "Verify CNSS rates, ceilings and remittance deadlines.",
+        "Confirm Labour Code amendments, wage orders, OHS and enforcement penalties.",
+        "Confirm Law L/2016/037 regulator, commencement, registrations and cross-border transfer approvals.",
+        "Verify AML/CFT current law, FIU and UBO register requirements.",
+        "Map mining local-content, municipal levies, environmental and sector licences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "currency": "XOF",
+      "officialWorkingLanguageForLegalSources": [
+        "Portuguese"
+      ],
+      "subnationalModel": {
+        "units": [
+          "8 regions and autonomous sector of Bissau; sectors and sections"
+        ],
+        "legalEffect": "National tax, labour and company rules are supplemented by local sector/municipal licensing and land-use permissions. Regional/sector administration and institutional capacity can affect procedures.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "sector",
+          "section",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No regional corporate tax rates asserted; confirm municipal/sector permits and any decentralised fees."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Centro de Formalização de Empresas (CFE)",
+          "Direção Geral do Registo Comercial",
+          "Direção Geral das Contribuições e Impostos"
+        ],
+        "framework": [
+          "OHADA Uniform Acts (Guinea-Bissau is an OHADA member)",
+          "Investment Code and national business registration instruments"
+        ],
+        "requirements": [
+          "Register company through CFE and commercial registry using applicable OHADA legal forms.",
+          "Obtain tax identification and complete social-security and activity-specific registrations.",
+          "Foreign investment incentives and repatriation conditions require confirmation under current Investment Code and BCEAO/WAEMU rules.",
+          "Obtain sector/municipal permits and statutory registrations before operations."
+        ],
+        "status": "ohada-and-one-stop-shop-framework-identified-current-procedure-and-fees-pending"
+      },
+      "tax": {
+        "authority": "Direção Geral das Contribuições e Impostos (DGCI); customs authority",
+        "primaryLaw": [
+          "General Tax Code and annual Finance Laws (current consolidated text to obtain)",
+          "WAEMU/UEMOA tax harmonisation directives",
+          "WAEMU customs and common external tariff instruments"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "No corporate tax rate is enabled until the current General Tax Code and Finance Law are obtained from official government sources."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Confirm VAT regime, rate, registration threshold, exemptions and filing frequency from current DGCI primary texts."
+        },
+        "obligations": [
+          "Obtain tax identification and register for applicable taxes before trading.",
+          "Map corporate income tax, industrial/commercial tax, VAT, withholding, payroll, customs and local taxes from current national code and WAEMU rules.",
+          "Maintain Portuguese-language statutory invoices and accounting records as required.",
+          "Do not import tax rates or deadlines from neighbouring Senegal or other WAEMU states."
+        ],
+        "status": "primary-tax-code-and-current-finance-law-retrieval-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Instituto Nacional de Previdência Social (INPS)",
+          "DGCI for payroll withholding"
+        ],
+        "framework": [
+          "National Social Security Law and Labour Code; current consolidated text required"
+        ],
+        "requirements": [
+          "Register employer and eligible workers with INPS and comply with contributions and declarations.",
+          "Operate applicable payroll withholding and employment records.",
+          "Verify employer/employee rates, wage ceilings, contribution branches and deadlines from INPS official schedules."
+        ],
+        "contributionRate": null,
+        "status": "inps-rates-and-remittance-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "General Labour Law (Lei Geral do Trabalho) and amendments; current consolidated text to verify",
+          "Occupational safety and workplace accident legislation"
+        ],
+        "requirements": [
+          "Comply with written employment terms, wage rules, working time, leave, termination, collective relations and foreign-worker permits.",
+          "Map labour inspection, workplace health and safety, work accident and social-security obligations from current decrees.",
+          "Do not copy Portuguese or other Lusophone-country employment rules."
+        ],
+        "status": "current-labour-law-version-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Electronic communications, cybercrime and privacy legislation; comprehensive data-protection statute and current regulator status not verified"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not infer absence of data protection law; obtain official Gazette and ARCT/telecom regulator materials.",
+          "Confirm controller/processor duties, data-subject rights, registration, breach reporting and international transfers before defining mandatory workflows.",
+          "Apply prudent security and retention controls without mislabelling them as statutory duties."
+        ],
+        "status": "primary-data-protection-and-cyber-law-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "National AML/CFT legislation and WAEMU regional AML/CFT framework"
+        ],
+        "authorities": [
+          "CENTIF-GB / national FIU; BCEAO and regional supervisors where applicable"
+        ],
+        "requirements": [
+          "Map CDD, UBO identification, PEP screening, record keeping, suspicious transaction reporting and sanctions obligations under current national transposition and regional instruments.",
+          "Confirm UBO register filing for companies and DNFBP scope."
+        ],
+        "status": "current-national-aml-transposition-fiu-and-ubo-register-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA"
+        ],
+        "requirements": [
+          "Maintain OHADA books and annual financial statements under SYSCOHADA.",
+          "Confirm statutory auditor thresholds, filings, annual approval, publication and record-retention periods under current Uniform Acts."
+        ],
+        "sourceUrls": [
+          "https://www.ohada.org/"
+        ],
+        "status": "ohada-accounting-framework-identified-audit-thresholds-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "WAEMU customs code and Common External Tariff",
+          "National customs, environment, mining, fisheries, forestry and sector laws"
+        ],
+        "requirements": [
+          "Apply WAEMU customs classification, valuation, origin, transit and import/export permit rules.",
+          "Fishing, mining, forestry, telecom, banking, insurance, tourism and public procurement require sector-specific authorisations.",
+          "Environmental assessment, coastal/marine protections, land use and waste controls require project/locality review."
+        ],
+        "status": "regional-customs-and-sector-framework-identified-national-permit-details-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGCI tax audits, assessments and collection",
+          "Labour inspection and employment enforcement",
+          "INPS contribution recovery",
+          "CENTIF-GB/FIU and financial supervisor enforcement",
+          "Customs, fisheries, mining and environmental sanctions"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty amounts are loaded without current national statute and effective-date verification.",
+        "status": "primary-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "OHADA Uniform Acts and SYSCOHADA",
+          "sourceUrl": "https://www.ohada.org/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official OHADA source; Guinea-Bissau is an OHADA member; check current act versions."
+        },
+        {
+          "instrument": "National tax, labour and social security primary texts",
+          "sourceUrl": "https://www.gov.gw/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official government portal; source documents not sufficiently exposed in this research pass; Gazette retrieval required."
+        }
+      ],
+      "verificationIssues": [
+        "Retrieve current General Tax Code, annual Finance Law, VAT rules and tax calendar from DGCI/Gazette.",
+        "Verify legal form registration workflow and CFE/RCCM filing fees/deadlines.",
+        "Obtain INPS contribution schedule and payroll due dates.",
+        "Confirm Labour Law consolidation, minimum wage, OHS and penalties.",
+        "Identify enacted personal-data protection law and competent regulator.",
+        "Verify national AML/CFT transposition, CENTIF-GB reporting rules and beneficial ownership register.",
+        "Confirm environmental, fisheries, mining and municipal licensing schedules."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "currency": "KES",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "Swahili"
+      ],
+      "subnationalModel": {
+        "units": [
+          "47 counties and county governments; sub-counties and municipalities"
+        ],
+        "legalEffect": "National corporate tax, VAT, company, employment, privacy and AML statutes apply nationally. County governments impose business permits, property rates, signage, public health, fire, planning and other devolved charges; county finance acts differ.",
+        "jurisdictionCaptureRequired": [
+          "county",
+          "subCounty",
+          "ward",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "County-specific Finance Acts and permit schedules are essential; do not model local fees as uniform nationally."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Business Registration Service (BRS)",
+          "Kenya Investment Authority (KenInvest)",
+          "Kenya Revenue Authority (KRA)",
+          "County governments"
+        ],
+        "framework": [
+          "Companies Act, 2015 (Cap. 486)",
+          "Business Registration Service Act, 2015",
+          "Investment Promotion Act, 2004"
+        ],
+        "requirements": [
+          "Register company and beneficial ownership particulars through BRS/eCitizen and comply with Companies Act filings.",
+          "Obtain KRA PIN and register relevant tax obligations; obtain county single business permit and premises/sector approvals.",
+          "Foreign investors should review investment, immigration/work permits and sector-specific ownership restrictions.",
+          "Maintain annual returns, registered office and statutory company registers."
+        ],
+        "sourceUrls": [
+          "https://brs.go.ke/",
+          "https://kenyalaw.org/legislation/"
+        ],
+        "status": "national-company-registration-framework-identified-county-licence-and-sector-permit-matrix-required"
+      },
+      "tax": {
+        "authority": "Kenya Revenue Authority (KRA)",
+        "primaryLaw": [
+          "Income Tax Act (Cap. 470), version 1 July 2026",
+          "Value Added Tax Act (Cap. 476), version 1 July 2026 and 2026 amendments",
+          "Tax Procedures Act (Cap. 469B), updated 1 September 2026",
+          "Finance Act 2026 and Finance Act 2025"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "The 2026 Finance Act amended the Income Tax Act; current entity and sector rates must be taken from KRA's 2026 consolidated text, not prior-year summaries."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT Act is amended by 2026 Act and rate orders; current rate, thresholds and effective dates must be read from KRA's 1 July 2026 consolidated version."
+        },
+        "obligations": [
+          "KRA reports Finance Act 2026 amendments to Income Tax, VAT, Excise, Tax Procedures and other laws; most effective 1 July 2026, some 1 September 2026, and new return filing timelines from 1 January 2027.",
+          "Use KRA's 2026 consolidated Acts and notices for corporate tax, instalments, VAT, withholding, PAYE, eTIMS/e-invoicing, excise and return filing.",
+          "Finance Act 2025 and 2026 amendments have staggered effective dates; each obligation must carry a statutory effective-from date."
+        ],
+        "sourceUrls": [
+          "https://www.kra.go.ke/finance-act-2026-what-it-means-for-you",
+          "https://itax.ke/directory/publications?category=acts",
+          "https://kenyalaw.org/legislation/"
+        ],
+        "status": "2026-finance-act-and-consolidated-tax-acts-identified-effective-date-and-return-calendar-transcription-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security Fund (NSSF)",
+          "Social Health Authority (SHA)",
+          "KRA for PAYE and housing levy"
+        ],
+        "framework": [
+          "NSSF Act, 2013 (as amended)",
+          "Social Health Insurance Act, 2023",
+          "Affordable Housing Act, 2024",
+          "Income Tax Act and current Finance Acts"
+        ],
+        "requirements": [
+          "Register employer and employees with NSSF and remit contributions under current phased rates and earnings limits.",
+          "Register eligible persons and remit statutory Social Health Insurance contributions under SHA rules.",
+          "Operate PAYE and other payroll levies under current legislation and KRA guidance; assess housing levy and any 2026 amendments.",
+          "Verify 2026/2027 thresholds, rates, filing deadlines and treatment of contractors/foreign workers."
+        ],
+        "contributionRate": null,
+        "status": "current-2026-nssf-sha-paye-and-housing-levy-rates-and-deadlines-require-consolidation"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Act, 2007 (Cap. 226)",
+          "Labour Institutions Act, 2007",
+          "Occupational Safety and Health Act, 2007",
+          "Work Injury Benefits Act, 2007"
+        ],
+        "requirements": [
+          "Comply with employment particulars, written contracts, wages, working time, leave, termination, redundancy, employee records and foreign contract rules.",
+          "The Employment Act requires employer records and annual employee returns; statutory filing details and exemptions must be followed.",
+          "Register workplaces where required, assess workplace risks, report accidents and maintain WIBA compensation insurance/claims procedures."
+        ],
+        "sourceUrls": [
+          "https://kenyalaw.org/akn/ke/act/2007/11/eng%402024-04-26"
+        ],
+        "status": "principal-employment-and-osh-statutes-identified-current-wage-orders-and-sector-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act, 2019 (Cap. 411C)",
+          "Data Protection (General) Regulations, 2021",
+          "Computer Misuse and Cybercrimes Act, 2018"
+        ],
+        "authority": "Office of the Data Protection Commissioner (ODPC)",
+        "requirements": [
+          "Register controllers and processors where statutory thresholds/categories require; maintain lawful processing, notices, data-subject rights, security and processor contracts.",
+          "Assess DPIAs, breach notification, DPO, cross-border transfer safeguards and retention obligations under the Act and regulations.",
+          "Cybersecurity, critical infrastructure and sector regulator requirements may apply in addition to privacy law."
+        ],
+        "sourceUrls": [
+          "https://kenyalaw.org/akn/ke/act/2019/24/eng%402022-12-31"
+        ],
+        "status": "data-protection-primary-law-identified-implementation-rules-and-sector-guidance-mapping-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Proceeds of Crime and Anti-Money Laundering Act, 2009 (POCAMLA), as amended",
+          "Companies Act and Companies (Beneficial Ownership Information) Regulations, 2020",
+          "Prevention of Terrorism Act and sanctions instruments"
+        ],
+        "authorities": [
+          "Financial Reporting Centre (FRC)",
+          "Central Bank of Kenya and relevant sector regulators",
+          "Business Registration Service"
+        ],
+        "requirements": [
+          "Obliged entities must implement risk-based CDD, UBO identification, PEP/sanctions screening, records, internal controls and STR reporting.",
+          "Companies must maintain and file beneficial ownership information under Companies Act requirements and applicable regulations.",
+          "Confirm 2026 amendments, reporting channels and sector-specific FRC directives."
+        ],
+        "status": "pocamla-and-company-bo-framework-identified-current-amendments-and-sector-directives-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act, 2015",
+          "Accountants Act, 2008",
+          "Applicable IFRS/IFRS for SMEs and ICPAK professional standards"
+        ],
+        "requirements": [
+          "Maintain accounting records, annual financial statements and statutory registers.",
+          "Audit exemptions and thresholds depend on company classification, public interest, group status and sector; verify current Companies Act provisions.",
+          "File annual returns and financial statements as required; preserve tax and employment records under separate statutes."
+        ],
+        "sourceUrls": [
+          "https://kenyalaw.org/legislation/"
+        ],
+        "status": "company-accounting-and-audit-obligations-require-threshold-and-retention-mapping"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "East African Community Customs Management Act, 2004 and EAC Common External Tariff",
+          "Environmental Management and Co-ordination Act, 1999",
+          "Sector laws and county Finance Acts"
+        ],
+        "requirements": [
+          "Apply EAC customs classification, valuation, origin, import/export controls and KRA customs procedures.",
+          "NEMA environmental licences and impact assessments apply to prescribed projects; county land-use and construction permits also apply.",
+          "Financial services, insurance, telecom, energy, health, education, transport, mining and gaming require sector licences.",
+          "Capture county Finance Act permits, fees and local rates by county and fiscal year."
+        ],
+        "status": "county-by-county-fee-schedules-and-sector-licence-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "KRA audits, assessments, penalties, interest, objection and Tax Appeals Tribunal processes",
+          "BRS company filing and beneficial ownership enforcement",
+          "ODPC enforcement and administrative penalties",
+          "FRC AML supervision and reporting enforcement",
+          "Labour, DOSHS, NSSF, SHA, NEMA and county enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "2026 Finance Act and 2027 filing timetable changes require article-level penalty and appeal mapping; do not use outdated penalty tables.",
+        "status": "2026-amendment-aware-sanctions-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "KRA Finance Act 2026 guidance",
+          "sourceUrl": "https://www.kra.go.ke/finance-act-2026-what-it-means-for-you",
+          "sourceDate": "2026",
+          "effectiveDate": "Most changes 2026-07-01; selected provisions 2026-09-01 and 2027-01-01",
+          "verification": "Official KRA guidance; verify every provision in Gazette and consolidated Acts."
+        },
+        {
+          "instrument": "Income Tax Act Cap. 470 consolidated to 1 July 2026",
+          "sourceUrl": "https://kenyalaw.org/akn/ke/act/1973/16",
+          "sourceDate": "2026-07-01",
+          "effectiveDate": null,
+          "verification": "Kenya Law latest version."
+        },
+        {
+          "instrument": "VAT Act Cap. 476 consolidated to 1 July 2026",
+          "sourceUrl": "https://kenyalaw.org/akn/ke/act/2013/35/eng%402026-07-01",
+          "sourceDate": "2026-07-01",
+          "effectiveDate": null,
+          "verification": "Kenya Law version; includes 2026 amendments."
+        },
+        {
+          "instrument": "Employment Act Cap. 226",
+          "sourceUrl": "https://kenyalaw.org/akn/ke/act/2007/11/eng%402024-04-26",
+          "sourceDate": "2024-04-26",
+          "effectiveDate": null,
+          "verification": "Kenya Law latest version in search."
+        },
+        {
+          "instrument": "Data Protection Act Cap. 411C",
+          "sourceUrl": "https://kenyalaw.org/akn/ke/act/2019/24/eng%402022-12-31",
+          "sourceDate": "2022-12-31",
+          "effectiveDate": "2019-11-25",
+          "verification": "Kenya Law text and commencement."
+        }
+      ],
+      "verificationIssues": [
+        "Transcribe all Finance Act 2026 amendments and effective dates into consolidated Income Tax, VAT, Tax Procedures and Excise rules.",
+        "Verify VAT rate orders 2026 and 2027 return filing timeline against official Gazette.",
+        "Update NSSF phased contribution bands, SHA contribution requirements, PAYE and housing levy rates.",
+        "Confirm current county Finance Acts and business permit/property rate schedules for all 47 counties.",
+        "Map Companies Act UBO filing, POCAMLA current amendments and FRC sector directives.",
+        "Verify ODPC registration thresholds, breach deadlines, cross-border transfer rules and sector guidance.",
+        "Map DOSHS workplace registration, WIBA insurance, wage orders and audit thresholds."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}
