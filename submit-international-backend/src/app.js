@@ -79,7 +79,7 @@ app.get('/health', async (req, res) => {
 });
 
 // Serve frontend build (for tunnel/production mode)
-const distPath = path.join(__dirname, '../../submit-international-frontend/dist');
+const distPath = path.join(__dirname, '../../submit-international-frontend/dist'); // Kept unpacked beside the backend in packaged desktop builds.
 app.use(express.static(distPath));
 app.get('*', (req, res, next) => {
   if (req.path.startsWith('/api') || req.path === '/health') return next();
