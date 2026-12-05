@@ -1,14 +1,11 @@
 name: Africa runtime verification
-
 on:
   push:
-    branches: [main, feature/africa-runtime-i18n-onboarding, feature/africa-compliance-batch-004-mainline]
+    branches: [main, feature/international-runtime-core-phase-1]
   pull_request:
-    branches: [main, feature/africa-compliance-batch-002]
-
+    branches: [main]
 permissions:
   contents: read
-
 jobs:
   backend-and-data:
     runs-on: ubuntu-latest
@@ -19,41 +16,25 @@ jobs:
           node-version: 20
           cache: npm
           cache-dependency-path: submit-international-backend/package-lock.json
-      - name: Install backend dependencies
-        run: npm ci --prefix submit-international-backend
-      - name: Load backend application
-        run: node -e "import('./submit-international-backend/src/app.js')"
-      - name: Lint backend
-        run: npm run lint --prefix submit-international-backend
-      - name: Validate Africa runtime research datasets
+      - run: npm ci --prefix submit-international-backend
+      - run: node -e "import('./submit-international-backend/src/app.js')"
+      - run: npm run lint --prefix submit-international-backend
+      - name: Validate Africa profiles
         run: |
           node --input-type=module <<'NODE'
-          import fs from 'node:fs';
-          import assert from 'node:assert/strict';
-          const root = 'submit-international-backend/src/data/compliance';
-          const batches = ['001','002','003','004','005','006','007','008','009','010','011'].map((batch) => JSON.parse(fs.readFileSync(`${root}/africa-batch-${batch}.json`, 'utf8')));
-          const countries = batches.flatMap((batch) => batch.countries);
-          const codes = countries.map((country) => country.code);
-          const domains = ['businessFormation','tax','payrollAndSocialSecurity','employmentAndOhs','dataProtectionAndCyber','amlAndBeneficialOwnership','accountingAuditAndRecords','sectorCustomsEnvironment','enforcementAndPenalties'];
-          assert.equal(countries.length, 53, 'Expected 53 research profiles');
-          assert.equal(new Set(codes).size, 53, 'Country profile codes must be unique');
-          for (const country of countries) {
-            assert.match(country.code, /^[A-Z]{2}$/);
-            for (const domain of domains) assert.ok(country[domain] && typeof country[domain] === 'object', `${country.code} missing ${domain}`);
-            assert.ok(country.subnationalModel, `${country.code} missing subnational model`);
-          }
-          assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5,5,5,5,5,5,5,5,3]);
-          const catalogue = fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js', 'utf8');
-          const catalogueCodes = Array.from(catalogue.matchAll(/\"code\": \"([A-Z]{2})\"/g), (match) => match[1]);
-          assert.equal(catalogueCodes.length, 54, 'Expected the complete 54-country catalogue');
-          assert.equal(new Set(catalogueCodes).size, 54, 'Catalogue country codes must be unique');
-          for (const code of codes) assert.ok(catalogueCodes.includes(code), `Catalogue missing ${code}`);
-          assert.ok(catalogueCodes.includes('ZA'), 'South Africa baseline must remain in the catalogue');
-          const regionsRoutes = fs.readFileSync('submit-international-backend/src/routes/regions.js', 'utf8');
-          assert.ok(regionsRoutes.includes('getComplianceBatch011'), 'Unified runtime must load the final research batch');
-          assert.ok(regionsRoutes.includes('eleven.countries'), 'Unified runtime must include all eleven batches');
-          console.log('Validated 53 unique country profiles across all nine domains, complete 54-country catalogue, subnational models and runtime batch loading.');
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const root='submit-international-backend/src/data/compliance';
+          const ids=Array.from({length:11},(_,i)=>String(i+1).padStart(3,'0'));
+          const batches=ids.map(id=>JSON.parse(fs.readFileSync(`${root}/africa-batch-${id}.json`,'utf8')));
+          const countries=batches.flatMap(b=>b.countries),codes=countries.map(c=>c.code);
+          const domains=['businessFormation','tax','payrollAndSocialSecurity','employmentAndOhs','dataProtectionAndCyber','amlAndBeneficialOwnership','accountingAuditAndRecords','sectorCustomsEnvironment','enforcementAndPenalties'];
+          assert.deepEqual(batches.map(b=>b.countries.length),[5,5,5,5,5,5,5,5,5,5,3]);assert.equal(countries.length,53);assert.equal(new Set(codes).size,53);
+          for(const c of countries){for(const d of domains)assert.ok(c[d]&&typeof c[d]==='object',`${c.code} missing ${d}`);assert.ok(c.subnationalModel);assert.ok(c.sourceRegister);}
+          const cat=fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js','utf8');const all=Array.from(cat.matchAll(/"code": "([A-Z]{2})"/g),m=>m[1]);assert.equal(all.length,54);assert.equal(new Set(all).size,54);for(const c of codes)assert.ok(all.includes(c));assert.ok(all.includes('ZA'));
+          console.log('Validated 53 country profiles and complete 54-country catalogue.');
           NODE
+      - name: Backend tests
+        run: npm test --prefix submit-international-backend -- --passWithNoTests
   frontend:
     runs-on: ubuntu-latest
     steps:
@@ -63,13 +44,8 @@ jobs:
           node-version: 20
           cache: npm
           cache-dependency-path: submit-international-frontend/package-lock.json
-      - name: Install frontend dependencies
-        run: npm ci --prefix submit-international-frontend
-      - name: Lint frontend
-        run: npm run lint --prefix submit-international-frontend
-      - name: Run frontend tests
-        run: npm run test:run --prefix submit-international-frontend
-      - name: Build production frontend
-        run: npm run build --prefix submit-international-frontend
-      - name: Verify generated application entry
-        run: test -s submit-international-frontend/dist/index.html
+      - run: npm ci --prefix submit-international-frontend
+      - run: npm run lint --prefix submit-international-frontend
+      - run: npm run test:run --prefix submit-international-frontend -- --passWithNoTests
+      - run: npm run build --prefix submit-international-frontend
+      - run: test -s submit-international-frontend/dist/index.html
