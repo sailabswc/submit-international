@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useSettingsStore } from '../stores/settingsStore';
 import { useAuthStore } from '../stores/authStore';
-import api from '../services/api';
 import { localeOptions } from '../i18n/africaLocales';
 import './PageStyles.css';
 
