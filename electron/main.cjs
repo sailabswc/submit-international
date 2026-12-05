@@ -64,6 +64,12 @@ function backendRoot() {
     : path.join(app.getAppPath(), 'submit-international-backend');
 }
 
+function frontendDistRoot() {
+  return app.isPackaged
+    ? path.join(process.resourcesPath, 'submit-international-frontend', 'dist')
+    : path.join(app.getAppPath(), 'submit-international-frontend', 'dist');
+}
+
 function backendEntry() {
   return path.join(backendRoot(), 'src', 'server.js');
 }
@@ -104,6 +110,11 @@ async function startBackend() {
     if (!fs.existsSync(entry)) {
       throw new Error(`Backend entry point was not packaged correctly: ${entry}`);
     }
+    const frontendDist = frontendDistRoot();
+    const frontendEntry = path.join(frontendDist, 'index.html');
+    if (!fs.existsSync(frontendEntry)) {
+      throw new Error(`Frontend build was not found: ${frontendEntry}. Run npm run build:frontend before launching the desktop app.`);
+    }
 
     let backendListening = false;
     let backendOutput = '';
@@ -120,7 +131,7 @@ async function startBackend() {
         NODE_ENV: app.isPackaged ? 'production' : 'development',
         DEMO_MODE: 'true',
         LOG_DIR: path.join(app.getPath('userData'), 'logs'),
-        FRONTEND_DIST_DIR: path.join(process.resourcesPath, 'submit-international-frontend', 'dist'),
+        FRONTEND_DIST_DIR: frontendDist,
       },
     });
     backendProcess = child;
