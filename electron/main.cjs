@@ -56,15 +56,23 @@ async function ollamaStatus() {
   }
 }
 
-function backendEntry() {
-  return path.join(app.getAppPath(), 'submit-international-backend', 'src', 'server.js');
+function backendRoot() {
+  // Child processes cannot use a virtual ASAR path as their working directory.
+  // electron-builder unpacks the backend and frontend into app.asar.unpacked.
+  return app.isPackaged
+    ? path.join(process.resourcesPath, 'app.asar.unpacked', 'submit-international-backend')
+    : path.join(app.getAppPath(), 'submit-international-backend');
 }
 
-async function waitForBackend(child, isListening, timeoutMs = 20000) {
+function backendEntry() {
+  return path.join(backendRoot(), 'src', 'server.js');
+}
+
+async function waitForBackend(child, isListening, getOutput, timeoutMs = 20000) {
   const started = Date.now();
   while (Date.now() - started < timeoutMs) {
     if (child.exitCode !== null || child.signalCode !== null) {
-      throw new Error(`The local application service stopped during startup (exit code ${child.exitCode ?? child.signalCode}). Check whether port ${API_PORT} is already in use.`);
+      throw new Error(`The local application service stopped during startup (exit code ${child.exitCode ?? child.signalCode}).\n\nBackend output:\n${getOutput() || '(no output captured)'}\n\nThis diagnostic helps distinguish a missing runtime/dependency from a port conflict.`);
     }
     if (isListening()) {
       try {
@@ -98,8 +106,10 @@ async function startBackend() {
     }
 
     let backendListening = false;
+    let backendOutput = '';
+    const appendOutput = (chunk) => { backendOutput = (backendOutput + chunk.toString()).slice(-12000); };
     const child = spawn(process.execPath, [entry], {
-      cwd: path.dirname(path.dirname(entry)),
+      cwd: backendRoot(),
       windowsHide: true,
       stdio: ['ignore', 'pipe', 'pipe'],
       env: {
@@ -113,18 +123,19 @@ async function startBackend() {
     });
     backendProcess = child;
     child.stdout.on('data', (chunk) => {
+      appendOutput(chunk);
       const output = chunk.toString();
       if (output.includes('API listening at')) backendListening = true;
       console.log('[SubMIT API]', output.trim());
     });
-    child.stderr.on('data', (chunk) => console.error('[SubMIT API]', chunk.toString().trim()));
-    child.on('error', (error) => console.error('[SubMIT API] Failed to start:', error));
+    child.stderr.on('data', (chunk) => { appendOutput(chunk); console.error('[SubMIT API]', chunk.toString().trim()); });
+    child.on('error', (error) => { appendOutput(`\\nProcess error: ${error.message}`); console.error('[SubMIT API] Failed to start:', error); });
     child.on('exit', (code) => {
       console.log('[SubMIT API] exited with code', code);
       if (backendProcess === child) backendProcess = null;
     });
 
-    await waitForBackend(child, () => backendListening);
+    await waitForBackend(child, () => backendListening, () => backendOutput);
     return { url: API_URL };
   })();
 
