@@ -150,6 +150,45 @@ export default function Dashboard() {
     );
   }
 
+  if ((user?.preferredCountryCode || 'ZA') !== 'ZA') {
+    const profile = jurisdictionProfile?.profile;
+    const domains = [
+      ['businessFormation', 'Company formation'],
+      ['tax', 'Tax & finance'],
+      ['payrollAndSocialSecurity', 'Payroll & social security'],
+      ['employmentAndOhs', 'Employment & OHS'],
+      ['dataProtectionAndCyber', 'Data protection & cybersecurity'],
+      ['amlAndBeneficialOwnership', 'AML & beneficial ownership'],
+      ['accountingAuditAndRecords', 'Accounting, audit & records'],
+      ['sectorCustomsEnvironment', 'Sector, customs & environment'],
+      ['enforcementAndPenalties', 'Enforcement & penalties'],
+    ];
+    return (
+      <div className="dashboard-container">
+        <div className="jurisdiction-context-banner">
+          <div><strong>Active jurisdiction: {user?.preferredCountryCode}</strong><span> · Interface language: {user?.preferredLocale || 'en-ZA'}</span>
+            <p>The South African dashboard, risk scores, deadlines and penalty estimates are disabled for this jurisdiction. No unverified foreign-country rules are used to calculate compliance results.</p>
+          </div>
+          <Link to="/africa-expansion">Manage country & language</Link>
+        </div>
+        <section className="jurisdiction-profile-summary">
+          <div><span className="dashboard-section-eyebrow">JURISDICTION RESEARCH STATUS</span>
+            <h2>{jurisdictionProfile?.catalogue?.name || user?.preferredCountryCode}</h2>
+            <p>{profile ? 'Research draft only. The profile is not an approved compliance engine and must not be used for statutory calculations or filings.' : 'No detailed country profile is available yet. This jurisdiction is catalogue-only.'}</p>
+          </div>
+          {profile && <div className="jurisdiction-profile-domains">{domains.map(([key, label]) => <div key={key}><strong>{label}</strong><span>{profile[key]?.status || 'Research draft / verification pending'}</span></div>)}</div>}
+          <Link to="/africa-expansion">Open full jurisdiction profile</Link>
+        </section>
+        <section className="jurisdiction-guard" role="status">
+          <div className="jurisdiction-guard__eyebrow">COUNTRY WORKSPACE NOT YET RELEASED</div>
+          <h2>Country-specific compliance operations are being prepared</h2>
+          <p>Registration, tax calculations, payroll, filing calendars, risk analytics and penalties will only be enabled after the country's laws, effective dates, thresholds and filing rules have passed primary-source verification, local legal review and functional testing.</p>
+          <Link to="/settings" className="jurisdiction-guard__secondary">Review jurisdiction settings</Link>
+        </section>
+      </div>
+    );
+  }
+
   return (
     <div className="dashboard-container">
       <div className="jurisdiction-context-banner"><div><strong>Active jurisdiction: {user?.preferredCountryCode || 'ZA'}</strong><span> · Interface language: {user?.preferredLocale || 'en-ZA'}</span><p>{(user?.preferredCountryCode || 'ZA') === 'ZA' ? 'South African compliance workspace remains active.' : 'Country profile context selected. The current core dashboard workflows remain South Africa-specific until each country module passes legal and functional release review.'}</p></div><Link to="/africa-expansion">Manage country & language</Link></div>
