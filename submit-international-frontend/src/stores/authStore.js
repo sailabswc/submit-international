@@ -11,6 +11,8 @@ const demoUser = {
   companyName: 'SA-iLabs',
   role: 'admin',
   companyId: 'local-demo-company',
+  preferredCountryCode: 'ZA',
+  preferredLocale: 'en-ZA',
 };
 
 export const useAuthStore = create((set) => ({
@@ -41,8 +43,9 @@ export const useAuthStore = create((set) => ({
 
   register: async (userData) => {
     if (DEMO_MODE) {
-      set({ user: demoUser, isAuthenticated: true, loading: false, error: null });
-      return { user: demoUser, token: 'local-demo-session' };
+      const user = { ...demoUser, preferredCountryCode: userData.countryCode || 'ZA', preferredLocale: userData.locale || 'en-ZA' };
+      set({ user, isAuthenticated: true, loading: false, error: null });
+      return { user, token: 'local-demo-session' };
     }
     set({ loading: true, error: null });
     try {
