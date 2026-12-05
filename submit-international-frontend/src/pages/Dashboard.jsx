@@ -1,5 +1,5 @@
 import { useEffect, useState, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { useComplianceStore } from '../stores/complianceStore';
 import { useAuthStore } from '../stores/authStore';
 import { useAIInsightsStore } from '../stores/aiInsightsStore';
@@ -142,6 +142,7 @@ export default function Dashboard() {
 
   return (
     <div className="dashboard-container">
+      <div className="jurisdiction-context-banner"><div><strong>Active jurisdiction: {user?.preferredCountryCode || 'ZA'}</strong><span> · Interface language: {user?.preferredLocale || 'en-ZA'}</span><p>{(user?.preferredCountryCode || 'ZA') === 'ZA' ? 'South African compliance workspace remains active.' : 'Country profile context selected. The current core dashboard workflows remain South Africa-specific until each country module passes legal and functional release review.'}</p></div><Link to="/africa-expansion">Manage country & language</Link></div>
 
       {/* Overdue Alert Toasts — from real data */}
       {activeAlerts.length > 0 && (
