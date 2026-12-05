@@ -780,3 +780,5 @@
   .fines-grid { grid-template-columns: 1fr; }
   .quick-nav-grid { grid-template-columns: 1fr; }
 }
+
+.jurisdiction-context-banner{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#eef5f7;border:1px solid #d6e4e8;border-radius:9px;padding:13px 16px;margin:0 0 18px;color:#17364b}.jurisdiction-context-banner p{font-size:12px;margin:5px 0 0;color:#536678}.jurisdiction-context-banner a{font-size:12px;font-weight:700;color:#087e80;white-space:nowrap}@media(max-width:650px){.jurisdiction-context-banner{align-items:flex-start;flex-direction:column}}
