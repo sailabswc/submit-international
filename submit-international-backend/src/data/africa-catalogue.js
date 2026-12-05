@@ -467,8 +467,8 @@ export const africanJurisdictions = [
     "code": "UG",
     "name": "Uganda",
     "region": "Eastern Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -476,8 +476,8 @@ export const africanJurisdictions = [
     "code": "ZM",
     "name": "Zambia",
     "region": "Eastern Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -485,8 +485,8 @@ export const africanJurisdictions = [
     "code": "ZW",
     "name": "Zimbabwe",
     "region": "Eastern Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   }
