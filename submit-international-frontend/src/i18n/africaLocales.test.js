@@ -3,7 +3,7 @@ import { africaTranslations, getAfricaText, getNavigationText, isRtlLocale, loca
 
 const southAfricanLocales = ['en-ZA','af-ZA','zu-ZA','xh-ZA','nso-ZA','tn-ZA','st-ZA','ts-ZA','ss-ZA','ve-ZA','nr-ZA'];
 const requiredAfricaKeys = ['eyebrow','title','subtitle','countries','search','selected','coverage','legal','sources','languages','save','saved','loading','error','notice','draft','baseline','pending','none','domains','formation','tax','payroll','labour','privacy','aml','accounting','sector','enforcement','issues','translation','translated','fallback','legalNotice'];
-const requiredNavigationKeys = ['dashboard','compliance','africa','calendar','filings','risk','roadmap','audit','industry','vault','integrations','whatsapp','emma','settings'];
+const requiredNavigationKeys = ['dashboard','compliance','africa','calendar','filings','risk','roadmap','audit','industry','vault','integrations','whatsapp','emma','settings','profile','logout'];
 
 describe('African locale foundations', () => {
   it('provides distinct locale options for all 11 South African official languages', () => {
