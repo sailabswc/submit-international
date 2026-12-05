@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useAIInsightsStore } from '../stores/aiInsightsStore';
 import { useComplianceStore } from '../stores/complianceStore';
+import Icon from '../components/Icon';
 import './PageStyles.css';
 
 const PORTAL_URLS = {
@@ -174,16 +175,16 @@ export default function FilingWorkflows() {
 
   return (
     <div className="page-container">
-      <div className="page-header">
-        <h1>📝 Filing Workflows</h1>
+      <div className="page-header page-header--trade">
+        <h1><Icon name="fileCheck" size={24} /> Filing Workflows</h1>
         <p>Step-by-step guided checklists for all South African compliance filings</p>
       </div>
 
       {/* AI Filing Guidance Panel */}
       {(filingGuidance || filingLoading) && (
-        <div className="section-card" style={{ borderLeft: '4px solid #6366f1', marginBottom: '24px' }}>
+        <div className="section-card" style={{ marginBottom: '24px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <h3 style={{ margin: 0 }}>🧠 Emma-i Filing Guide{guidanceType ? `: ${guidanceType}` : ''}</h3>
+            <h3 style={{ margin: 0 }}><Icon name="sparkles" size={17} /> Emma-i Filing Guide{guidanceType ? `: ${guidanceType}` : ''}</h3>
             <button onClick={() => setGuidanceType(null)} style={{ padding: '4px 10px', border: '1px solid #d1d5db', borderRadius: '6px', background: '#fff', cursor: 'pointer', fontSize: '0.8rem' }}>Close</button>
           </div>
           {filingLoading && <div style={{ textAlign: 'center', padding: '16px', color: '#64748b' }}>Emma-i is preparing your filing guide…</div>}
@@ -211,9 +212,9 @@ export default function FilingWorkflows() {
       )}
 
       <div className="workflow-stats">
-        <div className="stat-chip overdue">⚠ {workflows.filter((w) => w.status === 'overdue').length} Overdue</div>
-        <div className="stat-chip upcoming">⏰ {workflows.filter((w) => w.status === 'upcoming').length} Due Soon</div>
-        <div className="stat-chip future">📅 {workflows.filter((w) => w.status === 'current' || w.status === 'future').length} On Track / Future</div>
+        <div className="stat-chip overdue"><Icon name="warning" size={15} /> {workflows.filter((w) => w.status === 'overdue').length} Overdue</div>
+        <div className="stat-chip upcoming"><Icon name="clock" size={15} /> {workflows.filter((w) => w.status === 'upcoming').length} Due Soon</div>
+        <div className="stat-chip future"><Icon name="calendar" size={15} /> {workflows.filter((w) => w.status === 'current' || w.status === 'future').length} On Track / Future</div>
       </div>
 
       <div className="filter-bar">
@@ -276,11 +277,10 @@ export default function FilingWorkflows() {
                       <span className="btn-secondary" style={{ opacity: 0.6 }}>{wf.portal}</span>
                     )}
                     <button
-                      className="btn-secondary"
-                      style={{ background: '#6366f1', color: '#fff', borderColor: '#6366f1' }}
+                    className="btn-secondary assistant-button"
                       onClick={() => handleAskEmma(wf.name)}
                     >
-                      🧠 Ask Emma-i
+                    <Icon name="sparkles" size={15} /> Ask Emma-i
                     </button>
                   </div>
                   <p style={{ fontSize: 11, color: '#9ca3af', marginTop: 8 }}>Click a step to mark as complete. Progress is saved locally.</p>

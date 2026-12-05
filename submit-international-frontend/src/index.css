@@ -5,7 +5,6 @@
 :root {
   font-family: Inter, "Segoe UI", Arial, sans-serif;
   color: #172536;
-  background: #f3f6f9;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -42,7 +41,12 @@ html, body, #root { min-height: 100%; margin: 0; }
 body {
   min-width: 320px;
   font-family: Inter, "Segoe UI", Arial, sans-serif;
-  background: var(--canvas);
+  background-color: var(--canvas);
+  background-image: url('/assets/brand/classy-cladding.jpg');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
   color: var(--ink);
   line-height: 1.55;
   font-size: 14px;

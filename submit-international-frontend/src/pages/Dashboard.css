@@ -14,6 +14,15 @@
   font-size: 18px;
   color: #9ca3af;
 }
+.dashboard-status {
+  max-width: min(760px, calc(100% - 32px));
+  padding: 20px 24px;
+  border: 1px solid #d5e0e4;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(19, 42, 60, .08);
+}
+.dashboard-status--error { color: #b42318; }
 
 /* ===== Alert Toasts ===== */
 .alert-toasts {

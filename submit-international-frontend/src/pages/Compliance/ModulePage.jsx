@@ -1,19 +1,20 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useComplianceStore } from '../../stores/complianceStore';
+import Icon from '../../components/Icon';
 import toast from 'react-hot-toast';
 import './Compliance.css';
 
 const PROVENANCE = {
-  document:     { icon: '📄', label: 'Document',     cls: 'prov-document' },
-  api:          { icon: '🌐', label: 'API',           cls: 'prov-api' },
-  manual:       { icon: '✏️', label: 'Manual',        cls: 'prov-manual' },
-  non_compliant:{ icon: '⚠️', label: 'Non-Compliant', cls: 'prov-noncompliant' },
+  document:     { icon: 'fileCheck', label: 'Document',     cls: 'prov-document' },
+  api:          { icon: 'globe', label: 'API',           cls: 'prov-api' },
+  manual:       { icon: 'edit', label: 'Manual',        cls: 'prov-manual' },
+  non_compliant:{ icon: 'warning', label: 'Non-Compliant', cls: 'prov-noncompliant' },
 };
 
 function ProvenanceBadge({ dataSource }) {
   const p = PROVENANCE[dataSource] || PROVENANCE.non_compliant;
-  return <span className={`prov-badge ${p.cls}`}>{p.icon} {p.label}</span>;
+  return <span className={`prov-badge ${p.cls}`}><Icon name={p.icon} size={13} /> {p.label}</span>;
 }
 
 export default function ModulePage({ moduleId, moduleConfig }) {
@@ -76,14 +77,15 @@ export default function ModulePage({ moduleId, moduleConfig }) {
     <div className="module-page">
       <div className="module-header">
         <button className="back-button" onClick={() => navigate('/compliance')}>
-          &#8249; Back
+          <Icon name="chevronLeft" size={16} /> Back
         </button>
         <div className="module-title">
           <h1>{moduleConfig.name}</h1>
           <p>{moduleConfig.description}</p>
         </div>
         <button className="resolve-btn" onClick={handleResolve} disabled={resolving} title="Re-scan documents and APIs to update data sources">
-          {resolving ? '⏳ Resolving…' : '🔄 Resolve Sources'}
+          <Icon name={resolving ? 'clock' : 'refresh'} size={16} />
+          {resolving ? 'Resolving…' : 'Resolve Sources'}
         </button>
       </div>
 

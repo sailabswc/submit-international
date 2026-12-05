@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useAIInsightsStore } from '../stores/aiInsightsStore';
 import { useComplianceStore } from '../stores/complianceStore';
+import Icon from '../components/Icon';
 import './PageStyles.css';
 
 // Standard SA compliance maturity framework — milestones are instructional; user ticks them off.
@@ -129,20 +130,20 @@ export default function MaturityRoadmap() {
   return (
     <div className="page-container">
       <div className="page-header">
-        <h1>🎯 Compliance Maturity Roadmap</h1>
+        <h1><Icon name="target" size={24} /> Compliance Maturity Roadmap</h1>
         <p>Track your journey from basic registration to full compliance optimisation</p>
       </div>
 
       {/* AI Maturity Guidance */}
-      <div className="section-card" style={{ borderLeft: '4px solid #6366f1', marginBottom: '24px' }}>
+      <div className="section-card ai-guidance-card">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-          <h3 style={{ margin: 0 }}>🧠 Emma-i Maturity Guidance</h3>
+          <h3 style={{ margin: 0 }}><Icon name="sparkles" size={18} /> Emma-i Maturity Guidance</h3>
           <button
             onClick={() => fetchMaturityAdvice(currentLevel?.level || 1)}
             disabled={maturityLoading}
-            style={{ padding: '6px 14px', border: '1px solid #d1d5db', borderRadius: '6px', background: '#fff', cursor: 'pointer', fontSize: '0.82rem' }}
+            className="btn-secondary"
           >
-            {maturityLoading ? 'Analyzing…' : 'Refresh'}
+            <Icon name="refresh" size={14} /> {maturityLoading ? 'Analyzing…' : 'Refresh'}
           </button>
         </div>
         {maturityLoading && <div style={{ textAlign: 'center', padding: '16px', color: '#64748b' }}>Emma-i is assessing your maturity level…</div>}
@@ -190,7 +191,7 @@ export default function MaturityRoadmap() {
         </div>
         <div className="maturity-progress-bar">
           <div className="progress-track">
-            <div className="progress-fill" style={{ width: `${progressPercent}%` }} />
+            <div className="progress-fill" style={{ transform: `scaleX(${progressPercent / 100})` }} />
           </div>
           <span>{completedMilestones}/{totalMilestones} milestones ticked ({progressPercent}%)</span>
           <p style={{ fontSize: 11, color: '#9ca3af', marginTop: 4 }}>Click milestones to mark as complete. Progress is saved locally.</p>

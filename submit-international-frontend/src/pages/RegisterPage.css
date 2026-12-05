@@ -3,7 +3,7 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: transparent;
   padding: 20px;
 }
 
@@ -149,6 +149,17 @@
   cursor: pointer;
   transition: all 0.2s ease;
   margin-top: 8px;
+}
+
+.demo-registration-notice > p {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.demo-return-link {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
 }
 
 .register-button:hover:not(:disabled) {
