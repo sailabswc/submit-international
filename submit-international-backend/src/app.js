@@ -12,6 +12,7 @@ import sarsRoutes from './routes/sars.js';
 import adminRoutes from './routes/admin.js';
 import aiSettingsRoutes from './routes/aiSettings.js';
 import documentRoutes from './routes/documents.js';
+import regionsRoutes from './routes/regions.js';
 import { errorHandler } from './middleware/errorHandler.js';
 import { requestLogger } from './middleware/requestLogger.js';
 import { healthCheck } from './config/database.js';
@@ -54,6 +55,8 @@ app.use('/api/sars', sarsRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/ai-settings', aiSettingsRoutes);
 app.use('/api/documents', documentRoutes);
+// Additive Africa jurisdiction and language catalogue; existing routes remain unchanged.
+app.use('/api/regions', regionsRoutes);
 
 // Version endpoint — used by connected clients to detect new builds
 app.get('/api/version', (req, res) => {

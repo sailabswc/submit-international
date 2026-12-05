@@ -1,0 +1,38 @@
+import { Router } from 'express';
+import { africanJurisdictions, languageCatalogue, southAfricanOfficialLanguages } from '../data/africa-catalogue.js';
+
+const router = Router();
+
+// Read-only catalogue endpoints. They do not modify or replace existing compliance modules.
+router.get('/countries', (_req, res) => res.json({
+  success: true,
+  total: africanJurisdictions.length,
+  data: africanJurisdictions,
+  note: 'Country catalogue only. Country-specific legal obligations are not published until verified against official sources.',
+}));
+
+router.get('/countries/:code', (req, res) => {
+  const code = String(req.params.code || '').toUpperCase();
+  const country = africanJurisdictions.find((item) => item.code === code);
+  if (!country) return res.status(404).json({ success: false, error: 'Jurisdiction not found' });
+  return res.json({ success: true, data: country });
+});
+
+router.get('/languages', (_req, res) => res.json({
+  success: true,
+  southAfricanOfficialLanguages,
+  total: languageCatalogue.length,
+  data: languageCatalogue,
+  note: 'This is a language catalogue, not a claim of complete UI or legal translation coverage.',
+}));
+
+router.get('/coverage', (_req, res) => res.json({
+  success: true,
+  africaCountryCount: africanJurisdictions.length,
+  southAfricaBaseline: 'existing-content-requires-regression-review',
+  researchPending: africanJurisdictions.filter((item) => item.coverageStatus === 'research-pending').length,
+  languageCatalogueCount: languageCatalogue.length,
+  publishedNonSouthAfricanLegalModules: 0,
+}));
+
+export default router;

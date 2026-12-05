@@ -19,6 +19,7 @@ const NAVIGATION_ITEMS = [
       { path: '/compliance/tax-engine', label: 'Tax Engine' },
     ],
   },
+  { path: '/africa-expansion', label: 'Africa Expansion', icon: '\u{1F30D}' },
   { path: '/calendar', label: 'Calendar', icon: '\u{1F4C5}' },
   { path: '/filing-workflows', label: 'Filing Workflows', icon: '\u{1F4DD}' },
   { path: '/risk-analytics', label: 'Risk Analytics', icon: '\u{1F4C8}' },

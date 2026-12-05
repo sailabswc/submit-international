@@ -20,6 +20,7 @@ import Integrations from './pages/Integrations';
 import WhatsAppAlerts from './pages/WhatsAppAlerts';
 import IndustryIntel from './pages/IndustryIntel';
 import Settings from './pages/Settings';
+import AfricaExpansion from './pages/AfricaExpansion';
 import { useAuthStore } from './stores/authStore';
 import { startUpdateCheck } from './services/updateService';
 import './App.css';
@@ -72,6 +73,7 @@ function App() {
           <Route path="/whatsapp-alerts" element={<WhatsAppAlerts />} />
           <Route path="/industry-intel" element={<IndustryIntel />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/africa-expansion" element={<AfricaExpansion />} />
           <Route path="/admin/*" element={<AdminPanel />} />
         </Route>
 
