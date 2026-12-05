@@ -31,21 +31,21 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const root = 'submit-international-backend/src/data/compliance';
-          const batches = ['001','002','003','004','005','006','007'].map((batch) => JSON.parse(fs.readFileSync(`${root}/africa-batch-${batch}.json`, 'utf8')));
+          const batches = ['001','002','003','004','005','006','007','008'].map((batch) => JSON.parse(fs.readFileSync(`${root}/africa-batch-${batch}.json`, 'utf8')));
           const countries = batches.flatMap((batch) => batch.countries);
           const codes = countries.map((country) => country.code);
           const domains = ['businessFormation','tax','payrollAndSocialSecurity','employmentAndOhs','dataProtectionAndCyber','amlAndBeneficialOwnership','accountingAuditAndRecords','sectorCustomsEnvironment','enforcementAndPenalties'];
-          assert.equal(countries.length, 35, 'Expected 35 research profiles');
-          assert.equal(new Set(codes).size, 35, 'Country profile codes must be unique');
+          assert.equal(countries.length, 40, 'Expected 40 research profiles');
+          assert.equal(new Set(codes).size, 40, 'Country profile codes must be unique');
           for (const country of countries) {
             assert.match(country.code, /^[A-Z]{2}$/);
             for (const domain of domains) assert.ok(country[domain] && typeof country[domain] === 'object', `${country.code} missing ${domain}`);
             assert.ok(country.subnationalModel, `${country.code} missing subnational model`);
           }
-          assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5,5,5,5,5]);
+          assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5,5,5,5,5,5]);
           const catalogue = fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js', 'utf8');
           for (const code of codes) assert.ok(catalogue.includes(`"code": "${code}"`), `Catalogue missing ${code}`);
-          console.log('Validated 35 unique country profiles, nine compliance domains, subnational models and catalogue entries.');
+          console.log('Validated 40 unique country profiles, nine compliance domains, subnational models and catalogue entries.');
           NODE
   frontend:
     runs-on: ubuntu-latest
