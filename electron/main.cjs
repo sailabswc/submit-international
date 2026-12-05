@@ -120,6 +120,7 @@ async function startBackend() {
         NODE_ENV: app.isPackaged ? 'production' : 'development',
         DEMO_MODE: 'true',
         LOG_DIR: path.join(app.getPath('userData'), 'logs'),
+        FRONTEND_DIST_DIR: path.join(process.resourcesPath, 'submit-international-frontend', 'dist'),
       },
     });
     backendProcess = child;
