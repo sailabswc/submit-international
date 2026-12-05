@@ -8,7 +8,8 @@
     "dev:desktop": "electron .",
     "build:frontend": "npm run build --prefix submit-international-frontend",
     "install:backend": "npm install --omit=dev --prefix submit-international-backend",
-    "dist:win": "npm run install:backend && npm run build:frontend && electron-builder --win nsis"
+    "dist:win": "npm run install:backend && npm run install:frontend && npm run build:frontend && electron-builder --win nsis",
+    "install:frontend": "npm install --prefix submit-international-frontend"
   },
   "devDependencies": {
     "electron": "^33.2.1",
@@ -18,7 +19,9 @@
     "appId": "com.sailabs.submitinternational",
     "productName": "SubMIT International",
     "asar": true,
-    "directories": { "output": "release" },
+    "directories": {
+      "output": "release"
+    },
     "files": [
       "electron/**/*",
       "submit-international-backend/src/**/*",
@@ -26,8 +29,19 @@
       "submit-international-backend/node_modules/**/*",
       "submit-international-frontend/dist/**/*"
     ],
-    "extraMetadata": { "main": "electron/main.cjs" },
-    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }] },
+    "extraMetadata": {
+      "main": "electron/main.cjs"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
