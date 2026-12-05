@@ -4,6 +4,7 @@ import db from '../config/database.js';
 import { AppError } from '../middleware/errorHandler.js';
 
 const router = Router();
+router.get('/health', (_req, res) => res.json({ status: 'ready', module: 'companies' }));
 function authenticate(req, _res, next) {
   if (process.env.DEMO_MODE === 'true' && req.headers.authorization === 'Bearer local-demo-session') {
     req.user = { id: 'local-demo-admin', companyId: null, role: 'admin' };
@@ -71,5 +72,4 @@ router.put('/:id', async (req, res, next) => {
     return res.json({ success: true, data: row });
   } catch (error) { return next(error); }
 });
-router.get('/health', (_req, res) => res.json({ status: 'ready', module: 'companies' }));
 export default router;
