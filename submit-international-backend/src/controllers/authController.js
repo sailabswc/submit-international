@@ -9,10 +9,10 @@ const JWT_EXPIRY = '24h';
 // Additive user preference columns; safe for existing installations and existing users.
 let preferenceSchemaReady;
 const ensurePreferenceSchema = () => {
-  if (!preferenceSchemaReady) preferenceSchemaReady = db.none(`
-    ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_country_code VARCHAR(2) NOT NULL DEFAULT 'ZA';
-    ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_locale VARCHAR(16) NOT NULL DEFAULT 'en-ZA';
-  `).catch((error) => { preferenceSchemaReady = null; throw error; });
+  if (!preferenceSchemaReady) preferenceSchemaReady = (async () => {
+    await db.none("ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_country_code VARCHAR(2) NOT NULL DEFAULT 'ZA'");
+    await db.none("ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_locale VARCHAR(16) NOT NULL DEFAULT 'en-ZA'");
+  })().catch((error) => { preferenceSchemaReady = null; throw error; });
   return preferenceSchemaReady;
 };
 
