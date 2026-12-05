@@ -9,9 +9,11 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const complianceBatchPath = path.resolve(__dirname, '../data/compliance/africa-batch-001.json');
 const complianceBatch002Path = path.resolve(__dirname, '../data/compliance/africa-batch-002.json');
 const complianceBatch003Path = path.resolve(__dirname, '../data/compliance/africa-batch-003.json');
+const complianceBatch004Path = path.resolve(__dirname, '../data/compliance/africa-batch-004.json');
 let complianceBatch001Promise;
 let complianceBatch002Promise;
 let complianceBatch003Promise;
+let complianceBatch004Promise;
 const getComplianceBatch001 = () => {
   if (!complianceBatch001Promise) {
     complianceBatch001Promise = readFile(complianceBatchPath, 'utf8').then((raw) => JSON.parse(raw));
@@ -21,6 +23,10 @@ const getComplianceBatch001 = () => {
 const getComplianceBatch003 = () => {
   if (!complianceBatch003Promise) complianceBatch003Promise = readFile(complianceBatch003Path, 'utf8').then((raw) => JSON.parse(raw));
   return complianceBatch003Promise;
+};
+const getComplianceBatch004 = () => {
+  if (!complianceBatch004Promise) complianceBatch004Promise = readFile(complianceBatch004Path, 'utf8').then((raw) => JSON.parse(raw));
+  return complianceBatch004Promise;
 };
 const getComplianceBatch002 = () => {
   if (!complianceBatch002Promise) {
@@ -95,6 +101,20 @@ router.get('/countries/:code/compliance', async (req, res, next) => {
 });
 
 
+router.get('/compliance/batches/004', async (_req, res, next) => {
+  try { return res.json({ success: true, data: await getComplianceBatch004() }); }
+  catch (error) { return next(error); }
+});
+router.get('/countries/:code/compliance-batch-004', async (req, res, next) => {
+  try {
+    const code = String(req.params.code || '').toUpperCase();
+    const batch = await getComplianceBatch004();
+    const country = batch.countries.find((item) => item.code === code);
+    if (!country) return res.status(404).json({ success: false, error: 'Research profile not found in batch 004' });
+    return res.json({ success: true, data: country });
+  } catch (error) { return next(error); }
+});
+
 router.get('/compliance/batches/003', async (_req, res, next) => {
   try { return res.json({ success: true, data: await getComplianceBatch003() }); }
   catch (error) { return next(error); }
@@ -115,8 +135,8 @@ router.get('/runtime/:code', async (req, res, next) => {
     const catalogue = africanJurisdictions.find((item) => item.code === code);
     if (!catalogue) return res.status(404).json({ success: false, error: 'Jurisdiction not found' });
     if (code === 'ZA') return res.json({ success: true, data: { catalogue, profile: null, source: 'existing-south-africa-baseline', note: 'Existing South African compliance modules remain authoritative and unchanged.' } });
-    const [one, two, three] = await Promise.all([getComplianceBatch001(), getComplianceBatch002(), getComplianceBatch003()]);
-    const profile = [...one.countries, ...two.countries, ...three.countries].find((item) => item.code === code) || null;
+    const [one, two, three, four] = await Promise.all([getComplianceBatch001(), getComplianceBatch002(), getComplianceBatch003(), getComplianceBatch004()]);
+    const profile = [...one.countries, ...two.countries, ...three.countries, ...four.countries].find((item) => item.code === code) || null;
     return res.json({ success: true, data: { catalogue, profile, source: profile ? 'research-profile' : 'catalogue-only', publicationStatus: profile?.coverageStatus || catalogue.legalContentStatus, note: profile ? 'Research profile only. Verify every legal obligation against current official sources before operational reliance.' : 'No country compliance profile is currently available.' } });
   } catch (error) { return next(error); }
 });
