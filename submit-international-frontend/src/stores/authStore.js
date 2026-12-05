@@ -1,36 +1,49 @@
 import { create } from 'zustand';
 import api from '../services/api';
 
+const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true';
+const demoUser = {
+  id: 'local-demo-admin',
+  email: 'admin@submit.local',
+  firstName: 'SubMIT',
+  lastName: 'Administrator',
+  fullName: 'SubMIT Administrator',
+  companyName: 'SA-iLabs',
+  role: 'admin',
+  companyId: 'local-demo-company',
+};
+
 export const useAuthStore = create((set) => ({
-  user: null,
-  isAuthenticated: !!localStorage.getItem('token'),
+  user: DEMO_MODE ? demoUser : null,
+  isAuthenticated: DEMO_MODE || !!localStorage.getItem('token'),
   loading: false,
   error: null,
 
   login: async (email, password) => {
+    if (DEMO_MODE) {
+      const user = { ...demoUser, email: email || demoUser.email };
+      localStorage.setItem('token', 'local-demo-session');
+      set({ user, isAuthenticated: true, loading: false, error: null });
+      return { user, token: 'local-demo-session' };
+    }
     set({ loading: true, error: null });
     try {
       const { data } = await api.post('/auth/login', { email, password });
       localStorage.setItem('token', data.token);
-      set({
-        user: data.user,
-        isAuthenticated: true,
-        loading: false,
-        error: null,
-      });
+      set({ user: data.user, isAuthenticated: true, loading: false, error: null });
       return data;
     } catch (error) {
-      const errorMessage = error.response?.data?.message || 'Login failed';
-      set({
-        loading: false,
-        error: errorMessage,
-        isAuthenticated: false,
-      });
+      const errorMessage = error.response?.data?.message || error.message || 'Login failed';
+      set({ loading: false, error: errorMessage, isAuthenticated: false });
       throw error;
     }
   },
 
   register: async (userData) => {
+    if (DEMO_MODE) {
+      set({ user: demoUser, isAuthenticated: true, loading: false, error: null });
+      return { user: demoUser, token: 'local-demo-session' };
+    }
     set({ loading: true, error: null });
     try {
       const { data } = await api.post('/auth/register', {
@@ -39,46 +52,38 @@ export const useAuthStore = create((set) => ({
         fullName: `${userData.firstName} ${userData.lastName}`,
         companyName: userData.companyName,
       });
-
       localStorage.setItem('token', data.token);
-      set({
-        user: data.user,
-        isAuthenticated: true,
-        loading: false,
-        error: null,
-      });
+      set({ user: data.user, isAuthenticated: true, loading: false, error: null });
       return data;
     } catch (error) {
-      const errorMessage = error.response?.data?.message || 'Registration failed';
-      set({
-        loading: false,
-        error: errorMessage,
-        isAuthenticated: false,
-      });
+      const errorMessage = error.response?.data?.message || error.message || 'Registration failed';
+      set({ loading: false, error: errorMessage, isAuthenticated: false });
       throw error;
     }
   },
 
   logout: () => {
+    if (DEMO_MODE) {
+      set({ user: demoUser, isAuthenticated: true, error: null });
+      return;
+    }
     localStorage.removeItem('token');
     set({ user: null, isAuthenticated: false, error: null });
   },
 
   fetchUser: async () => {
+    if (DEMO_MODE) {
+      set({ user: demoUser, isAuthenticated: true, error: null });
+      return;
+    }
     try {
       const { data } = await api.get('/auth/me');
       set({ user: data, isAuthenticated: true, error: null });
-    } catch (error) {
+    } catch {
       localStorage.removeItem('token');
-      set({
-        isAuthenticated: false,
-        user: null,
-        error: 'Session expired',
-      });
+      set({ isAuthenticated: false, user: null, error: 'Session expired' });
     }
   },
 
-  clearError: () => {
-    set({ error: null });
-  },
+  clearError: () => set({ error: null }),
 }));

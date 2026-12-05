@@ -1,0 +1,26 @@
+name: Build 001.2 verification
+
+on:
+  push:
+    branches: [main, build-001-2-stabilisation]
+  pull_request:
+    branches: [main]
+
+jobs:
+  windows-compatible-node-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install backend dependencies
+        run: npm ci --prefix submit-international-backend
+      - name: Verify backend can load
+        run: node -e "import('./submit-international-backend/src/app.js')"
+      - name: Install frontend dependencies
+        run: npm ci --prefix submit-international-frontend
+      - name: Build production frontend
+        run: npm run build --prefix submit-international-frontend
+      - name: Verify generated SPA entry
+        run: test -s submit-international-frontend/dist/index.html
