@@ -57,6 +57,8 @@ export const login = async (req, res, next) => {
         lastName: user.last_name,
         companyName: user.company_name,
         companyId: user.company_id,
+        preferredCountryCode: user.preferred_country_code || 'ZA',
+        preferredLocale: user.preferred_locale || 'en-ZA',
       },
     });
   } catch (error) {
