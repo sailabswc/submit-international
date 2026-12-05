@@ -1,0 +1,1091 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-004",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "A country profile is not production-verified until every applicable topic has current official primary law, commencement/effective date, responsible regulator, enforcement mechanism, subnational scope where relevant, and reviewer sign-off. Unknown values remain null; no deadlines, rates or penalties are inferred.",
+  "countries": [
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "currency": "XAF",
+      "officialWorkingLanguageForLegalSources": [
+        "Spanish",
+        "French",
+        "Portuguese"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Continental Region (Río Muni)",
+          "Bioko Norte",
+          "Bioko Sur",
+          "Annobón",
+          "Litoral",
+          "Centro Sur",
+          "Kie-Ntem",
+          "Wele-Nzas",
+          "Insular municipalities"
+        ],
+        "legalEffect": "Tax, company and labour rules are principally national. Island/municipal land use, premises, environmental and activity permits may require location-specific authorisations. Hydrocarbon and other strategic projects have distinct sector regimes.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "province",
+          "municipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No province-specific corporate tax rate is asserted; obtain local permit schedules and applicable regional administrative rules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Ministerio de Comercio",
+          "Registro de Empresas / competent commercial registry",
+          "Ventanilla Única Empresarial where operational",
+          "Administración Tributaria"
+        ],
+        "framework": [
+          "Companies and commercial legislation (consolidated current text to obtain)",
+          "General Tax Law No. 1/2024 of 19 November 2024",
+          "OHADA membership and applicable Uniform Acts must be confirmed against current treaty/depositary status before relying on them"
+        ],
+        "requirements": [
+          "Determine legal form, ownership and any foreign-investment or strategic-sector restrictions before incorporation.",
+          "Register constitutive documents with the competent company/commercial registry and obtain tax identification and required commercial authorisations.",
+          "Complete tax registration and obtain municipal/premises and sector permits before operations.",
+          "Confirm current one-stop-shop workflow, beneficial-owner disclosure and post-incorporation filing obligations with the competent registry."
+        ],
+        "sourceUrls": [
+          "https://www.guineaecuatorialpress.com/"
+        ],
+        "status": "national-framework-and-2024-tax-law-identified-registry-procedure-and-company-law-consolidation-pending"
+      },
+      "tax": {
+        "authority": "Administración Tributaria / Ministry responsible for Finance",
+        "primaryLaw": [
+          "General Tax Law No. 1/2024 of 19 November 2024",
+          "Annual Finance Laws and implementing ministerial orders"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not activate a CIT rate from secondary summaries; transcribe the current 2024 General Tax Law and subsequent Finance Law amendments first."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT is governed by the current General Tax Law; the rate, exemptions, registration thresholds and return cadence must be transcribed from the consolidated official text."
+        },
+        "obligations": [
+          "Order No. 04/2025 of 5 September 2025 requires VAT to be reflected on invoices for taxable supplies; confirm exact scope, commencement and exceptions from the order and Tax Law.",
+          "Maintain tax registration, compliant invoices, accounting records and returns required for each tax and taxpayer category.",
+          "Confirm annual tax returns, advance payments, withholding, VAT periods and payment deadlines directly from current official calendar."
+        ],
+        "sourceUrls": [
+          "https://www.guineaecuatorialpress.com/noticias/orden_ministerial_relativa_al_iva"
+        ],
+        "status": "2024-general-tax-law-and-2025-vat-invoice-order-identified-rates-and-filing-calendar-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Instituto de Seguridad Social (INSESO)",
+          "Ministry responsible for Labour"
+        ],
+        "framework": [
+          "National social-security legislation and implementing regulations (current consolidated text required)"
+        ],
+        "requirements": [
+          "Register employer and covered workers with INSESO before/at the legally prescribed commencement of employment.",
+          "Withhold and remit applicable employee contributions and pay employer contributions using current contribution bases and schedules.",
+          "Maintain payroll, employment, accident and contribution records; confirm expatriate coverage and bilateral social-security arrangements."
+        ],
+        "contributionRate": null,
+        "status": "contribution-rates-ceilings-and-remittance-deadlines-pending-primary-source-review"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Current national Labour Law and implementing regulations (consolidated text and amendments required)",
+          "Occupational health, safety and workplace accident legislation"
+        ],
+        "requirements": [
+          "Use written employment terms and comply with statutory rules on wages, working time, leave, termination, worker representation and foreign workers.",
+          "Maintain workplace risk controls, incident reporting and occupational health arrangements appropriate to activity.",
+          "Do not apply legacy labour provisions until repeal, replacement and commencement status is confirmed."
+        ],
+        "enforcement": [
+          "Labour inspectorate and competent courts"
+        ],
+        "status": "current-labour-code-version-and-article-level-obligations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Current personal-data protection and electronic communications laws require official Gazette review"
+        ],
+        "authority": null,
+        "requirements": [
+          "No reliable comprehensive current data-protection statute and regulator mapping is established in this research pass.",
+          "Do not infer that no data-protection law exists. Confirm constitutional, sectoral, telecom, cybercrime, confidentiality and cross-border transfer provisions before defining controls."
+        ],
+        "status": "primary-law-and-regulator-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "National AML/CFT legislation and CEMAC regional instruments, as applicable; current consolidated national enactments to verify"
+        ],
+        "authorities": [
+          "BEAC and COBAC for relevant financial-sector supervision; national FIU designation and current reporting channels to verify"
+        ],
+        "requirements": [
+          "Map CDD, beneficial-owner identification, PEP screening, record retention, suspicious transaction reporting and sanctions screening by obliged-entity class.",
+          "Confirm national UBO registry or disclosure requirements; do not assume a public central register."
+        ],
+        "status": "national-aml-statute-fiu-and-ubo-mechanism-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "National accounting legislation and any applicable OHADA/CEMAC accounting framework; applicability and current SYSCOHADA status must be confirmed"
+        ],
+        "requirements": [
+          "Identify applicable accounting framework by entity type and sector; preserve statutory books, invoices and supporting documents.",
+          "Confirm annual accounts approval, filing/publication, auditor appointment thresholds and retention periods from current company/accounting law."
+        ],
+        "status": "accounting-framework-and-audit-thresholds-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "CEMAC customs framework and national customs legislation",
+          "Hydrocarbons, mining, forestry, telecom, banking, insurance and environmental laws"
+        ],
+        "requirements": [
+          "Import/export requires customs classification, declarations, origin and valuation compliance; check CEMAC tariff and national controls.",
+          "Oil and gas, mining, forestry, financial services and telecom activity require sector authorisations and may impose local-content, reporting and environmental obligations.",
+          "Screen projects for environmental assessment, land and community approvals and waste/emissions controls."
+        ],
+        "status": "sector-specific-licensing-and-environmental-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Tax reassessment, late-payment and invoice-compliance enforcement under the 2024 General Tax Law",
+          "Labour and social-security inspections and contribution recovery",
+          "Customs and sector-regulator enforcement; criminal proceedings where prescribed"
+        ],
+        "penaltyValues": null,
+        "note": "No monetary penalty is enabled until the exact current article, amendment, effective date and responsible authority are recorded.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "General Tax Law No. 1/2024 of 19 November 2024",
+          "sourceUrl": "https://www.guineaecuatorialpress.com/noticias/orden_ministerial_relativa_al_iva",
+          "sourceDate": "2025-09-05",
+          "effectiveDate": null,
+          "verification": "Government publication references the 2024 law; obtain the official full law and Gazette copy."
+        },
+        {
+          "instrument": "Ministerial Order No. 04/2025 of 5 September 2025 (VAT invoice display)",
+          "sourceUrl": "https://www.guineaecuatorialpress.com/noticias/orden_ministerial_relativa_al_iva",
+          "sourceDate": "2025-09-05",
+          "effectiveDate": "2025-09-05 (publication date; commencement clause to confirm)",
+          "verification": "Official Government publication; full scope and exceptions require legal review."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain official full text and commencement provisions of General Tax Law No. 1/2024 and all 2025/2026 amendments.",
+        "Verify current corporate and VAT rates, thresholds, exemptions, filing cadence and tax deadlines.",
+        "Confirm company registry law, foreign-investment requirements and OHADA applicability.",
+        "Verify INSESO contribution rates, wage bases, ceilings and payment calendar.",
+        "Identify current Labour Code and OHS implementing regulations.",
+        "Verify data-protection, AML/FIU and beneficial-owner registry rules.",
+        "Confirm accounting framework, auditor thresholds and customs/sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "currency": "ERN",
+      "officialWorkingLanguageForLegalSources": [
+        "Tigrinya",
+        "Arabic",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Central",
+          "Anseba",
+          "Gash-Barka",
+          "Debub",
+          "Northern Red Sea",
+          "Southern Red Sea regions; municipalities"
+        ],
+        "legalEffect": "Core commercial, tax, labour and licensing framework is national. Regional/municipal land, premises, construction, local service and sector permissions may vary.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "subregion",
+          "municipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No regional tax variations are asserted; confirm municipal licences and regional administrative approvals."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Ministry of Trade and Industry",
+          "Business Licensing Office / competent regional licensing office",
+          "Ministry of Finance"
+        ],
+        "framework": [
+          "Commercial Code and business licensing legislation (current operative instruments and amendments require official Gazette confirmation)",
+          "Investment Proclamation No. 59/1994, as amended, where applicable"
+        ],
+        "requirements": [
+          "Confirm whether the proposed activity is open to private and foreign investment and whether a licence or investment approval is required.",
+          "Obtain the appropriate business licence and register business particulars with the competent national or regional authority.",
+          "Confirm tax registration, premises approval, foreign exchange and import permissions before trading.",
+          "Verify legal form, ownership limits, annual renewal and change-notification rules from current official instruments."
+        ],
+        "status": "licensing-and-investment-framework-identification-pending-current-consolidated-law"
+      },
+      "tax": {
+        "authority": "Ministry of Finance / Inland Revenue Department",
+        "primaryLaw": [
+          "Income Tax Proclamation and amendments (current consolidated instrument number and text to verify)",
+          "Business tax, customs and indirect-tax instruments; current operative law must be confirmed"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "No rate is enabled: publicly accessible consolidated primary law and current tax schedules were not sufficiently verified in this pass."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not assume a VAT/GST regime or rate. Confirm the currently operative indirect-tax framework and any turnover, sales or excise taxes with the Ministry of Finance."
+        },
+        "obligations": [
+          "Obtain tax identification and confirm applicable business income tax, withholding, payroll tax and customs obligations before commencement.",
+          "Build filing periods and payment deadlines only from current official tax notices and the taxpayer's licence/category.",
+          "Retain accounting records and tax invoices in the form and language required by the competent authority."
+        ],
+        "status": "tax-system-current-code-rates-and-return-calendar-primary-verification-required"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Ministry responsible for Labour and Human Welfare",
+          "National pension/social insurance authority, if applicable under current law"
+        ],
+        "framework": [
+          "Labour Proclamation No. 118/2001 (operative status and amendments to confirm)",
+          "National service and pension-related laws, where applicable"
+        ],
+        "requirements": [
+          "Confirm whether the employer and employee fall within national service, pension, social insurance or other statutory contribution schemes.",
+          "Document employment terms, payroll, wage payments, leave, termination and workplace accident arrangements.",
+          "Do not assume a universal employer/employee contribution rate without a current official schedule."
+        ],
+        "contributionRate": null,
+        "status": "coverage-rates-and-employer-registration-obligations-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Proclamation No. 118/2001 (current text and commencement to verify)",
+          "Workplace health and safety and national service instruments"
+        ],
+        "requirements": [
+          "Verify employment contract, minimum wage (if prescribed), hours, rest, leave, termination, dispute resolution and foreign-worker provisions from current law.",
+          "Identify occupational safety, accident reporting, inspection and sector-specific workplace requirements.",
+          "Check legal interaction between private employment and national service obligations."
+        ],
+        "status": "primary-law-consolidation-and-enforcement-mapping-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "No comprehensive current data-protection statute verified in this research pass"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not treat absence as established. Verify constitutional privacy protections, telecom secrecy, cybercrime, financial confidentiality, records and cross-border transfer rules.",
+          "Apply secure access, retention minimisation and incident response as prudent controls without representing them as specific statutory duties."
+        ],
+        "status": "primary-law-and-regulator-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Current national AML/CFT statute, implementing regulations and FIU mandate require official-source confirmation"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not activate AML obligations, reporting addresses or UBO filings until current legislation and competent authorities are confirmed.",
+          "For regulated financial activity, obtain current central-bank and sector-supervisor directives on CDD, PEPs, sanctions, record retention and suspicious transaction reporting."
+        ],
+        "status": "primary-law-authority-and-ubo-framework-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "National commercial/accounting legislation (current instruments and accounting standards require verification)"
+        ],
+        "requirements": [
+          "Confirm required ledgers, financial statements, audit requirements, annual filing, retention periods and currency/record language rules for each legal form.",
+          "Do not apply OHADA or IFRS by default without an applicable enactment or regulator direction."
+        ],
+        "status": "primary-accounting-and-audit-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and import/export licensing rules",
+          "Mining, fisheries, agriculture, energy, telecom, banking and environmental laws"
+        ],
+        "requirements": [
+          "Import/export, foreign currency, customs valuation, restricted goods and foreign trade may require prior approvals; verify current controls before transactions.",
+          "Mining, fisheries, energy, telecom, financial services and other regulated activities require competent authority licences.",
+          "Confirm environmental assessment, land access, water, waste and workplace approvals by project and region."
+        ],
+        "status": "activity-specific-permit-and-customs-research-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Business licence suspension or revocation and administrative enforcement",
+          "Tax and customs assessment and collection",
+          "Labour inspection and sectoral enforcement under applicable current instruments"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values are loaded because operative provisions and current schedules were not verified.",
+        "status": "current-enforcement-authorities-and-penalty-basis-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Investment Proclamation No. 59/1994 (as amended; operative status to confirm)",
+          "sourceUrl": "https://www.ilo.org/dyn/natlex/natlex4.detail?p_lang=en&p_isn=40134",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Secondary legal database pointer only; official Gazette copy and amendments required."
+        },
+        {
+          "instrument": "Labour Proclamation No. 118/2001 (operative status to confirm)",
+          "sourceUrl": "https://www.ilo.org/dyn/natlex/natlex4.detail?p_lang=en&p_isn=61854",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "ILO NATLEX reference; obtain official current text and confirm amendments."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current official Gazette and consolidated commercial code/business licensing rules.",
+        "Verify current income-tax and indirect-tax framework, rates, tax base, thresholds and filing deadlines.",
+        "Confirm foreign investment, ownership, licensing and foreign-exchange rules.",
+        "Establish employer/employee social-security and pension coverage, contribution bases and deadlines.",
+        "Confirm current Labour Proclamation status, national service interactions and OHS regulations.",
+        "Identify data-protection/cybercrime rules and competent regulator.",
+        "Obtain AML/CFT statute, FIU mandate and UBO requirements.",
+        "Verify accounting standards, audit triggers, customs and environmental licensing."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "currency": "SZL",
+      "officialWorkingLanguageForLegalSources": [
+        "siSwati",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Hhohho",
+          "Lubombo",
+          "Manzini",
+          "Shiselweni regions; Tinkhundla and municipalities"
+        ],
+        "legalEffect": "Core companies, tax, labour, AML and data-protection legislation is national. Municipal planning, trading, building, public-health and local service permissions may vary by municipality and site.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "municipality",
+          "tinkhundla",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No region-specific corporate tax rates are asserted; municipal business and premises permit schedules must be captured by locality."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Registrar of Companies",
+          "Ministry of Commerce, Industry and Trade",
+          "Eswatini Investment Promotion Authority (EIPA)",
+          "Eswatini Revenue Service (ERS)"
+        ],
+        "framework": [
+          "Companies Act No. 8 of 2009",
+          "Business Registration and licensing requirements administered by the Registrar of Companies and competent authorities"
+        ],
+        "requirements": [
+          "Select company form and prepare memorandum and articles in accordance with Companies Act No. 8 of 2009; official Registrar guidance states paid preparation of company documents is restricted to legal practitioners.",
+          "Register with the Registrar of Companies and obtain business/trading licences appropriate to the activity and locality.",
+          "Register with ERS for tax and obtain any sector, municipal and premises approvals.",
+          "Check foreign investor, reserved activity and investment incentive requirements with EIPA and the responsible ministry."
+        ],
+        "sourceUrls": [
+          "https://www.gov.sz/index.php?id=1296",
+          "https://www.gov.sz/"
+        ],
+        "status": "company-law-and-registrar-process-identified-licence-and-annual-return-matrix-pending"
+      },
+      "tax": {
+        "authority": "Eswatini Revenue Service (ERS)",
+        "primaryLaw": [
+          "Income Tax Order, 1975, as amended",
+          "Value Added Tax Act, 2011 and amendments",
+          "Customs and Excise Act, 1971",
+          "Revenue Authority Act, 2008",
+          "Income Tax Amendment Act, 2023 (commencement by Gazette notice must be confirmed)"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not load a headline rate until the consolidated Income Tax Order and current 2026 tax tables are reconciled."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "ERS confirms VAT Act 2011 and a 2025 amendment of schedules; current standard rate, registration threshold and exceptions must be transcribed from current law."
+        },
+        "obligations": [
+          "Register with ERS and obtain tax compliance status as required for relevant transactions and licences.",
+          "Apply current corporate income tax, withholding, VAT, PAYE, customs and excise rules by taxpayer and transaction category.",
+          "The ERS tax legislation portal lists VAT Schedule Legal Notice 130 of 2025 and the Income Tax Amendment Act 2023; commencement and current schedules must be checked before calculation.",
+          "Confirm annual return dates, provisional payments, VAT filing frequency, PAYE remittance and electronic filing requirements from ERS notices."
+        ],
+        "sourceUrls": [
+          "https://www.ers.org.sz/LegalandPolicy/TaxLegislation",
+          "https://www.ers.org.sz/documents/IncomeTaxAmendmentAct2023.pdf"
+        ],
+        "status": "official-revenue-authority-law-register-current-rates-and-deadlines-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Eswatini National Provident Fund (ENPF)",
+          "ERS for PAYE",
+          "Workmen's Compensation administration"
+        ],
+        "framework": [
+          "National Provident Fund Order and regulations (current contribution schedule to verify)",
+          "Workmen's Compensation Act, 1983"
+        ],
+        "requirements": [
+          "Register eligible employees with ENPF and remit employer/employee contributions under current contribution schedule.",
+          "Operate PAYE withholding and payroll reporting with ERS.",
+          "Register and insure workers for work-related injury/compensation as required; confirm coverage, wage base and payment calendar."
+        ],
+        "contributionRate": null,
+        "status": "ENPF-rates-ceilings-and-remittance-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Act No. 5 of 1980, as amended",
+          "Industrial Relations Act No. 1 of 2000, as amended",
+          "Wages Act, 1964",
+          "Occupational Safety and Health Act No. 9 of 2001",
+          "Workmen's Compensation Act, 1983"
+        ],
+        "requirements": [
+          "Comply with statutory employment terms, wage orders, working time, leave, termination and dispute procedures.",
+          "Apply workplace safety duties, factory/workplace registration where required, accident and occupational disease notification and compensation rules.",
+          "Check sector wage orders, collective agreements, child labour restrictions and current amendments."
+        ],
+        "sourceUrls": [
+          "https://www.gov.sz/images/2023-NATIONAL-OSH-POLICY-FINAL.pdf"
+        ],
+        "status": "principal-labour-and-osh-statutes-identified-current-regulations-and-penalty-mapping-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act, 2022 (Act No. 5 of 2022)",
+          "Electronic Communications and Transactions legislation (current version to confirm)"
+        ],
+        "authority": "Data Protection Authority/Commission established under the 2022 Act; operational designation and commencement notices to confirm",
+        "requirements": [
+          "Determine commencement and regulator operational status before applying registration or notification deadlines.",
+          "Map controller/processor duties, lawful processing, data-subject rights, security, breach reporting, cross-border transfers and enforcement from the full Act and regulations.",
+          "Review sectoral confidentiality and cybercrime obligations in parallel."
+        ],
+        "sourceUrls": [
+          "https://www.gov.sz/images/ICT/DATA-PROTECTION-ACT.pdf"
+        ],
+        "status": "2022-primary-act-identified-commencement-and-regulatory-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Money Laundering and Financing of Terrorism (Prevention) Act, 2011, as amended",
+          "Financial Intelligence Centre legislation and sectoral AML directives"
+        ],
+        "authorities": [
+          "Eswatini Financial Intelligence Centre (EFIC)",
+          "Central Bank of Eswatini and relevant sector supervisors"
+        ],
+        "requirements": [
+          "Map covered institutions and DNFBPs, customer due diligence, beneficial-owner identification, PEP screening, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm company beneficial-ownership disclosure and registry filing scope separately from obliged-entity CDD duties."
+        ],
+        "sourceUrls": [
+          "https://www.esric.co.sz/corporate/legislation/"
+        ],
+        "status": "statute-and-regulator-identified-current-amendments-and-ubo-registry-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act No. 8 of 2009",
+          "Applicable IFRS/IFRS for SMEs and professional accounting requirements; confirm entity-specific adoption"
+        ],
+        "requirements": [
+          "Maintain accounting records sufficient to explain transactions and financial position; prepare annual financial statements under applicable framework.",
+          "Confirm statutory auditor appointment, exemptions, filing/publication, annual return and record-retention rules by company type and size."
+        ],
+        "status": "company-law-audit-thresholds-and-retention-periods-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and Excise Act, 1971 and SACU instruments",
+          "Environmental Management Act No. 5 of 2002",
+          "Mines and Minerals Act, 2011 and sector laws"
+        ],
+        "requirements": [
+          "Apply SACU common external tariff and customs procedures; verify origin, valuation, rebates and import permits.",
+          "Environmental assessment and licences may be required for prescribed activities; mining, financial services, insurance, telecom, energy, health and construction are separately regulated.",
+          "Obtain municipality-specific trading, building, health and signage permits where applicable."
+        ],
+        "status": "sector-permit-schedules-and-current-customs-tariffs-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "ERS audits, assessments, penalties, interest and tax collection",
+          "Labour Commissioner and occupational safety inspection",
+          "EFIC and financial-sector supervision",
+          "Data Protection Act enforcement and sector regulator sanctions"
+        ],
+        "penaltyValues": null,
+        "note": "Do not calculate penalties until exact current sections, commencement, amendment and enforcement authority are mapped.",
+        "status": "article-level-penalty-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "ERS Tax Legislation Register",
+          "sourceUrl": "https://www.ers.org.sz/LegalandPolicy/TaxLegislation",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official ERS index; listed statutes and amendments need consolidation."
+        },
+        {
+          "instrument": "Companies Act No. 8 of 2009 / Registrar procedures",
+          "sourceUrl": "https://www.gov.sz/index.php?id=1296",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official government Registrar page."
+        },
+        {
+          "instrument": "Data Protection Act, 2022 (Act No. 5 of 2022)",
+          "sourceUrl": "https://www.gov.sz/images/ICT/DATA-PROTECTION-ACT.pdf",
+          "sourceDate": "2022",
+          "effectiveDate": null,
+          "verification": "Official Gazette PDF; commencement and operational notices to confirm."
+        },
+        {
+          "instrument": "Employment, Industrial Relations, OSH and Workmen's Compensation framework",
+          "sourceUrl": "https://www.gov.sz/images/2023-NATIONAL-OSH-POLICY-FINAL.pdf",
+          "sourceDate": "2023",
+          "effectiveDate": null,
+          "verification": "Official government policy cites principal laws; obtain each full current statute."
+        }
+      ],
+      "verificationIssues": [
+        "Reconcile Income Tax Order with 2023 amendment and current commencement notices/rates.",
+        "Verify VAT Act amendments including Legal Notice 130 of 2025, rate, thresholds, exemptions and cadence.",
+        "Obtain ENPF contribution schedules, ceilings and remittance deadlines.",
+        "Verify Data Protection Act commencement, regulator establishment and regulations.",
+        "Obtain current AML amendment text and beneficial ownership registry rules.",
+        "Extract Companies Act annual return, audit thresholds and retention duties.",
+        "Compile municipality-specific permits, environmental approvals and current SACU customs rules."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "currency": "ETB",
+      "officialWorkingLanguageForLegalSources": [
+        "Amharic",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "11 regional states and 2 chartered city administrations; regional states include Afar, Amhara, Benishangul-Gumuz, Central Ethiopia, Gambela, Harari, Oromia, Sidama, Somali, South Ethiopia and Tigray"
+        ],
+        "legalEffect": "Federal laws govern federal matters; regional states and chartered cities administer delegated taxes, labour, land, business licensing and sector matters. Regional/city revenue bureaus and local land-use authorities can materially change registration and compliance workflow.",
+        "jurisdictionCaptureRequired": [
+          "regionalState",
+          "charteredCity",
+          "zone",
+          "woreda",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Federal profile alone is insufficient. Identify regional/city implementing directives, land lease, licensing and delegated tax schedules for each establishment."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Ethiopian Investment Commission (EIC)",
+          "Ministry of Trade and Regional Integration",
+          "Federal and regional trade offices",
+          "Ethiopian Revenues and Customs Authority / Ministry of Revenue"
+        ],
+        "framework": [
+          "Commercial Code Proclamation No. 1243/2021",
+          "Investment Proclamation No. 1180/2020 and regulations/amendments",
+          "Federal and regional business licensing and registration instruments"
+        ],
+        "requirements": [
+          "Determine federal or regional licensing competence, investment eligibility, foreign ownership restrictions, minimum capital and sector approvals before formation.",
+          "Register legal entity and trade name under the Commercial Code and obtain commercial registration and business licence from the competent federal/regional authority.",
+          "Obtain TIN and register with federal or regional revenue authority; complete customs, employer and sector registrations as applicable.",
+          "For foreign investors, obtain investment permit and comply with capital, reporting, work-permit and investment incentive conditions."
+        ],
+        "sourceUrls": [
+          "https://justice.gov.et/en/sector/business-trade-investment/"
+        ],
+        "status": "commercial-code-and-investment-framework-identified-regional-implementation-and-licence-workflow-pending"
+      },
+      "tax": {
+        "authority": "Ministry of Revenue and regional/city revenue bureaus; Customs Commission for customs matters",
+        "primaryLaw": [
+          "Federal Income Tax Proclamation No. 1395/2024 and amendment(s) published 30 December 2025",
+          "Federal VAT Proclamation No. 1341/2024",
+          "Federal Tax Administration Proclamation No. 983/2016 as amended by Proclamation No. 1434/2026 (30 July 2026)",
+          "VAT Regulation No. 570/2025 and amendment Regulation No. 596/2026 (3 December 2026)",
+          "Customs Proclamation and further amendment No. 1425/2026"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "The 2024 income-tax proclamation was amended in 2025 and the regulation amended in 2026; do not reuse legacy 30% headline rates until the consolidated amended schedule and commencement are transcribed."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT Proclamation No. 1341/2024 and Regulation 570/2025 were amended by Regulation 596/2026 on 3 December 2026. Rate, threshold, exemptions and special rules require consolidated current-text review."
+        },
+        "obligations": [
+          "Register with the competent federal or regional revenue bureau and maintain TIN and tax accounting records.",
+          "Apply current income tax, withholding, VAT, turnover tax (where applicable), excise, customs and tax administration rules by taxpayer category.",
+          "Tax Administration Proclamation 983/2016 was amended by Proclamation 1434/2026; update objection, audit, collection, interest and procedure workflows against the amendment.",
+          "VAT Regulation 596/2026 is a very recent amendment; no VAT workflow should use older regulation text without checking the new article and commencement."
+        ],
+        "sourceUrls": [
+          "https://justice.gov.et/en/law/proclamation-to-amend-federal-income-tax-proclamation-no-1395-2024/",
+          "https://justice.gov.et/en/law/570-2025-value-added-tax-regulation/",
+          "https://justice.gov.et/en/law/a-proclamation-to-amend-the-tax-administration-proclamation/",
+          "https://justice.gov.et/en/law/%E1%8B%A8%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%8B%A8%E1%89%B0%E1%8D%A8%E1%88%9B%E1%88%AA-%E1%8A%A5%E1%88%B4%E1%89%B5-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8B%B0%E1%8A%95%E1%89%A5%E1%8A%95-%E1%88%88/"
+        ],
+        "status": "current-federal-tax-framework-and-2026-amendments-identified-consolidated-rate-and-regional-tax-matrix-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Private Organizations Employees Social Security Administration (POESSA)",
+          "Public Servants Social Security Administration",
+          "Ministry of Labour and Skills"
+        ],
+        "framework": [
+          "Private Organization Employees Pension Proclamation No. 1268/2022",
+          "Public Servants' Pension Proclamation No. 1267/2022",
+          "Labour Proclamation No. 1156/2019"
+        ],
+        "requirements": [
+          "Classify employees correctly as private-organisation or public-service scheme; do not apply the public-service pension law to private employers.",
+          "Register eligible private-sector employees with POESSA and remit employer/employee pension contributions using current wage base and schedules.",
+          "Apply PAYE and regional/federal payroll reporting requirements; verify contribution rates, ceilings, registration and monthly due dates from current directives."
+        ],
+        "contributionRate": null,
+        "sourceUrls": [
+          "https://justice.gov.et/en/law/public-servants-pension-proclamation/",
+          "https://justice.gov.et/en/law/labour-proclamation/"
+        ],
+        "status": "pension-framework-identified-current-private-scheme-rates-and-administrative-schedules-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Proclamation No. 1156/2019",
+          "Occupational Safety and Health provisions and implementing directives"
+        ],
+        "requirements": [
+          "Comply with written employment contract, working time, leave, wage, termination, collective relations, labour dispute and foreign-worker rules.",
+          "Implement workplace health and safety, risk assessment, accident reporting and labour inspection requirements.",
+          "Check regional labour bureau implementation and sector-specific rules, particularly construction, mining, agriculture and manufacturing."
+        ],
+        "sourceUrls": [
+          "https://justice.gov.et/en/law/labour-proclamation/"
+        ],
+        "status": "principal-labour-proclamation-identified-regional-directives-and-penalty-schedule-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal Data Protection Proclamation No. 1321/2024 (24 July 2024)",
+          "Cybercrime and electronic transaction laws as amended"
+        ],
+        "authority": "Data Protection Authority / designated competent authority under Proclamation No. 1321/2024; institutional implementation and directives require confirmation",
+        "requirements": [
+          "The Ministry of Justice law portal identifies Personal Data Protection Proclamation No. 1321/2024 as in force.",
+          "Map controller/processor obligations, lawful bases, data-subject rights, security, breach notification, registration, cross-border transfers and regulator powers from the full proclamation and directives.",
+          "Assess cybersecurity, critical information infrastructure and sector-specific obligations separately."
+        ],
+        "sourceUrls": [
+          "https://justice.gov.et/en/law/personal-data-protection-proclamation/"
+        ],
+        "status": "2024-primary-data-protection-law-identified-implementation-directives-and-operational-regulator-check-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Proclamation and amendments (current consolidated text and implementing regulations to verify)",
+          "Financial Intelligence Centre legislation and directives"
+        ],
+        "authorities": [
+          "Ethiopian Financial Intelligence Center",
+          "National Bank of Ethiopia and relevant sector supervisors"
+        ],
+        "requirements": [
+          "Map obliged entities, customer due diligence, beneficial ownership, PEP screening, record keeping, suspicious transaction reporting, sanctions and internal controls.",
+          "Confirm company register UBO filing requirements and public/non-public access separately from AML customer due diligence.",
+          "Financial institutions must follow current NBE/FIC directives; do not generalise to every non-regulated company without statutory basis."
+        ],
+        "status": "current-aml-proclamation-fic-directives-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial Code Proclamation No. 1243/2021",
+          "Federal accountancy/auditing legislation and applicable IFRS/IFRS for SMEs adoption rules"
+        ],
+        "requirements": [
+          "Maintain books and annual financial statements required by the Commercial Code and applicable accounting standards.",
+          "Confirm statutory audit, auditor registration, filing, publication, group reporting and retention thresholds by company type, public-interest status and sector."
+        ],
+        "sourceUrls": [
+          "https://justice.gov.et/en/sector/trade-commercial-regulations/"
+        ],
+        "status": "commercial-code-identified-audit-and-accounting-implementation-thresholds-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Proclamation and 2026 amendment No. 1425/2026",
+          "Investment Proclamation No. 1180/2020 and incentive regulation",
+          "Federal and regional environmental, mining, financial, telecom, health and sector legislation"
+        ],
+        "requirements": [
+          "Importers/exporters require customs registration, tariff classification, valuation, origin and applicable permits; update for 2026 customs amendment.",
+          "Investment incentives and customs privileges are conditional and must be validated against current Regulation 586/2026 and investment permit terms.",
+          "Mining, banking, insurance, telecom, energy, health, transport and manufacturing may require sector licences and environmental approvals.",
+          "Regional land administration and environmental authorities can add site-specific permits."
+        ],
+        "sourceUrls": [
+          "https://justice.gov.et/en/sector/finance-tax/",
+          "https://justice.gov.et/en/sector/business-trade-investment/"
+        ],
+        "status": "2026-customs-and-investment-regulations-identified-sector-and-regional-permit-catalogue-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Federal and regional revenue audit, assessment, collection, objections and appeals under Tax Administration Proclamation as amended in 2026",
+          "Labour inspection and employment dispute mechanisms",
+          "Pension contribution recovery",
+          "Data protection and financial-sector regulatory enforcement",
+          "Customs, investment and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "The 2026 Tax Administration amendment and 2026 VAT/customs amendments require article-level penalty and commencement review; no penalty values are activated.",
+        "status": "2026-amendment-aware-penalty-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Income Tax Proclamation No. 1395/2024 and amendment published 30 December 2025",
+          "sourceUrl": "https://justice.gov.et/en/law/proclamation-to-amend-federal-income-tax-proclamation-no-1395-2024/",
+          "sourceDate": "2025-12-30",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice law portal; consolidated tax schedules and commencement require review."
+        },
+        {
+          "instrument": "VAT Proclamation No. 1341/2024 and Regulation No. 570/2025",
+          "sourceUrl": "https://justice.gov.et/en/law/570-2025-value-added-tax-regulation/",
+          "sourceDate": "2026-01-26",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice; amended by Regulation 596/2026 on 3 December 2026."
+        },
+        {
+          "instrument": "VAT Regulation Amendment No. 596/2026",
+          "sourceUrl": "https://justice.gov.et/en/law/%E1%8B%A8%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%8B%A8%E1%89%B0%E1%8D%8D%E1%8D%8B%E1%88%AA-%E1%8A%A5%E1%8E%9F%E1%89%B5-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8B%B0%E1%8A%95%E1%89%A5%E1%8A%95-%E1%88%88/",
+          "sourceDate": "2026-12-03",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice; read full amended article before tax calculations."
+        },
+        {
+          "instrument": "Tax Administration Proclamation Amendment No. 1434/2026",
+          "sourceUrl": "https://justice.gov.et/en/law/a-proclamation-to-amend-the-tax-administration-proclamation/",
+          "sourceDate": "2026-09-25",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice; portal metadata and Gazette commencement to reconcile."
+        },
+        {
+          "instrument": "Personal Data Protection Proclamation No. 1321/2024",
+          "sourceUrl": "https://justice.gov.et/en/law/personal-data-protection-proclamation/",
+          "sourceDate": "2024-07-24",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice; marked in force."
+        },
+        {
+          "instrument": "Labour Proclamation No. 1156/2019",
+          "sourceUrl": "https://justice.gov.et/en/law/labour-proclamation/",
+          "sourceDate": "2019-09-05",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice; marked in force."
+        },
+        {
+          "instrument": "Commercial Code Proclamation No. 1243/2021",
+          "sourceUrl": "https://justice.gov.et/en/sector/trade-commercial-regulations/",
+          "sourceDate": "2021-04-12",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice legal catalogue."
+        }
+      ],
+      "verificationIssues": [
+        "Reconcile Income Tax Proclamation 1395/2024, 2025 amendment and Regulation 597/2026; verify effective dates and all rate tables.",
+        "Read VAT Regulation 596/2026 (3 December 2026) and update tax calculation, filing and invoice rules.",
+        "Incorporate Tax Administration Amendment 1434/2026 and Customs Amendment 1425/2026 article by article.",
+        "Map regional-state and chartered-city tax, licensing, land, labour and environmental requirements.",
+        "Verify POESSA current contribution rates, caps and filing dates.",
+        "Confirm Data Protection Authority implementation, registration and cross-border transfer rules.",
+        "Verify AML/CFT consolidated law, FIC directives and beneficial-owner registry requirements.",
+        "Map audit thresholds, sector licences, customs and regional permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "currency": "XAF",
+      "officialWorkingLanguageForLegalSources": [
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Estuaire",
+          "Haut-Ogooué",
+          "Moyen-Ogooué",
+          "Ngounié",
+          "Nyanga",
+          "Ogooué-Ivindo",
+          "Ogooué-Lolo",
+          "Ogooué-Maritime",
+          "Woleu-Ntem departments/provinces; communes"
+        ],
+        "legalEffect": "National tax, company, labour and data rules apply, with CEMAC/OHADA regional frameworks. Municipal business licence, land, premises, sanitation and local permits may vary. Special economic and sector regimes can modify obligations.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "department",
+          "commune",
+          "businessAddress",
+          "regulatedActivity",
+          "specialEconomicZone"
+        ],
+        "subnationalRuleStatus": "No province-specific CIT/VAT rates asserted; municipal levies, permits and special-zone eligibility require location and activity validation."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence Nationale de Promotion des Investissements (ANPI-Gabon)",
+          "Centre de Développement des Entreprises (CDE) / competent one-stop shop",
+          "RCCM",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "OHADA Uniform Act on Commercial Companies and Economic Interest Groups",
+          "OHADA Uniform Act on General Commercial Law",
+          "National investment and commercial activities laws"
+        ],
+        "requirements": [
+          "Select legal form under OHADA and prepare notarised/required constitutive documents; file with RCCM through competent one-stop-shop process.",
+          "Obtain tax identification and register with DGI; complete social-security employer registration and relevant statistical/sector formalities.",
+          "The 2025 Commercial Activities Law No. 005/2025 and investment rules may add authorisations or conditions for specific activities.",
+          "Obtain municipal, environmental and sector permits before commencing regulated activities."
+        ],
+        "sourceUrls": [
+          "https://dgi.ga/documents/",
+          "https://gaboneco.ga/en/procedures/textes"
+        ],
+        "status": "OHADA-company-framework-and-official-legal-library-identified-current-one-stop-shop-and-filing-timeline-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts (DGI); Direction Générale des Douanes et Droits Indirects",
+        "primaryLaw": [
+          "Code Général des Impôts (CGI), consolidated by DGI; amendments by annual Finance Laws",
+          "Finance Law No. 041/2025 of 29 December 2025 for fiscal year 2026",
+          "CEMAC directives harmonising taxation, including Directive No. 0119/25-UEAC-177-CM-42 of 9 January 2025"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "The official 2022 CGI edition is superseded by later Finance Laws; 2026 rates must be transcribed from DGI's current consolidated CGI 2025/2026 text before use."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "The 2026 Finance Law amended VAT and electronic invoicing; no headline rate is enabled pending current consolidated CGI and commencement review."
+        },
+        "obligations": [
+          "Use the DGI's current consolidated CGI and 2026 Finance Law rather than the 2022/2025 historical editions alone.",
+          "The 2026 Finance Law (Law No. 041/2025) was promulgated 29 December 2025 and governs 2026 fiscal-year measures.",
+          "The government legal portal reports that the 2026 Finance Law changed VAT and made standardised electronic invoices mandatory; verify exact taxpayer scope, technical standards and commencement with DGI.",
+          "Confirm corporate tax, minimum tax, VAT, withholding, payroll taxes, local business licence contribution, monthly/quarterly filing and annual return dates from current DGI schedules."
+        ],
+        "sourceUrls": [
+          "https://dgi.ga/documents/categorie/textes-generaux/",
+          "https://gouvernement.ga/wp-content/uploads/2026/02/Journal-Officiel_n%C2%B096-Quater-du-30-decembre-2025_LOI-FIN-2026-1.pdf",
+          "https://gaboneco.ga/en/procedures/textes/code-general-impots-2026"
+        ],
+        "status": "2026-finance-law-and-dgi-current-code-index-identified-consolidated-rate-and-e-invoice-specification-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "Caisse Nationale d'Assurance Maladie et de Garantie Sociale (CNAMGS)",
+          "DGI for payroll withholding"
+        ],
+        "framework": [
+          "Labour Code Law No. 022/2021",
+          "National social-security and health-insurance legislation and contribution schedules"
+        ],
+        "requirements": [
+          "Register employers and employees with CNSS and applicable CNAMGS schemes within prescribed time limits.",
+          "Calculate employer/employee contributions by branch, wage base, ceiling and employee category using current CNSS/CNAMGS schedules.",
+          "Apply payroll withholding and employment declarations; confirm periodicity, payment deadlines and expatriate treatment."
+        ],
+        "contributionRate": null,
+        "status": "current-cnss-cnamgs-rates-and-wage-ceilings-pending-official-schedule"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Gabon Labour Code, Law No. 022/2021",
+          "Occupational health, safety, workplace inspection and work-accident legislation"
+        ],
+        "requirements": [
+          "Apply current rules on employment contracts, working time, wages, leave, termination, collective relations, foreign employees and work permits.",
+          "Map workplace risk assessment, medical surveillance, accident reporting and sector-specific OHS duties.",
+          "The DGI's official document library hosts a Code du travail gabonais; reconcile it with Law No. 022/2021 and all subsequent amendments."
+        ],
+        "sourceUrls": [
+          "https://dgi.ga/document/code-du-travail-gabonais/"
+        ],
+        "status": "2021-labour-code-and-official-code-publication-identified-article-level-rules-and-sanctions-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 025/2023 on protection of personal data (reported; official promulgation, commencement and implementing rules require confirmation)",
+          "CEMAC electronic communications and cybersecurity framework, as applicable"
+        ],
+        "authority": "Commission Nationale pour la Protection des Données à Caractère Personnel (CNPDCP) — current statutory powers and operational status to confirm",
+        "requirements": [
+          "Verify the current full personal-data law, implementing decrees, regulator appointment and commencement before applying registration, authorisation or breach deadlines.",
+          "Map controller/processor obligations, rights, security, data transfers, retention and regulator powers from the official Gazette text.",
+          "Assess electronic communications, cybercrime, financial secrecy and sectoral data rules separately."
+        ],
+        "status": "reported-2023-framework-requires-official-gazette-and-regulator-verification"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "CEMAC AML/CFT regional framework and national implementing legislation; current amended text to verify"
+        ],
+        "authorities": [
+          "Agence Nationale d'Investigation Financière (ANIF)",
+          "BEAC and COBAC for relevant financial-sector supervision"
+        ],
+        "requirements": [
+          "Map customer due diligence, beneficial ownership, PEP screening, sanctions, record retention, internal controls and suspicious transaction reporting for each obliged-entity category.",
+          "Verify national beneficial-owner registry filings and company disclosure obligations separately from AML CDD."
+        ],
+        "status": "regional-aml-framework-identified-current-national-implementation-and-ubo-rules-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA accounting framework",
+          "OHADA Uniform Act on accounting law and financial information"
+        ],
+        "requirements": [
+          "Prepare annual accounts using applicable SYSCOHADA standards and retain statutory books and supporting records.",
+          "Determine statutory auditor appointment, thresholds, exemptions, approval, filing and publication duties under OHADA and sector-specific legislation."
+        ],
+        "sourceUrls": [
+          "https://www.ohada.org/"
+        ],
+        "status": "regional-accounting-framework-identified-audit-threshold-and-retention-mapping-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "CEMAC Customs Code and Common External Tariff",
+          "Gabon Environmental Code and implementing instruments",
+          "Mining Code, Hydrocarbons Law, Forestry Code and sectoral regimes"
+        ],
+        "requirements": [
+          "Apply CEMAC customs classification, valuation, origin, declarations, transit and import/export permits.",
+          "Mining, hydrocarbons, forestry, banking, insurance, telecom, transport and public procurement require sector-specific licences and reporting.",
+          "Environmental impact assessment, pollution, waste, water, land and rehabilitation obligations depend on project type and location.",
+          "Check special economic zone and investment incentives for eligibility and continuing conditions."
+        ],
+        "sourceUrls": [
+          "https://dgi.ga/documents/",
+          "https://gaboneco.ga/en/procedures/textes"
+        ],
+        "status": "sectoral-codes-identified-complete-permit-and-customs-schedules-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI audits, reassessments, collection, late-payment interest and tax penalties",
+          "CNSS/CNAMGS contribution assessment and recovery",
+          "Labour inspection and employment sanctions",
+          "ANIF, BEAC/COBAC and sector regulator supervision",
+          "Environmental, customs and sectoral administrative/criminal enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "2026 Finance Law changes require refreshed article-level tax penalties and e-invoice enforcement mapping; no generic amount is enabled.",
+        "status": "2026-article-level-penalty-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Gabon Finance Law No. 041/2025 of 29 December 2025 (FY2026)",
+          "sourceUrl": "https://gouvernement.ga/wp-content/uploads/2026/02/Journal-Officiel_n%C2%B096-Quater-du-30-decembre-2025_LOI-FIN-2026-1.pdf",
+          "sourceDate": "2025-12-29",
+          "effectiveDate": "2026 fiscal year; article-specific commencement to verify",
+          "verification": "Official Journal Officiel PDF."
+        },
+        {
+          "instrument": "DGI current tax texts and Code Général des Impôts 2025",
+          "sourceUrl": "https://dgi.ga/documents/categorie/textes-generaux/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official DGI document index; retrieve latest consolidated CGI and amendments."
+        },
+        {
+          "instrument": "Code du travail gabonais",
+          "sourceUrl": "https://dgi.ga/document/code-du-travail-gabonais/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official DGI-hosted labour code document; reconcile with Law No. 022/2021."
+        },
+        {
+          "instrument": "2026 consolidated Code Général des Impôts legal record",
+          "sourceUrl": "https://gaboneco.ga/en/procedures/textes/code-general-impots-2026",
+          "sourceDate": "2026",
+          "effectiveDate": "2026",
+          "verification": "Government legal portal summary; directs users to DGI consolidated text; not a substitute for statute."
+        },
+        {
+          "instrument": "OHADA Uniform Acts",
+          "sourceUrl": "https://www.ohada.org/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official OHADA source; confirm applicable act version and amendments."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain DGI consolidated CGI reflecting Law No. 041/2025 and all 2026 amendments; reconcile all tax rates, thresholds and filing deadlines.",
+        "Extract 2026 mandatory e-invoice scope, technical standards, effective dates and sanctions.",
+        "Verify Labour Code Law No. 022/2021 against DGI-hosted current text and implementing decrees.",
+        "Confirm CNSS/CNAMGS rates, ceilings, employer registration and monthly deadlines.",
+        "Obtain official Gazette text and commencement of 2023 personal-data law; confirm CNPDCP powers.",
+        "Reconcile current CEMAC AML/CFT framework, ANIF rules and UBO filings.",
+        "Map OHADA statutory audit thresholds, sector licences, customs and environmental permits.",
+        "Build municipality-level licences, local charges and site approvals."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}
