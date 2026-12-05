@@ -25,7 +25,13 @@ export default function RegisterPage() {
 
   const [errors, setErrors] = useState({});
   const [countries, setCountries] = useState([]);
-  useEffect(() => { api.get('/regions/countries').then(({ data }) => setCountries(data.data || [])).catch(() => setCountries([{ code: 'ZA', name: 'South Africa' }])); }, []);
+  const [catalogueLanguages, setCatalogueLanguages] = useState([]);
+  useEffect(() => {
+    Promise.all([api.get('/regions/countries'), api.get('/regions/languages')])
+      .then(([countryResult, languageResult]) => { setCountries(countryResult.data.data || []); setCatalogueLanguages(languageResult.data.data || []); })
+      .catch(() => setCountries([{ code: 'ZA', name: 'South Africa' }]));
+  }, []);
+  const additionalLocales = catalogueLanguages.filter((item) => !localeOptions.some((option) => option.tag.split('-')[0] === item.tag)).map((item) => ({ tag: item.tag, name: item.name, translated: false }));
 
   const validateForm = () => {
     const newErrors = {};
@@ -176,7 +182,7 @@ export default function RegisterPage() {
             <div className="form-group">
               <label htmlFor="locale">Preferred interface language</label>
               <select id="locale" name="locale" value={formData.locale} onChange={handleChange} disabled={isLoading}>
-                {localeOptions.map((locale) => <option key={locale.tag} value={locale.tag}>{locale.name}{locale.translated ? '' : ' (English fallback)'}</option>)}
+                {[...localeOptions, ...additionalLocales].map((locale) => <option key={locale.tag} value={locale.tag}>{locale.name}{locale.translated ? '' : ' (English fallback)'}</option>)}
               </select>
             </div>
           </div>
