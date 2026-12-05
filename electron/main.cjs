@@ -6,7 +6,7 @@ const path = require('node:path');
 const execFileAsync = promisify(execFile);
 const MODEL = process.env.OLLAMA_MODEL || 'qwen2.5:1.5b';
 const API_HOST = '127.0.0.1';
-const API_PORT = 5000;
+const API_PORT = 5100;
 const API_URL = `http://${API_HOST}:${API_PORT}`;
 let win;
 let pullProcess;
@@ -60,21 +60,23 @@ function backendEntry() {
   return path.join(app.getAppPath(), 'submit-international-backend', 'src', 'server.js');
 }
 
-async function waitForBackend(timeoutMs = 20000) {
+async function waitForBackend(child, isListening, timeoutMs = 20000) {
   const started = Date.now();
   while (Date.now() - started < timeoutMs) {
-    if (backendProcess && backendProcess.exitCode !== null) {
-      throw new Error(`The local application service stopped (exit code ${backendProcess.exitCode}).`);
+    if (child.exitCode !== null || child.signalCode !== null) {
+      throw new Error(`The local application service stopped during startup (exit code ${child.exitCode ?? child.signalCode}). Check whether port ${API_PORT} is already in use.`);
     }
-    try {
-      const response = await fetch(`${API_URL}/health`, { signal: AbortSignal.timeout(1200) });
-      if (response.ok) return;
-    } catch {
-      // The server is still starting.
+    if (isListening()) {
+      try {
+        const response = await fetch(`${API_URL}/health`, { signal: AbortSignal.timeout(1200) });
+        if (response.ok) return;
+      } catch {
+        // The owned backend process has announced that it is listening; wait for HTTP readiness.
+      }
     }
     await new Promise((resolve) => setTimeout(resolve, 350));
   }
-  throw new Error('The local application service did not become ready within 20 seconds.');
+  throw new Error(`The local application service did not become ready on port ${API_PORT} within 20 seconds.`);
 }
 
 async function startBackend() {
@@ -95,7 +97,8 @@ async function startBackend() {
       throw new Error(`Backend entry point was not packaged correctly: ${entry}`);
     }
 
-    backendProcess = spawn(process.execPath, [entry], {
+    let backendListening = false;
+    const child = spawn(process.execPath, [entry], {
       cwd: path.dirname(path.dirname(entry)),
       windowsHide: true,
       stdio: ['ignore', 'pipe', 'pipe'],
@@ -108,15 +111,20 @@ async function startBackend() {
         DEMO_MODE: 'true',
       },
     });
-    backendProcess.stdout.on('data', (chunk) => console.log('[SubMIT API]', chunk.toString().trim()));
-    backendProcess.stderr.on('data', (chunk) => console.error('[SubMIT API]', chunk.toString().trim()));
-    backendProcess.on('error', (error) => console.error('[SubMIT API] Failed to start:', error));
-    backendProcess.on('exit', (code) => {
+    backendProcess = child;
+    child.stdout.on('data', (chunk) => {
+      const output = chunk.toString();
+      if (output.includes('API listening at')) backendListening = true;
+      console.log('[SubMIT API]', output.trim());
+    });
+    child.stderr.on('data', (chunk) => console.error('[SubMIT API]', chunk.toString().trim()));
+    child.on('error', (error) => console.error('[SubMIT API] Failed to start:', error));
+    child.on('exit', (code) => {
       console.log('[SubMIT API] exited with code', code);
-      backendProcess = null;
+      if (backendProcess === child) backendProcess = null;
     });
 
-    await waitForBackend();
+    await waitForBackend(child, () => backendListening);
     return { url: API_URL };
   })();
 
