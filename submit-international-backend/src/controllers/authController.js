@@ -2,6 +2,13 @@ import jwt from 'jsonwebtoken';
 import bcryptjs from 'bcryptjs';
 import db from '../config/database.js';
 import { AppError } from '../middleware/errorHandler.js';
+import { africanJurisdictions, languageCatalogue } from '../data/africa-catalogue.js';
+
+const supportedLocales = new Set([...languageCatalogue.map((item) => item.tag), 'af-ZA','en-ZA','zu-ZA','xh-ZA','nso-ZA','tn-ZA','st-ZA','ts-ZA','ss-ZA','ve-ZA','nr-ZA']);
+const validatePreferences = (countryCode, locale) => {
+  if (!africanJurisdictions.some((item) => item.code === countryCode)) throw new AppError('Select a country from the supported African jurisdiction catalogue', 400);
+  if (!supportedLocales.has(locale)) throw new AppError('Select a language from the supported language catalogue', 400);
+};
 
 const JWT_SECRET = process.env.JWT_SECRET || 'secret';
 const JWT_EXPIRY = '24h';
@@ -92,8 +99,7 @@ export const register = async (req, res, next) => {
       throw new AppError('Invalid email format', 400);
     }
 
-    if (!/^[A-Z]{2}$/.test(String(countryCode).toUpperCase())) throw new AppError('A valid ISO country code is required', 400);
-    if (!/^[a-z]{2,3}(?:-[A-Z]{2})?$/.test(locale)) throw new AppError('A valid BCP-47 locale is required', 400);
+    validatePreferences(String(countryCode).toUpperCase(), locale);
 
     // Check if user already exists
     const existingUser = await db.oneOrNone('SELECT id FROM users WHERE email = $1', [email]);
@@ -203,8 +209,7 @@ export const updatePreferences = async (req, res, next) => {
     await ensurePreferenceSchema();
     const countryCode = String(req.body.countryCode || '').toUpperCase();
     const locale = String(req.body.locale || '');
-    if (!/^[A-Z]{2}$/.test(countryCode)) throw new AppError('A valid ISO country code is required', 400);
-    if (!/^[a-z]{2,3}(?:-[A-Z]{2})?$/.test(locale)) throw new AppError('A valid BCP-47 locale is required', 400);
+    validatePreferences(countryCode, locale);
     const user = await db.one(
       'UPDATE users SET preferred_country_code = $1, preferred_locale = $2 WHERE id = $3 RETURNING id, preferred_country_code, preferred_locale',
       [countryCode, locale, req.user.userId]
