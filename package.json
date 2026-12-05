@@ -24,9 +24,6 @@
     },
     "files": [
       "electron/**/*",
-      "submit-international-backend/src/**/*",
-      "submit-international-backend/package.json",
-      "submit-international-backend/node_modules/**/*",
       "submit-international-frontend/dist/**/*"
     ],
     "extraMetadata": {
@@ -50,8 +47,18 @@
       "deleteAppDataOnUninstall": false
     },
     "asarUnpack": [
-      "submit-international-backend/**/*",
       "submit-international-frontend/dist/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "submit-international-backend",
+        "to": "submit-international-backend",
+        "filter": [
+          "src/**/*",
+          "package.json",
+          "node_modules/**/*"
+        ]
+      }
     ]
   }
 }
