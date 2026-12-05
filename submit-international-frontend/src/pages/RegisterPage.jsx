@@ -1,7 +1,9 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { useAuthStore } from '../stores/authStore';
 import toast from 'react-hot-toast';
+import api from '../services/api';
+import { localeOptions } from '../i18n/africaLocales';
 import './RegisterPage.css';
 
 export default function RegisterPage() {
@@ -17,9 +19,19 @@ export default function RegisterPage() {
     firstName: '',
     lastName: '',
     companyName: '',
+    countryCode: 'ZA',
+    locale: 'en-ZA',
   });
 
   const [errors, setErrors] = useState({});
+  const [countries, setCountries] = useState([]);
+  const [catalogueLanguages, setCatalogueLanguages] = useState([]);
+  useEffect(() => {
+    Promise.all([api.get('/regions/countries'), api.get('/regions/languages')])
+      .then(([countryResult, languageResult]) => { setCountries(countryResult.data.data || []); setCatalogueLanguages(languageResult.data.data || []); })
+      .catch(() => setCountries([{ code: 'ZA', name: 'South Africa' }]));
+  }, []);
+  const additionalLocales = catalogueLanguages.filter((item) => !localeOptions.some((option) => option.tag.split('-')[0] === item.tag)).map((item) => ({ tag: item.tag, name: item.name, translated: false }));
 
   const validateForm = () => {
     const newErrors = {};
@@ -89,6 +101,8 @@ export default function RegisterPage() {
         firstName: formData.firstName,
         lastName: formData.lastName,
         companyName: formData.companyName,
+        countryCode: formData.countryCode,
+        locale: formData.locale,
       });
 
       toast.success('Registration successful! Welcome!');
@@ -158,6 +172,20 @@ export default function RegisterPage() {
             {errors.companyName && <span className="error-message">{errors.companyName}</span>}
           </div>
 
+          <div className="form-row">
+            <div className="form-group">
+              <label htmlFor="countryCode">Preferred compliance country</label>
+              <select id="countryCode" name="countryCode" value={formData.countryCode} onChange={handleChange} disabled={isLoading}>
+                {countries.map((country) => <option key={country.code} value={country.code}>{country.name}</option>)}
+              </select>
+            </div>
+            <div className="form-group">
+              <label htmlFor="locale">Preferred interface language</label>
+              <select id="locale" name="locale" value={formData.locale} onChange={handleChange} disabled={isLoading}>
+                {[...localeOptions, ...additionalLocales].map((locale) => <option key={locale.tag} value={locale.tag}>{locale.name}{locale.translated ? '' : ' (English fallback)'}</option>)}
+              </select>
+            </div>
+          </div>
           <div className="form-group">
             <label htmlFor="email">Email Address</label>
             <input

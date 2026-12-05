@@ -98,8 +98,8 @@ export const africanJurisdictions = [
     "code": "KM",
     "name": "Comoros",
     "region": "Eastern Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -107,8 +107,8 @@ export const africanJurisdictions = [
     "code": "CG",
     "name": "Republic of the Congo",
     "region": "Middle Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -116,8 +116,8 @@ export const africanJurisdictions = [
     "code": "CD",
     "name": "Democratic Republic of the Congo",
     "region": "Middle Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -134,8 +134,8 @@ export const africanJurisdictions = [
     "code": "DJ",
     "name": "Djibouti",
     "region": "Eastern Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -143,8 +143,8 @@ export const africanJurisdictions = [
     "code": "EG",
     "name": "Egypt",
     "region": "Northern Africa",
-    "coverageStatus": "research-pending",
-    "legalContentStatus": "not-yet-published",
+    "coverageStatus": "research-in-progress",
+    "legalContentStatus": "draft-researched-profile-not-production-verified",
     "sourcePolicy": "official-primary-sources-required",
     "lastVerifiedAt": null
   },
@@ -498,7 +498,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -516,7 +516,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -525,7 +525,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -534,7 +534,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -543,7 +543,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -552,7 +552,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -561,7 +561,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -570,7 +570,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -579,7 +579,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -588,7 +588,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
