@@ -498,7 +498,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -507,7 +507,7 @@ export const languageCatalogue = [
     "scope": "South Africa and multiple African states",
     "classification": "official-or-administrative",
     "script": "Latn",
-    "translationStatus": "source-language",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -516,7 +516,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -525,7 +525,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -534,7 +534,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -543,7 +543,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -552,7 +552,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -561,7 +561,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -570,7 +570,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -579,7 +579,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
@@ -588,7 +588,7 @@ export const languageCatalogue = [
     "scope": "South Africa",
     "classification": "official",
     "script": "Latn",
-    "translationStatus": "catalogued-not-translated",
+    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
     "legalTranslationRequired": true
   },
   {
