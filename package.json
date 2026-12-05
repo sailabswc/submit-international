@@ -48,6 +48,10 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "deleteAppDataOnUninstall": false
-    }
+    },
+    "asarUnpack": [
+      "submit-international-backend/**/*",
+      "submit-international-frontend/dist/**/*"
+    ]
   }
 }
