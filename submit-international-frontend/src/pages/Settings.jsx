@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useSettingsStore } from '../stores/settingsStore';
 import { useAuthStore } from '../stores/authStore';
 import { localeOptions } from '../i18n/africaLocales';
+import api from '../services/api';
 import './PageStyles.css';
 
 const Toggle = ({ checked, onChange }) => (
