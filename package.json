@@ -1,0 +1,19 @@
+{
+  "name": "submit-international",
+  "version": "0.9.1",
+  "private": true,
+  "description": "SubMIT International \u2014 SA-iLabs\u2122 compliance and regulatory intelligence platform",
+  "workspaces": [
+    "submit-international-frontend",
+    "submit-international-backend"
+  ],
+  "scripts": {
+    "install:all": "npm ci --prefix submit-international-backend && npm ci --prefix submit-international-frontend",
+    "build": "npm run build --prefix submit-international-frontend",
+    "test:backend": "npm test --prefix submit-international-backend",
+    "test:frontend": "npm run test:run --prefix submit-international-frontend"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
