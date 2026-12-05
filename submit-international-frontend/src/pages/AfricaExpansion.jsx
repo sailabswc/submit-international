@@ -63,7 +63,6 @@ export default function AfricaExpansion() {
   useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = isRtlLocale(locale) ? 'rtl' : 'ltr';
-    return () => { document.documentElement.dir = 'ltr'; };
   }, [locale]);
 
   const filtered = useMemo(() => countries.filter((country) =>
