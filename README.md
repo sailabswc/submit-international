@@ -45,3 +45,17 @@ This is a source recovery/rebranding build, not yet a certified production relea
 Product-facing application branding uses **SubMIT™ International** and **SA-iLabs™**. **Emma-i™** is retained as a separate SA-iLabs-owned AI identity. The historical legal-generator material is preserved unchanged because it contains client, ownership and IP-assignment statements; it is excluded from the runtime installer. Do not alter or delete those historical records without checking the underlying signed agreements and confirming the rights position.
 
 The SubMIT name is provisional pending a proper trademark clearance in the intended countries and relevant software/service classes. Use of ™ does not mean the mark is registered.
+
+
+## Electron + Emma-i local AI (active development)
+
+The `feature/electron-ollama-wizard` branch begins the Windows desktop migration and local Ollama integration.
+
+- Electron main/preload process with context isolation, sandboxing and a restricted setup IPC bridge.
+- First-run setup screen checks the local Ollama API, opens the official Ollama Windows download page when needed, and can pull `qwen2.5:1.5b` with progress and cancellation.
+- Backend AI endpoints now call the local Ollama API at loopback address `127.0.0.1:11434`; they return explicit unavailable/model-missing errors rather than fake success.
+- The backend model defaults to `qwen2.5:1.5b`; override with `OLLAMA_MODEL`. Optional `OLLAMA_BASE_URL` is restricted to loopback for this local-only milestone.
+
+**Important development status:** this is an integration milestone, not a finished customer installer. The current wizard opens the official Ollama download page rather than silently installing software. Electron packaging, backend process/runtime bundling, a complete in-app transition from setup to the React app, cloud account authorization, persistent AI preferences, and Windows clean-machine testing remain outstanding. The root package manifest has changed; run `npm install` at repository root to generate/update the root lockfile before attempting a reproducible Electron build. Do not use `npm ci` until that lockfile is committed.
+
+Local AI output is assistive and must not be treated as legal advice, proof of compliance, or an authoritative statement of current filing requirements. Cloud inference is not enabled as an automatic fallback.
