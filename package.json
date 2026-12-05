@@ -6,7 +6,7 @@
   "main": "electron/main.cjs",
   "scripts": {
     "dev:desktop": "electron .",
-    "build:frontend": "npm run build --prefix submit-international-frontend",
+    "build:frontend": "node scripts/build-frontend-desktop.cjs",
     "install:backend": "npm install --omit=dev --prefix submit-international-backend",
     "dist:win": "npm run install:backend && npm run install:frontend && npm run build:frontend && electron-builder --win nsis --publish never",
     "install:frontend": "npm install --prefix submit-international-frontend"
