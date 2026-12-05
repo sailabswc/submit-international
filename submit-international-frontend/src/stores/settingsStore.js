@@ -2,10 +2,10 @@ import { create } from 'zustand';
 import api from '../services/api';
 
 export const useSettingsStore = create((set, get) => ({
-  // AI Settings
   catalog: null,
   preferences: null,
   providerConfigs: [],
+  runtime: null,
   loading: false,
   saving: false,
   error: null,
@@ -14,71 +14,57 @@ export const useSettingsStore = create((set, get) => ({
   fetchCatalog: async () => {
     try {
       const { data } = await api.get('/ai-settings/catalog');
-      set({ catalog: data });
+      set({ catalog: data, runtime: data.runtime || null });
     } catch (err) {
-      console.error('Failed to fetch catalog:', err.message);
+      console.error('Failed to fetch AI catalog:', err.response?.data?.message || err.message);
+      set({ error: err.response?.data?.message || err.message });
     }
   },
 
   fetchSettings: async () => {
-    set({ loading: true });
+    set({ loading: true, error: null });
     try {
       const { data } = await api.get('/ai-settings');
-      set({ preferences: data.preferences, providerConfigs: data.providerConfigs, loading: false });
+      set({
+        preferences: data.preferences || {},
+        providerConfigs: Array.isArray(data.providerConfigs) ? data.providerConfigs : [],
+        runtime: data.runtime || null,
+        loading: false,
+      });
     } catch (err) {
-      set({ error: err.message, loading: false });
+      set({ error: err.response?.data?.message || err.message, loading: false, providerConfigs: [] });
     }
   },
 
   savePreferences: async (prefs) => {
-    set({ saving: true });
+    set({ saving: true, error: null });
     try {
       const { data } = await api.put('/ai-settings/preferences', prefs);
-      set({ preferences: data.preferences, saving: false });
+      set({ preferences: data.preferences || prefs, saving: false });
       return true;
     } catch (err) {
-      set({ error: err.message, saving: false });
+      set({ error: err.response?.data?.message || err.message, saving: false });
       return false;
     }
   },
 
-  saveProviderConfig: async (providerId, config) => {
-    set({ saving: true });
-    try {
-      const { data } = await api.put(`/ai-settings/provider/${providerId}`, config);
-      set((state) => {
-        const existing = state.providerConfigs.filter(c => c.provider !== providerId);
-        return { providerConfigs: [...existing, data.config], saving: false };
-      });
-      return true;
-    } catch (err) {
-      set({ error: err.message, saving: false });
-      return false;
-    }
+  saveProviderConfig: async () => {
+    set({ error: 'External provider configuration is not enabled in this local-only release.' });
+    return false;
   },
 
-  removeProviderConfig: async (providerId) => {
-    try {
-      await api.delete(`/ai-settings/provider/${providerId}`);
-      set((state) => ({
-        providerConfigs: state.providerConfigs.filter(c => c.provider !== providerId),
-      }));
-      return true;
-    } catch (err) {
-      set({ error: err.message });
-      return false;
-    }
-  },
+  removeProviderConfig: async () => false,
 
-  testProvider: async (providerId) => {
-    set({ testResult: { providerId, status: 'testing' } });
+  testProvider: async () => {
     try {
-      const { data } = await api.post('/ai-settings/test', { providerId });
-      set({ testResult: { providerId, ...data } });
-      return data;
+      const { data } = await api.get('/ai/health');
+      const result = { providerId: 'ollama-local', status: data.success ? 'connected' : 'error', message: data.reason || (data.modelReady ? 'Local AI is ready.' : `Install model ${data.model} to continue.`) };
+      set({ testResult: result });
+      return result;
     } catch (err) {
-      set({ testResult: { providerId, status: 'error', message: err.message } });
-      return { status: 'error', message: err.message };
+      const result = { providerId: 'ollama-local', status: 'error', message: err.response?.data?.reason || err.response?.data?.message || err.message };
+      set({ testResult: result });
+      return result;
     }
   },
 
