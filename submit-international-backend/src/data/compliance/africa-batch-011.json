@@ -1,0 +1,639 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-011",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Draft only until current consolidated primary laws, commencement/effective dates, regulator guidance, subnational scope and independent legal review are complete. Unknown rates, thresholds, deadlines and penalties remain null.",
+  "countries": [
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "currency": "UGX",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "Swahili"
+      ],
+      "subnationalModel": {
+        "units": [
+          "4 regions; 135 districts and cities; local governments"
+        ],
+        "legalEffect": "National company, tax, labour and data laws apply. Local governments administer trading licences, property rates, local service taxes, planning and local fees; district schedules vary.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "districtOrCity",
+          "subCounty",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local government tax and permit schedules must be captured by district/city."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Uganda Registration Services Bureau (URSB)",
+          "Uganda Investment Authority",
+          "Uganda Revenue Authority (URA)"
+        ],
+        "framework": [
+          "Companies Act 2012",
+          "Investment Code Act 2019",
+          "Beneficial ownership and company regulations"
+        ],
+        "requirements": [
+          "Register company with URSB and file beneficial ownership information as required.",
+          "Obtain TIN and register with URA for applicable taxes; obtain trading licence from local authority.",
+          "Foreign investment and sector licensing requirements must be checked with UIA and sector regulators.",
+          "Register eligible employees with NSSF and obtain workplace and local permits."
+        ],
+        "sourceUrls": [
+          "https://ursb.go.ug/",
+          "https://ura.go.ug/download-category/laws-and-acts/"
+        ],
+        "status": "ursb-company-registration-and-ura-tax-framework-identified-current-filing-workflow-pending"
+      },
+      "tax": {
+        "authority": "Uganda Revenue Authority (URA) and local government revenue authorities",
+        "primaryLaw": [
+          "Income Tax Act Cap. 340/338 as amended; Income Tax Amendment Act 2026",
+          "VAT Act Cap. 349 and amendments",
+          "Tax Procedures Code Act 2014",
+          "Excise Duty Act 2014 and Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "URA confirms Income Tax Amendment Act 2026 commenced 1 July 2026; extract full rates and incentives from current consolidated text."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Use current VAT Act and 2026 Finance Act; do not assume the 2025/26 rate or thresholds without current text."
+        },
+        "obligations": [
+          "URA notice states Income Tax Amendment Act 2026 and Excise Duty Amendment Act 2026 were assented to with commencement 1 July 2026.",
+          "URA warns PAYE, excise, withholding and VAT returns may require adjustments for July/August 2026 and onward.",
+          "Register for applicable income tax, VAT, PAYE, withholding, excise, stamp duty and customs obligations.",
+          "Local government taxes and trading licences must be managed separately from URA national taxes."
+        ],
+        "sourceUrls": [
+          "https://ura.go.ug/en/effective-date-of-the-income-tax-amendment-act-2026-and-the-excise-duty-amendment-act-2026/",
+          "https://ura.go.ug/download-category/laws-and-acts/"
+        ],
+        "status": "2026-income-tax-and-excise-amendments-identified-full-rate-and-return-calendar-transcription-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security Fund (NSSF)",
+          "URA for PAYE"
+        ],
+        "framework": [
+          "NSSF Act Cap. 230, as amended in 2022",
+          "Income Tax Act PAYE provisions"
+        ],
+        "requirements": [
+          "Register covered employers and employees with NSSF and remit statutory standard contributions.",
+          "NSSF Act amendments commenced in stages in 2022; determine employee coverage and exemptions using current Act.",
+          "Operate PAYE and payroll returns; URA 2026 amendment notice identifies affected PAYE declarations."
+        ],
+        "contributionRate": null,
+        "sourceUrls": [
+          "https://ulii.org/en/akn/ug/act/1985/8/eng%402024-12-23"
+        ],
+        "status": "nssf-contribution-rates-and-current-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Act 2006, amended by Employment (Amendment) Act 2026 (Act 10 of 2026)",
+          "Labour Unions Act and Occupational Safety and Health Act 2006"
+        ],
+        "requirements": [
+          "Apply Employment Act current version dated 5 June 2026 including 2026 amendment.",
+          "Comply with wages, working time, leave, termination, employee records, dispute and foreign-worker provisions.",
+          "Apply workplace safety, registration, accident reporting and inspection obligations."
+        ],
+        "sourceUrls": [
+          "https://ulii.org/en/akn/ug/act/2006/6/eng%402026-06-05"
+        ],
+        "status": "2026-employment-amendment-identified-article-level-obligations-and-wage-orders-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection and Privacy Act 2019 (Cap. 97)",
+          "Data Protection and Privacy Regulations 2021 and cybercrime laws"
+        ],
+        "authority": "Personal Data Protection Office (PDPO) within National Information Technology Authority-Uganda (NITA-U)",
+        "requirements": [
+          "Register data collectors/controllers/processors as required and comply with lawful processing, data subject rights, security and cross-border transfer safeguards.",
+          "Designate DPO where required and comply with breach notification and annual compliance obligations under Act and regulations.",
+          "Verify current PDPO registration guidance and transfer adequacy rules."
+        ],
+        "sourceUrls": [
+          "https://ulii.org/en/akn/ug/act/2019/9/eng%402023-12-31"
+        ],
+        "status": "2019-data-protection-law-and-authority-identified-current-registration-and-breach-guidance-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering Act 2013 and amendments, including 2023 regulations",
+          "Companies Act and beneficial ownership filing requirements"
+        ],
+        "authorities": [
+          "Financial Intelligence Authority (FIA)",
+          "Bank of Uganda and sector regulators"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, record keeping, internal controls and suspicious transaction reporting for accountable persons.",
+          "Confirm company beneficial ownership filings and current URSB registry requirements.",
+          "Apply current FIA AML regulations and sector guidance."
+        ],
+        "sourceUrls": [
+          "https://ura.go.ug/download-category/laws-and-acts/"
+        ],
+        "status": "aml-framework-and-ubo-filing-rules-pending-current-consolidation"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2012",
+          "Accountants Act and ICPAU standards; IFRS/IFRS for SMEs"
+        ],
+        "requirements": [
+          "Maintain statutory books, registers and annual financial statements.",
+          "Audit exemptions and thresholds depend on company classification, public interest and sector.",
+          "Confirm annual returns, financial statements filing and retention."
+        ],
+        "status": "audit-threshold-and-record-retention-matrix-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "EAC Customs Management Act",
+          "National Environment Act 2019",
+          "Mining, petroleum, banking, telecom and sector statutes"
+        ],
+        "requirements": [
+          "Apply EAC customs classification, valuation, origin and import/export permit requirements.",
+          "Mining, oil and gas, banking, insurance, telecom, health, gaming and construction require licences.",
+          "Environmental impact assessment, waste, land, water and local planning approvals vary by project and district."
+        ],
+        "status": "sector-and-district-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "URA audits, assessment, penalties and tax appeals",
+          "NSSF contribution recovery",
+          "Labour inspection",
+          "PDPO data protection enforcement",
+          "FIA AML supervision",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "2026 amendments require current effective-date and article-level penalty mapping.",
+        "status": "2026-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Income Tax Amendment Act 2026 and Excise Duty Amendment Act 2026",
+          "sourceUrl": "https://ura.go.ug/en/effective-date-of-the-income-tax-amendment-act-2026-and-the-excise-duty-amendment-act-2026/",
+          "sourceDate": "2026-09-23",
+          "effectiveDate": "2026-07-01",
+          "verification": "Official URA notice."
+        },
+        {
+          "instrument": "Employment Act amended 2026",
+          "sourceUrl": "https://ulii.org/en/akn/ug/act/2006/6/eng%402026-06-05",
+          "sourceDate": "2026-06-05",
+          "effectiveDate": "2026-06-05 amendment",
+          "verification": "ULII consolidated text; verify Gazette copy."
+        },
+        {
+          "instrument": "Data Protection and Privacy Act 2019",
+          "sourceUrl": "https://ulii.org/en/akn/ug/act/2019/9/eng%402023-12-31",
+          "sourceDate": "2019-05-03",
+          "effectiveDate": "2019-05-03",
+          "verification": "ULII current text and commencement."
+        }
+      ],
+      "verificationIssues": [
+        "Transcribe Income Tax Amendment Act 2026 and Excise Duty Amendment Act 2026 into tax engines.",
+        "Verify VAT, withholding, PAYE and 2026 filing calendars.",
+        "Confirm NSSF rates, contribution ceilings and remittance deadlines.",
+        "Map Employment Act 2026 amendment, minimum wage and OSH obligations.",
+        "Verify PDPO registration, DPO, breach and cross-border transfer requirements.",
+        "Confirm FIA AML rules, URSB beneficial ownership filings and sector directives.",
+        "Map district/city local taxes, trading licences and sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "currency": "ZMW",
+      "officialWorkingLanguageForLegalSources": [
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "10 provinces; districts, cities, municipalities and councils"
+        ],
+        "legalEffect": "National tax and company laws apply. Local authorities impose business levies, property rates, trading licences and planning/building permits; mining and special economic zone rules may differ.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "district",
+          "localAuthority",
+          "businessAddress",
+          "regulatedActivity",
+          "miningLicenceArea"
+        ],
+        "subnationalRuleStatus": "Council-level fees and permits vary; capture local authority and current annual fee schedule."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Patents and Companies Registration Agency (PACRA)",
+          "Zambia Development Agency (ZDA)",
+          "Zambia Revenue Authority (ZRA)"
+        ],
+        "framework": [
+          "Companies Act No. 10 of 2017",
+          "Business Regulatory Act and investment legislation",
+          "Beneficial ownership provisions and PACRA rules"
+        ],
+        "requirements": [
+          "Register company with PACRA and file beneficial ownership particulars under current rules.",
+          "Obtain TPIN and register tax types with ZRA; obtain council business levy/trading permit.",
+          "Foreign investors should confirm ZDA registration, investment incentives and reserved activities.",
+          "Register employees with NAPSA and other mandatory social schemes."
+        ],
+        "sourceUrls": [
+          "https://www.pacra.org.zm/",
+          "https://www.zra.org.zm/"
+        ],
+        "status": "pacra-company-registration-and-zra-framework-identified-current-ubo-and-investment-conditions-pending"
+      },
+      "tax": {
+        "authority": "Zambia Revenue Authority (ZRA)",
+        "primaryLaw": [
+          "Income Tax Act Cap. 323, consolidated through 2025 plus 2026 amendments",
+          "Value Added Tax Act Cap. 331 and 2026 changes",
+          "Customs and Excise Act Cap. 322",
+          "2026 Budget and Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "2026 budget amendments and sector rates must be transcribed from enacted Acts and ZRA notices; no universal rate enabled."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "ZRA's 2026 budget highlights identify legislative amendments; current rate and registration thresholds must be checked in consolidated VAT Act."
+        },
+        "obligations": [
+          "ZRA 2026 Budget Highlights summarises amendments to tax laws for 2026 and distinguishes measures requiring parliamentary approval from measures effective as announced.",
+          "Register TPIN and applicable income tax, VAT, withholding, PAYE, turnover and customs obligations.",
+          "Use enacted 2026 legislation and statutory commencement, not every budget proposal as law.",
+          "Confirm e-invoicing/Smart Invoice requirements, filing cadence and payment deadlines from ZRA current notices."
+        ],
+        "sourceUrls": [
+          "https://www.zra.org.zm/wp-content/uploads/2026/11/2026-Budget-Highlights.pdf",
+          "https://www.zra.org.zm/"
+        ],
+        "status": "2026-budget-and-tax-statute-framework-identified-enacted-amendments-and-current-rate-schedules-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Pension Scheme Authority (NAPSA)",
+          "Workers' Compensation Fund Control Board",
+          "ZRA for PAYE"
+        ],
+        "framework": [
+          "National Pension Scheme Act No. 40 of 1996, as amended",
+          "Workers' Compensation Act No. 10 of 1999",
+          "Income Tax Act PAYE provisions"
+        ],
+        "requirements": [
+          "Register employers and eligible employees with NAPSA and remit contributions using current wage ceiling and contribution schedule.",
+          "Register with Workers' Compensation Fund and comply with assessments and accident reporting.",
+          "Operate PAYE and payroll reporting with ZRA; verify rates, ceilings and due dates."
+        ],
+        "contributionRate": null,
+        "status": "napsa-and-workers-compensation-contribution-schedules-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Code Act No. 3 of 2019",
+          "Occupational Health and Safety Act No. 36 of 2010",
+          "Workers' Compensation Act"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, collective relations and foreign worker rules.",
+          "Apply OHS workplace requirements, inspections and accident reporting.",
+          "Verify current minimum wage orders, sector-specific rules and amendments."
+        ],
+        "status": "employment-code-and-osh-framework-identified-current-wage-orders-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act No. 3 of 2021",
+          "Cyber Security and Cyber Crimes Act No. 2 of 2021"
+        ],
+        "authority": "Data Protection Commissioner / Office of the Data Protection Commissioner",
+        "requirements": [
+          "Register data controllers/processors where required and comply with processing principles, rights, security, DPO, breach and cross-border transfer provisions.",
+          "Verify regulations, registration categories, transfer approvals and regulator enforcement guidance."
+        ],
+        "status": "2021-data-protection-statute-identified-implementation-rules-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Financial Intelligence Centre Act No. 46 of 2010, as amended",
+          "Prohibition and Prevention of Money Laundering Act No. 14 of 2001 and amendments",
+          "Companies Act beneficial ownership provisions"
+        ],
+        "authorities": [
+          "Financial Intelligence Centre",
+          "Bank of Zambia and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, records, internal controls and STR reporting for accountable institutions.",
+          "Confirm PACRA beneficial ownership filing and update requirements.",
+          "Apply current FIC directives and sector regulations."
+        ],
+        "status": "aml-and-beneficial-ownership-filing-rules-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act No. 10 of 2017",
+          "Accountants Act and Zambia Institute of Chartered Accountants standards; IFRS/IFRS for SMEs"
+        ],
+        "requirements": [
+          "Maintain statutory books, registers and annual financial statements.",
+          "Audit requirements and thresholds depend on company type, size, public interest and regulated status.",
+          "Confirm annual returns, filing and retention obligations."
+        ],
+        "status": "audit-threshold-and-record-retention-matrix-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and Excise Act and COMESA/SADC trade instruments",
+          "Environmental Management Act No. 12 of 2011",
+          "Mines and Minerals Development Act and sector laws"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, origin and import/export permits.",
+          "Mining, energy, financial services, telecom, health, gaming and transport require sector licences and reporting.",
+          "Environmental assessment, mine closure, water, waste and local council planning approvals depend on site."
+        ],
+        "status": "sector-and-local-authority-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "ZRA tax audit, assessment, penalties and appeals",
+          "PACRA company filing and UBO enforcement",
+          "NAPSA and workers compensation contribution recovery",
+          "Data Protection Commissioner and FIC enforcement",
+          "Labour and environmental inspection"
+        ],
+        "penaltyValues": null,
+        "note": "Current 2026 tax amendments and regulatory rules require article-level sanction mapping.",
+        "status": "2026-tax-and-regulatory-sanctions-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "ZRA 2026 Budget Highlights",
+          "sourceUrl": "https://www.zra.org.zm/wp-content/uploads/2026/11/2026-Budget-Highlights.pdf",
+          "sourceDate": "2026-11",
+          "effectiveDate": null,
+          "verification": "Official ZRA publication; distinguishes enacted legislation from proposals."
+        },
+        {
+          "instrument": "Zambia tax statutes and 2026 amendments",
+          "sourceUrl": "https://www.zra.org.zm/",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official ZRA portal; retrieve current consolidated Acts."
+        },
+        {
+          "instrument": "PACRA company and beneficial ownership registry",
+          "sourceUrl": "https://www.pacra.org.zm/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official company registry portal."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain enacted 2026 Finance/Tax amendment Acts and reconcile with ZRA budget highlights.",
+        "Transcribe current Income Tax and VAT rates, thresholds, exemptions and due dates.",
+        "Verify NAPSA and Workers' Compensation rates and payroll deadlines.",
+        "Confirm Data Protection Act regulations, registration, breach and transfer rules.",
+        "Verify current AML amendments, FIC guidance and PACRA beneficial ownership filings.",
+        "Map local council fees, mining licences, environmental permits and sector requirements."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "currency": "ZWG",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "Shona",
+        "Ndebele"
+      ],
+      "subnationalModel": {
+        "units": [
+          "10 provinces; metropolitan provinces and local authorities; 92 districts"
+        ],
+        "legalEffect": "National tax and company law applies. Rural district councils and urban local authorities impose business licences, property rates, planning and service charges; special economic zones and mining regimes have specific rules.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "district",
+          "localAuthority",
+          "businessAddress",
+          "regulatedActivity",
+          "specialEconomicZone"
+        ],
+        "subnationalRuleStatus": "Local authority fees, rates and permits vary by council and year; capture local authority and currency denomination."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Companies and Intellectual Property Office (CIPZ)",
+          "Zimbabwe Investment and Development Agency (ZIDA)",
+          "Zimbabwe Revenue Authority (ZIMRA)"
+        ],
+        "framework": [
+          "Companies and Other Business Entities Act [Chapter 24:31]",
+          "Zimbabwe Investment and Development Agency Act",
+          "Beneficial ownership and company regulations"
+        ],
+        "requirements": [
+          "Register company under Companies and Other Business Entities Act and file beneficial ownership details.",
+          "Obtain ZIMRA tax registration and relevant tax clearances; register for tax heads applicable to business.",
+          "Foreign investment and special economic zone incentives require ZIDA licensing and conditions.",
+          "Obtain local authority trading and premises permits and sector licences."
+        ],
+        "sourceUrls": [
+          "https://www.zimra.co.zw/legislation/17-acts",
+          "https://www.zida.co.zw/"
+        ],
+        "status": "companies-and-other-business-entities-framework-identified-current-cipz-and-zida-filing-process-pending"
+      },
+      "tax": {
+        "authority": "Zimbabwe Revenue Authority (ZIMRA)",
+        "primaryLaw": [
+          "Income Tax Act Chapter 23:06",
+          "VAT Act Chapter 23:12",
+          "Finance Act No. 7 of 2025 and 2026 measures",
+          "Customs and Excise Act Chapter 23:02",
+          "Tax Administration and Revenue Authority legislation"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "ZIMRA lists rates and exemptions by category; currency and sector-specific regimes and 2026 amendments require current verification."
+        },
+        "vat": {
+          "standardRate": 15.5,
+          "note": "ZIMRA current VAT mechanics page states 15.5%; verify subsequent Finance Act 2025/2026 changes and currency/transaction scope."
+        },
+        "obligations": [
+          "ZIMRA Public Notice 50 of 2026 states Finance Act No. 7 of 2025 changes effective 1 January 2026 have been configured in TaRMS, including gaming operator tax, presumptive rental income tax and withholding tax on digital services.",
+          "ZIMRA official acts index lists Income Tax Act, VAT Act, Finance Acts and Customs and Excise Act; index currently shows consolidations to 1 December 2024, so 2025/2026 amendments must be applied separately.",
+          "ZIMRA rate page lists company/trust income tax at 25% but sector, export and special zone rates vary; verify current currency and Finance Act amendments before use.",
+          "VAT standard rate stated by ZIMRA at 15.5%; confirm effective date and any special rates/zero-rating changes."
+        ],
+        "sourceUrls": [
+          "https://www.zimra.co.zw/legislation/17-acts",
+          "https://www.zimra.co.zw/domestic-taxes/corporate/tax-rates",
+          "https://www.zimra.co.zw/domestic-taxes/vat/mechanics-of-vat",
+          "https://zimra.co.zw/public-notices?download=4539%3Apublic-notice-50-of-2026-new-2026-legislation-changes-deployed-in-tarms"
+        ],
+        "status": "2026-finance-act-7-of-2025-tax-changes-identified-consolidated-currency-and-rate-verification-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security Authority (NSSA)",
+          "ZIMRA for PAYE and payroll withholding"
+        ],
+        "framework": [
+          "National Social Security Authority Act Chapter 17:04",
+          "Pensions and Other Benefits Scheme regulations",
+          "Workers Compensation Insurance Fund"
+        ],
+        "requirements": [
+          "Register employers and eligible employees with NSSA and remit contributions using current wage ceiling and statutory rates.",
+          "Register for Workers Compensation Insurance Fund and comply with accident reporting and premiums.",
+          "Operate PAYE, AIDS levy and other payroll deductions under current ZIMRA guidance; verify currency, rates and remittance calendar."
+        ],
+        "contributionRate": null,
+        "status": "nssa-and-wcif-rates-and-payroll-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act Chapter 28:01, as amended",
+          "Occupational health and safety provisions and Factories and Works Act",
+          "National Social Security and Workers Compensation rules"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, retrenchment, collective bargaining and foreign-worker rules.",
+          "Apply workplace health and safety, accident notification and workers compensation requirements.",
+          "Verify current minimum wage orders, sectoral collective agreements and currency-specific wage schedules."
+        ],
+        "status": "labour-code-amendments-minimum-wage-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Cyber and Data Protection Act [Chapter 12:07]",
+          "Postal and Telecommunications Act and cybercrime regulations"
+        ],
+        "authority": "Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ) / Data Protection Authority",
+        "requirements": [
+          "Register data controllers where required and comply with lawful processing, data subject rights, security, DPO, breach notification and international transfer rules.",
+          "Confirm current regulations, registration forms, transfer approvals and regulator enforcement guidance."
+        ],
+        "status": "cyber-and-data-protection-act-identified-current-regulations-and-authority-procedures-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Money Laundering and Proceeds of Crime Act [Chapter 9:24]",
+          "Companies and Other Business Entities Act beneficial ownership provisions",
+          "Financial Intelligence Unit directives"
+        ],
+        "authorities": [
+          "Financial Intelligence Unit",
+          "Reserve Bank of Zimbabwe and sector supervisors"
+        ],
+        "requirements": [
+          "Map accountable institutions, CDD, beneficial owner, PEP, sanctions, records, internal controls and STR reporting.",
+          "File and update company beneficial ownership particulars under current company law and registry rules.",
+          "Apply FIU guidance and sectoral AML rules."
+        ],
+        "status": "aml-and-company-ubo-framework-identified-current-fiu-directives-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies and Other Business Entities Act",
+          "Public Accountants and Auditors Act",
+          "Applicable IFRS/IFRS for SMEs and sector reporting"
+        ],
+        "requirements": [
+          "Maintain statutory accounting books, registers and annual financial statements.",
+          "Audit and filing requirements depend on company type, public interest, size and regulated status.",
+          "Confirm annual returns, financial statement filing and retention periods."
+        ],
+        "status": "audit-threshold-and-record-retention-matrix-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and Excise Act",
+          "Environmental Management Act Chapter 20:27",
+          "Mines and Minerals Act and special economic zone laws"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, origin, duties and import/export permits.",
+          "Mining, banking, insurance, telecom, energy, tourism, health and gaming require sector licences.",
+          "Environmental impact assessment, waste, water, mine closure and local authority planning permits apply by activity/site."
+        ],
+        "status": "sector-and-local-authority-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "ZIMRA tax audits, assessments, penalties and tax appeals",
+          "CIPZ company filing and UBO enforcement",
+          "NSSA/WCIF contribution recovery",
+          "POTRAZ data protection/cyber enforcement",
+          "FIU AML supervision",
+          "Labour and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "2026 TaRMS implementation and Finance Act 2025 amendments require provision-level penalty and currency review.",
+        "status": "2026-amendment-aware-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "ZIMRA Public Notice 50 of 2026 implementing Finance Act No. 7 of 2025",
+          "sourceUrl": "https://zimra.co.zw/public-notices?download=4539%3Apublic-notice-50-of-2026-new-2026-legislation-changes-deployed-in-tarms",
+          "sourceDate": "2026",
+          "effectiveDate": "2026-01-01",
+          "verification": "Official ZIMRA notice."
+        },
+        {
+          "instrument": "ZIMRA Income Tax and VAT legislation register",
+          "sourceUrl": "https://www.zimra.co.zw/legislation/17-acts",
+          "sourceDate": "2024-12-01",
+          "effectiveDate": null,
+          "verification": "Official ZIMRA act index; apply 2025/2026 amendments separately."
+        },
+        {
+          "instrument": "ZIMRA VAT rate guidance",
+          "sourceUrl": "https://www.zimra.co.zw/domestic-taxes/vat/mechanics-of-vat",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official ZIMRA page states standard rate 15.5%; recheck amendments."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain Finance Act No. 7 of 2025 and all 2026 tax instruments, including current currency and tax denomination rules.",
+        "Verify company income tax, VAT 15.5%, digital services withholding, presumptive rental and gaming taxes.",
+        "Confirm NSSA/WCIF rates, wage ceilings, currency and monthly due dates.",
+        "Verify Labour Act amendments, minimum wage orders and OHS rules.",
+        "Confirm Cyber and Data Protection Act registration, breach and cross-border transfer regulations.",
+        "Verify AML/FIU directives and company beneficial ownership filings.",
+        "Map local authority fees, special economic zone incentives, mining and environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}

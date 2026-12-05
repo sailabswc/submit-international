@@ -1,0 +1,963 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-010",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Draft only until current consolidated primary laws, commencement/effective dates, regulator guidance, subnational scope and independent legal review are complete. Unknown rates, thresholds, deadlines and penalties remain null.",
+  "countries": [
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "currency": "SSP",
+      "officialWorkingLanguageForLegalSources": [
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "10 states and 3 administrative areas; counties and municipalities"
+        ],
+        "legalEffect": "Federal laws operate alongside state and local administration. Tax collection, licensing and enforcement may be shared or unevenly implemented; confirm the competent authority for each location and activity.",
+        "jurisdictionCaptureRequired": [
+          "state",
+          "administrativeArea",
+          "county",
+          "municipality",
+          "businessAddress",
+          "competentAuthority"
+        ],
+        "subnationalRuleStatus": "State and county tax/permit arrangements require specific legal confirmation; do not assume uniform implementation."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Ministry of Justice and Constitutional Affairs",
+          "Ministry of Trade and Industry / Registrar of Companies",
+          "Ministry of Finance and Planning"
+        ],
+        "framework": [
+          "Companies Act 2012",
+          "Investment Promotion Act 2009 and amendments",
+          "Business registration and licensing regulations"
+        ],
+        "requirements": [
+          "Register legal entity and company particulars under Companies Act 2012.",
+          "Obtain tax identification and relevant business and investment licences.",
+          "Foreign investors must confirm investment approval, capital, reserved sectors and work permits.",
+          "Register employers and employees with applicable social security and labour institutions."
+        ],
+        "sourceUrls": [
+          "https://mojca.gov.ss/laws-of-the-republic-of-south-sudan/"
+        ],
+        "status": "companies-act-and-investment-framework-identified-current-registry-workflow-pending"
+      },
+      "tax": {
+        "authority": "National Revenue Authority / Ministry of Finance and Planning; state revenue authorities",
+        "primaryLaw": [
+          "Taxation Act 2009 as amended",
+          "Taxation Amendment Act 2012 and subsequent Finance Acts",
+          "Finance Bill FY 2026/2027"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Use current consolidated Taxation Act and Finance Act; no corporate rate enabled pending exact current schedules."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Confirm whether VAT or sales tax regime is in force for each transaction and authority; do not assume a regional rate."
+        },
+        "obligations": [
+          "Ministry of Finance FY2026/27 Finance Bill contains updated personal income tax bands and references Taxation Act 2009 as amended.",
+          "Register taxpayers and employers with relevant authority; map federal/state revenue allocation and applicable taxes.",
+          "Confirm corporate income tax, sales/VAT, withholding, payroll, customs and oil-sector fiscal rules from enacted Finance Act and current circulars."
+        ],
+        "sourceUrls": [
+          "https://mofp.gov.ss/publications/finance-bill-fy-2026-27/download",
+          "https://mojca.gov.ss/laws-of-the-republic-of-south-sudan/"
+        ],
+        "status": "finance-bill-2026-27-not-yet-verified-as-enacted-consolidated-tax-law-required"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Insurance Fund (NSIF) / competent labour and social security bodies"
+        ],
+        "framework": [
+          "National Social Insurance Fund legislation and regulations; current operative instruments to confirm",
+          "Taxation Act PAYE provisions"
+        ],
+        "requirements": [
+          "Verify whether employer and employee registration and contributions are mandatory for the entity and employee category.",
+          "Apply payroll withholding under current tax schedules and keep employment/payroll records.",
+          "Confirm contribution rates, ceilings, expatriate coverage, due dates and institution's current operational status."
+        ],
+        "contributionRate": null,
+        "status": "social-insurance-institution-and-contribution-rules-require-primary-confirmation"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act 2017",
+          "Occupational health and safety regulations and workers compensation provisions"
+        ],
+        "requirements": [
+          "Apply Labour Act rules on contracts, wages, hours, leave, termination, collective relations and labour inspection.",
+          "Maintain workplace safety and accident reporting requirements.",
+          "Verify current minimum wage orders, implementing regulations and state-level enforcement."
+        ],
+        "status": "labour-act-and-current-osh-implementation-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection and Cybercrime statutes; no comprehensive enacted federal framework verified in this pass"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not infer absence of privacy obligations; verify constitutional, telecom, financial confidentiality, cybercrime and sector laws.",
+          "Confirm federal/state jurisdiction and any enacted privacy law or regulator before setting mandatory deadlines."
+        ],
+        "status": "primary-data-protection-law-and-regulator-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering and Counter-Terrorist Financing Act 2012",
+          "Financial Intelligence Unit and sector regulations"
+        ],
+        "authorities": [
+          "Financial Intelligence Unit of South Sudan",
+          "Bank of South Sudan and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, records, internal controls and STR reporting for obliged entities.",
+          "Verify current amendments, FIU reporting channels and company beneficial ownership requirements."
+        ],
+        "status": "aml-act-and-fiu-framework-identified-current-amendments-and-ubo-filing-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2012",
+          "National accounting/audit rules and applicable IFRS adoption; regulator requirements to confirm"
+        ],
+        "requirements": [
+          "Maintain company books, statutory registers and annual accounts.",
+          "Confirm auditor appointment, financial statement filing, retention and sector reporting thresholds."
+        ],
+        "status": "accounting-and-audit-regime-requires-primary-verification"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and Excise legislation",
+          "Petroleum Act 2012 and petroleum revenue laws",
+          "Environmental Protection Act and sector licensing"
+        ],
+        "requirements": [
+          "Map customs duties, import/export and currency controls under current legislation.",
+          "Oil and gas, mining, banking, telecom, construction and public procurement require sector permits and reporting.",
+          "Environmental assessment, land, water and community obligations are activity/location specific."
+        ],
+        "status": "sectoral-and-customs-permit-framework-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "National and state revenue audits and collection",
+          "Labour inspection",
+          "FIU and financial sector AML enforcement",
+          "Customs, petroleum and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values enabled until enacted FY2026/27 law, current authority and article-level rules are confirmed.",
+        "status": "sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Ministry of Justice Laws of South Sudan",
+          "sourceUrl": "https://mojca.gov.ss/laws-of-the-republic-of-south-sudan/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official Ministry law library lists Companies Act and AML/CFT Act 29/2012."
+        },
+        {
+          "instrument": "Finance Bill FY2026/2027",
+          "sourceUrl": "https://mofp.gov.ss/publications/finance-bill-fy-2026-27/download",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official Ministry of Finance publication; bill must not be treated as enacted until assent/Gazette verified."
+        }
+      ],
+      "verificationIssues": [
+        "Confirm enacted Finance Act 2026/27 and consolidated Taxation Act with rates, thresholds and deadlines.",
+        "Verify federal/state revenue authority allocation and local tax/permit schedules.",
+        "Confirm NSIF legal basis, contribution rates and operational status.",
+        "Verify Labour Act 2017 amendments, minimum wage and OHS regulations.",
+        "Identify data protection/cyber statutes and competent authority.",
+        "Confirm AML amendments, FIU guidance and company UBO filings.",
+        "Map accounting/audit, petroleum, customs and environmental rules."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "currency": "SDG",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "18 states; localities and local administrative units"
+        ],
+        "legalEffect": "National laws coexist with state and locality administration. Armed conflict, territorial control and institutional fragmentation create significant uncertainty about legal effectiveness and enforcement.",
+        "jurisdictionCaptureRequired": [
+          "state",
+          "locality",
+          "businessAddress",
+          "territorialControl",
+          "competentAuthority"
+        ],
+        "subnationalRuleStatus": "Confirm effective territorial authority and applicable state/local orders before relying on national rules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Registrar General of Companies",
+          "Ministry of Justice",
+          "Ministry of Investment / competent state authorities"
+        ],
+        "framework": [
+          "Companies Act 2015 and amendments",
+          "Investment Encouragement Act and implementing regulations"
+        ],
+        "requirements": [
+          "Verify current registry operations and legal capacity in the territory where the company will operate.",
+          "Register company and obtain tax identification and relevant business and investment licences.",
+          "Check foreign ownership, sanctions, currency controls and sector permits.",
+          "Confirm local/state registration and operational authority."
+        ],
+        "status": "company-law-framework-identified-registry-and-territorial-operation-must-be-confirmed"
+      },
+      "tax": {
+        "authority": "Sudan Taxation Chamber / Ministry of Finance; state tax authorities",
+        "primaryLaw": [
+          "Income Tax Law and amendments",
+          "Value Added Tax Law and regulations",
+          "Stamp Duty Law and annual Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Sudan Taxation Chamber lists Income Tax Law and amendments; rates and taxpayer categories must be read from current consolidated Arabic text."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Tax authority lists VAT Law and 2017 regulations; current rates, registration and exemptions require latest amendment review."
+        },
+        "obligations": [
+          "Official Sudan Tax portal provides tax registration procedures, Income Tax Law, VAT Law, VAT Regulations 2017 and amendment instruments through 2022.",
+          "The portal states persons subject to tax must register within 30 days of starting activity and employers must register employees within one month; confirm current validity and exceptions.",
+          "Conflict conditions may disrupt tax administration and payment channels; validate territorial authority and current notices."
+        ],
+        "sourceUrls": [
+          "https://tax.gov.sd/en/tax-laws/",
+          "https://tax.gov.sd/en/tax-procedures/"
+        ],
+        "status": "official-tax-law-and-registration-procedure-identified-current-amendments-and-conflict-era-enforcement-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Pension and Social Insurance Fund (NPSF)",
+          "Taxation Chamber"
+        ],
+        "framework": [
+          "Social Insurance and Pension laws and regulations; current consolidated versions to obtain",
+          "PAYE under Income Tax Law"
+        ],
+        "requirements": [
+          "Confirm employer and employee registration with NPSF and applicable social insurance contributions.",
+          "Tax portal states employer must register employees within one month; confirm current procedure and territorial operation.",
+          "Verify contribution rates, ceilings, remittance dates and treatment of expatriates."
+        ],
+        "contributionRate": null,
+        "status": "social-insurance-rates-and-current-operational-procedure-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act 1997 and amendments",
+          "Occupational safety and workers compensation legislation"
+        ],
+        "requirements": [
+          "Verify current Labour Act provisions, employment contracts, wages, working time, leave, termination and labour inspection.",
+          "Apply occupational safety and accident reporting obligations where authorities are functioning.",
+          "Check conflict-related emergency decrees and state/local labour orders."
+        ],
+        "status": "labour-law-current-consolidation-and-enforcement-review-required"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Cybercrime and telecommunications legislation; comprehensive personal data statute and current regulator status require confirmation"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not infer absence of privacy law. Verify constitutional, telecom, financial secrecy and cybercrime provisions.",
+          "Confirm enacted data protection legislation and regulator before enabling statutory compliance deadlines."
+        ],
+        "status": "primary-data-protection-law-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering and Counter-Terrorism Financing Act and amendments; current consolidated text to verify"
+        ],
+        "authorities": [
+          "Financial Intelligence Unit / Anti-Money Laundering Unit",
+          "Central Bank of Sudan"
+        ],
+        "requirements": [
+          "Map CDD, beneficial owner, PEP, sanctions, records, internal controls and suspicious transaction reporting under current law.",
+          "Confirm current amendments, FIU reporting procedures and sector directives."
+        ],
+        "status": "aml-statute-and-fiu-implementation-requires-current-primary-review"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2015",
+          "Auditing and accounting laws; applicable standards and auditor oversight to verify"
+        ],
+        "requirements": [
+          "Maintain statutory accounting records and financial statements.",
+          "Confirm audit appointment, thresholds, filing, retention and professional oversight from current law."
+        ],
+        "status": "accounting-and-audit-regime-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Law and regulations",
+          "Investment, mining, petroleum, banking, telecom and environmental laws"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, duties and import/export permits as currently administered.",
+          "Mining, petroleum, financial services, telecom, agriculture and transport require sector approvals.",
+          "Environmental, land and water permits depend on state/locality and project."
+        ],
+        "status": "sector-and-territorial-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Taxation Chamber assessment and collection",
+          "Social insurance contribution recovery",
+          "Labour inspection",
+          "FIU and financial sector supervision",
+          "Customs and sectoral enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Current conflict conditions and territorial enforcement mean no penalties or due dates are enabled without confirmation from competent local authority.",
+        "status": "territory-aware-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Sudan Taxation Chamber tax laws",
+          "sourceUrl": "https://tax.gov.sd/en/tax-laws/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official tax authority legal index lists income, VAT and stamp duty laws."
+        },
+        {
+          "instrument": "Tax registration and employer registration procedures",
+          "sourceUrl": "https://tax.gov.sd/en/tax-procedures/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official tax authority procedures portal; verify conflict-era operation."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current consolidated Income Tax and VAT laws and all post-2022 amendments.",
+        "Verify 30-day taxpayer and one-month employee registration procedures and any changes.",
+        "Confirm NPSF rates, contribution ceilings and payment channels.",
+        "Verify Labour Act amendments and state/local implementation.",
+        "Identify data protection/cyber statute and competent authority.",
+        "Confirm AML/CFT law, FIU operational status and UBO rules.",
+        "Assess legal enforceability and actual authority in each state/locality due to conflict."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "currency": "TZS",
+      "officialWorkingLanguageForLegalSources": [
+        "Swahili",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Mainland Tanzania: 26 regions and local government authorities; Zanzibar: 5 regions and autonomous government"
+        ],
+        "legalEffect": "Union matters and Mainland non-Union matters differ; Zanzibar has distinct tax and regulatory institutions in several domains. Income Tax Act applies across United Republic but VAT and other taxes may differ by Mainland/Zanzibar jurisdiction.",
+        "jurisdictionCaptureRequired": [
+          "mainlandOrZanzibar",
+          "region",
+          "district",
+          "localGovernmentAuthority",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Explicitly distinguish Mainland and Zanzibar tax and regulatory regimes; local government rating and business licence rules vary."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Business Registrations and Licensing Agency (BRELA)",
+          "Tanzania Investment and Special Economic Zones Authority (TISEZA)",
+          "Zanzibar Business and Property Registration Agency (BPRA)"
+        ],
+        "framework": [
+          "Companies Act, Cap. 212",
+          "Business Names (Registration) Act",
+          "Investment and Special Economic Zones Act as amended"
+        ],
+        "requirements": [
+          "Register company with BRELA (Mainland) or BPRA (Zanzibar) and complete beneficial ownership filings.",
+          "Obtain TRA or Zanzibar Revenue Authority registration as applicable and secure local business licences.",
+          "Foreign investment and strategic sector permissions must be reviewed under current Investment Act and sector statutes.",
+          "Register employees with applicable social security fund and comply with local authority requirements."
+        ],
+        "sourceUrls": [
+          "https://oagmis.oag.go.tz/portal/acts/337"
+        ],
+        "status": "company-registration-and-mainland-zanzibar-distinction-identified-current-process-pending"
+      },
+      "tax": {
+        "authority": "Tanzania Revenue Authority (TRA) and Zanzibar Revenue Authority (ZRA)",
+        "primaryLaw": [
+          "Income Tax Act Cap. 332, version 1 July 2026",
+          "Value Added Tax Act Cap. 148 and amendments",
+          "Tax Administration Act Cap. 438, version 1 July 2026",
+          "Finance Act No. 2 of 2026 (commenced 1 July 2026)",
+          "EAC Customs Management Act"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Finance Act 2026 amends 27 revenue and related laws; transcribe current rates, exemptions and sector rules before calculation."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Mainland VAT Act version 1 July 2026; Zanzibar has distinct VAT administration. Do not apply one rate or exemption matrix across both without separate verification."
+        },
+        "obligations": [
+          "Finance Act 2026 (Act 2 of 2026) enacted 25 June, published 30 June and commenced 1 July 2026; it amends 27 laws including Income Tax, VAT, customs-related and local government rating provisions.",
+          "Income Tax Act version 1 July 2026 expressly applies to Mainland and Zanzibar; VAT Act applies to Mainland Tanzania and Zanzibar VAT arrangements require separate treatment.",
+          "Tax Administration Act governs TIN, records, filing, audit, objections and recovery; obtain TIN within statutory period and maintain tax records.",
+          "Map TRA and ZRA responsibilities, VAT withholding, digital supplies, excise, local rating and Finance Act 2026 changes."
+        ],
+        "sourceUrls": [
+          "https://oagmis.oag.go.tz/portal/acts/337",
+          "https://africanlii.org/en/akn/tz/act/2004/11/eng%402026-07-01",
+          "https://africanlii.org/en/akn/tz/act/2015/10/eng%402026-07-01"
+        ],
+        "status": "2026-finance-act-and-consolidated-tax-statutes-identified-mainland-zanzibar-vat-and-schedules-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security Fund (NSSF)",
+          "Public Service Social Security Fund (PSSSF)",
+          "Workers Compensation Fund (WCF)",
+          "TRA/ZRA"
+        ],
+        "framework": [
+          "NSSF Act and regulations",
+          "PSSSF Act",
+          "Workers Compensation Act",
+          "Income Tax Act PAYE provisions"
+        ],
+        "requirements": [
+          "Classify employer/employee for NSSF or PSSSF and WCF coverage; do not apply one pension scheme universally.",
+          "Operate PAYE and social security contributions using current statutory rates, ceilings and payroll calendars.",
+          "Confirm Zanzibar social security coverage and any separate institutions."
+        ],
+        "contributionRate": null,
+        "status": "current-2026-pension-and-wcf-contribution-schedules-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment and Labour Relations Act, 2004",
+          "Labour Institutions Act, 2004",
+          "Occupational Health and Safety Act, 2003",
+          "Workers Compensation Act"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, collective relations and foreign-worker rules.",
+          "Apply workplace registration, risk assessment, safety and accident reporting duties.",
+          "Confirm current minimum wage orders and Zanzibar-specific employment provisions."
+        ],
+        "status": "labour-and-osh-framework-identified-current-wage-orders-and-zanzibar-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal Data Protection Act, 2022",
+          "Cybercrimes Act, 2015 and electronic transactions legislation"
+        ],
+        "authority": "Personal Data Protection Commission",
+        "requirements": [
+          "Register data controllers/processors where required and comply with lawful processing, rights, security, breach reporting and cross-border transfer provisions.",
+          "Confirm current regulations, registration fees, exemptions and implementation notices."
+        ],
+        "status": "2022-data-protection-law-identified-current-regulator-implementation-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering Act, 2006 and amendments",
+          "Companies Act beneficial ownership requirements",
+          "AML regulations and targeted financial sanctions"
+        ],
+        "authorities": [
+          "Financial Intelligence Unit Tanzania",
+          "Bank of Tanzania and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, record retention, internal controls and STR reporting.",
+          "Confirm current beneficial ownership registry filings and 2026 sector directives."
+        ],
+        "status": "aml-framework-and-ubo-register-implementation-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act Cap. 212",
+          "National Board of Accountants and Auditors requirements; IFRS/IFRS for SMEs"
+        ],
+        "requirements": [
+          "Maintain statutory accounting books and annual financial statements.",
+          "Audit and filing obligations depend on company type, size, public interest and sector.",
+          "Confirm retention, annual returns and auditor eligibility under current law."
+        ],
+        "status": "audit-threshold-and-record-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "EAC Customs Management Act and 2026 Finance Act amendments",
+          "Environmental Management Act 2004",
+          "Mining, petroleum, banking, telecom and sector laws"
+        ],
+        "requirements": [
+          "Apply EAC customs classification, valuation, origin and import/export controls.",
+          "Finance Act 2026 amends customs, excise, mining and investment laws; update tariff and incentive schedules.",
+          "Mining, energy, financial services, telecom, tourism and health require sector licences and environmental approvals.",
+          "Local government rating and business licence charges vary by authority; Mainland/Zanzibar distinction applies."
+        ],
+        "status": "sectoral-and-local-government-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "TRA/ZRA tax audit, assessment, penalties and appeals",
+          "NSSF/PSSSF/WCF contribution recovery",
+          "Labour inspection",
+          "Data Protection Commission enforcement",
+          "FIU and sector AML supervision",
+          "Customs, mining and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Finance Act 2026 requires article-level penalty and commencement review across amended laws.",
+        "status": "2026-amendment-aware-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Finance Act 2026 (Act No. 2 of 2026)",
+          "sourceUrl": "https://oagmis.oag.go.tz/portal/acts/337",
+          "sourceDate": "2026-06-30",
+          "effectiveDate": "2026-07-01",
+          "verification": "Official Office of Attorney General portal with enactment, publication and commencement metadata."
+        },
+        {
+          "instrument": "Income Tax Act Cap. 332 consolidated 1 July 2026",
+          "sourceUrl": "https://africanlii.org/en/akn/tz/act/2004/11/eng%402026-07-01",
+          "sourceDate": "2026-07-01",
+          "effectiveDate": null,
+          "verification": "Consolidated legal text with amendments; cross-check OAG Gazette."
+        },
+        {
+          "instrument": "Tax Administration Act Cap. 438 consolidated 1 July 2026",
+          "sourceUrl": "https://africanlii.org/en/akn/tz/act/2015/10/eng%402026-07-01",
+          "sourceDate": "2026-07-01",
+          "effectiveDate": null,
+          "verification": "Consolidated legal text; cross-check OAG Gazette."
+        }
+      ],
+      "verificationIssues": [
+        "Transcribe all Finance Act 2026 amendments and rates into Income Tax, VAT, customs and local rating rules.",
+        "Build separate Mainland and Zanzibar VAT, payroll, company and regulatory matrices.",
+        "Verify NSSF/PSSSF/WCF contribution rates and due dates.",
+        "Confirm Personal Data Protection Commission registration and cross-border transfer requirements.",
+        "Verify AML amendments and company beneficial ownership filings.",
+        "Map local government fees and sector permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "currency": "XOF",
+      "officialWorkingLanguageForLegalSources": [
+        "French",
+        "Ewe",
+        "Kabye"
+      ],
+      "subnationalModel": {
+        "units": [
+          "5 regions and Grand Lomé; prefectures, communes"
+        ],
+        "legalEffect": "National OHADA, tax, labour and data rules apply. Communes administer local taxes, business permits and land-use approvals; regional and sectoral permits may vary.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "prefecture",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local taxes and permits must be captured by commune; national tax rules remain central."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Centre de Formalités des Entreprises (CFE)",
+          "Office Togolais des Recettes",
+          "Agence de Promotion des Investissements et de la Zone Franche"
+        ],
+        "framework": [
+          "OHADA Uniform Acts",
+          "Investment Code and national company registration laws"
+        ],
+        "requirements": [
+          "Register entity through CFE/RCCM under OHADA and obtain tax identification.",
+          "Register with OTR and complete employer/social security registration.",
+          "Foreign investment incentives and free-zone eligibility require activity-specific approval.",
+          "Obtain municipal and sector licences."
+        ],
+        "sourceUrls": [
+          "https://otr.tg/"
+        ],
+        "status": "cfe-ohada-and-otr-registration-framework-identified-current-procedure-pending"
+      },
+      "tax": {
+        "authority": "Office Togolais des Recettes (OTR)",
+        "primaryLaw": [
+          "General Tax Code Law No. 2018-024 of 20 November 2018, as amended",
+          "Annual Finance Laws",
+          "Tax procedure and customs legislation"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Current CGI is amended annually; rates, incentives and minimum taxes must be extracted from Finance Law 2026 and OTR notices."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Use current consolidated CGI and 2026 Finance Law; no rate enabled without article-level verification."
+        },
+        "obligations": [
+          "OTR administers current General Tax Code, corporate/income tax, VAT, customs and local tax collection.",
+          "Tax Code Law 2018-024 is amended by annual Finance Laws; use 2026 edition and effective dates.",
+          "Confirm electronic invoicing, filing frequency, withholding, payroll and customs procedures from OTR circulars."
+        ],
+        "sourceUrls": [
+          "https://otr.tg/",
+          "https://www.intercom.tg/en/reglementations/textes/code-general-impots-togo"
+        ],
+        "status": "general-tax-code-and-annual-amendment-framework-identified-2026-schedule-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "Caisse de Retraites du Togo (CRT)",
+          "OTR"
+        ],
+        "framework": [
+          "Social Security Code and CNSS regulations",
+          "Labour Code and payroll tax rules"
+        ],
+        "requirements": [
+          "Register covered employers and employees with CNSS and applicable pension/health schemes.",
+          "Operate payroll withholding and employer/employee contributions using current schedules.",
+          "Verify contribution rates, wage ceilings, expatriate coverage and monthly deadlines."
+        ],
+        "contributionRate": null,
+        "status": "cnss-and-pension-rates-and-remittance-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 2021-012 of 18 June 2021",
+          "Occupational health and safety and social dialogue regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, working hours, leave, termination, collective relations and foreign-worker rules.",
+          "Apply workplace health, safety and accident reporting requirements.",
+          "Verify minimum wage orders, sectoral collective agreements and current implementing decrees."
+        ],
+        "status": "2021-labour-code-identified-current-decrees-and-penalties-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 2019-014 on protection of personal data",
+          "Law on cybersecurity and electronic transactions"
+        ],
+        "authority": "Instance de Protection des Données à Caractère Personnel (IPDCP)",
+        "requirements": [
+          "Map controller formalities, data-subject rights, security, transfers and enforcement under Law 2019-014 and regulations.",
+          "Confirm regulator operational guidance, forms, authorisation and breach reporting requirements."
+        ],
+        "status": "2019-data-protection-law-identified-current-implementation-and-guidance-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "WAEMU AML/CFT uniform law and national transposition; current version to verify",
+          "OHADA company beneficial ownership obligations"
+        ],
+        "authorities": [
+          "CENTIF-Togo",
+          "BCEAO and sector regulators"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, record retention, internal controls and STR reporting.",
+          "Confirm current national AML transposition, CENTIF directives and company UBO filings."
+        ],
+        "status": "aml-transposition-and-ubo-register-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual accounts under SYSCOHADA.",
+          "Confirm audit thresholds, filing/publication and retention by entity form and size."
+        ],
+        "status": "ohada-audit-thresholds-and-record-retention-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "UEMOA/ECOWAS customs instruments",
+          "Environmental Code and mining, petroleum, telecom, banking and free-zone laws"
+        ],
+        "requirements": [
+          "Apply regional customs classification, valuation, origin and import/export permits.",
+          "Mining, phosphate, port/logistics, telecom, banking, insurance and free-zone activities require licences.",
+          "Environmental assessment, land, water, waste and municipal permits are project/location dependent."
+        ],
+        "status": "sector-and-commune-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "OTR tax audit and collection",
+          "CNSS contribution recovery",
+          "Labour inspection",
+          "IPDCP and CENTIF enforcement",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Exact penalties require current 2026 CGI and sector statute articles and effective dates.",
+        "status": "sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "General Tax Code Law No. 2018-024",
+          "sourceUrl": "https://otr.tg/",
+          "sourceDate": "2018-11-20",
+          "effectiveDate": null,
+          "verification": "OTR official portal; annual amendments and consolidated code to retrieve."
+        },
+        {
+          "instrument": "2026 current tax code status",
+          "sourceUrl": "https://www.intercom.tg/en/reglementations/textes/code-general-impots-togo",
+          "sourceDate": "2026-09-22",
+          "effectiveDate": null,
+          "verification": "Secondary legal verification record citing OTR and Official Journal; official 2026 code still required."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain OTR consolidated CGI 2026 and Finance Law 2026 with rates, thresholds and due dates.",
+        "Verify CNSS/CRT contributions and remittance calendar.",
+        "Confirm Labour Code amendments, minimum wage and OHS decrees.",
+        "Verify IPDCP implementation, registration and international transfer rules.",
+        "Confirm WAEMU AML transposition, CENTIF guidance and UBO filings.",
+        "Map commune permits, free-zone, mining and environmental approvals."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "currency": "TND",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic",
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "24 governorates; delegations and municipalities"
+        ],
+        "legalEffect": "National tax, company, labour, data and AML laws apply. Municipalities administer local taxes, trading permits, planning and premises permissions; sector and offshore regimes have distinct rules.",
+        "jurisdictionCaptureRequired": [
+          "governorate",
+          "delegation",
+          "municipality",
+          "businessAddress",
+          "regulatedActivity",
+          "offshoreOrOnshore"
+        ],
+        "subnationalRuleStatus": "Municipal fees and offshore/onshore rules require location and legal regime capture."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence de Promotion de l'Industrie et de l'Innovation (APII)",
+          "Registre National des Entreprises (RNE)",
+          "Tunisia Investment Authority"
+        ],
+        "framework": [
+          "Companies Code",
+          "Investment Law No. 2016-71",
+          "RNE and commercial registration laws"
+        ],
+        "requirements": [
+          "Register legal entity with RNE and obtain tax identification and business registration.",
+          "Foreign investment and offshore regime must be classified under Investment Law and sector restrictions.",
+          "Register employees with CNSS and obtain municipal/sector licences.",
+          "Maintain statutory annual filings and beneficial ownership particulars as required."
+        ],
+        "sourceUrls": [
+          "https://www.registre-entreprises.tn/",
+          "https://www.tia.gov.tn/"
+        ],
+        "status": "rné-and-investment-registration-framework-identified-current-filing-procedures-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts (DGI) / Ministry of Finance",
+        "primaryLaw": [
+          "Code de l'Impôt sur le Revenu des Personnes Physiques et de l'Impôt sur les Sociétés",
+          "Code de la TVA",
+          "Loi de Finances 2026 and annual Finance Laws",
+          "Tax procedures and customs code"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "2026 Finance Law may amend tax rates and minimum contributions; extract current company/sector regimes and transitional provisions."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Current VAT rates and sector exceptions require consolidated code and 2026 Finance Law review."
+        },
+        "obligations": [
+          "Register for applicable corporate tax, personal income tax, VAT, withholding, payroll, stamp and customs duties.",
+          "Apply onshore/offshore regime, incentives and sector-specific tax treatment correctly.",
+          "Use current 2026 Finance Law, tax calendar and electronic filing notices; do not reuse older rates without checking amendments."
+        ],
+        "status": "2026-finance-law-and-tax-code-rate-and-calendar-transcription-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "Caisse Nationale de Retraite et de Prévoyance Sociale (CNRPS)",
+          "DGI"
+        ],
+        "framework": [
+          "Social Security Code and CNSS regulations",
+          "Labour Code and payroll withholding rules"
+        ],
+        "requirements": [
+          "Register private sector employers/employees with CNSS; public sector has separate CNRPS coverage.",
+          "Apply employer/employee contributions by branch, wage ceiling and category.",
+          "Operate payroll tax withholding and annual declarations; verify current contribution rates and due dates."
+        ],
+        "contributionRate": null,
+        "status": "cnss-cnrps-rates-and-payroll-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code promulgated by Law No. 66-27 of 30 April 1966, as amended",
+          "Occupational health and safety regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, collective bargaining and foreign worker permits.",
+          "Apply occupational safety, workplace medicine, accident reporting and inspection requirements.",
+          "Verify current minimum wage decrees and sectoral collective agreements."
+        ],
+        "status": "labour-code-amendments-wage-orders-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Organic Law No. 2004-63 of 27 July 2004 on protection of personal data",
+          "Electronic communications and cybercrime legislation"
+        ],
+        "authority": "Instance Nationale de Protection des Données Personnelles (INPDP)",
+        "requirements": [
+          "Map declarations/authorisations, data-subject rights, security, data transfers and regulator powers under Organic Law 2004-63.",
+          "Verify current implementing decrees, cross-border transfer approvals and breach reporting requirements."
+        ],
+        "status": "2004-data-protection-law-identified-current-regulator-procedures-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Organic Law No. 2015-26 on combating terrorism and money laundering, as amended",
+          "Companies Code and RNE beneficial ownership declarations"
+        ],
+        "authorities": [
+          "Commission Tunisienne des Analyses Financières (CTAF)",
+          "Central Bank of Tunisia and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, records, internal controls and STR reporting.",
+          "Verify current CTAF directives, company UBO declaration and update requirements."
+        ],
+        "status": "aml-framework-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Code",
+          "Tunisian accounting standards (Système Comptable des Entreprises) and audit legislation"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual financial statements under Tunisian accounting standards.",
+          "Audit thresholds, auditor eligibility, filing and retention depend on legal form and sector; confirm current requirements."
+        ],
+        "status": "accounting-audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Code",
+          "Investment Law 2016-71",
+          "Environmental protection and EIA laws; sector codes"
+        ],
+        "requirements": [
+          "Apply customs duties, origin, valuation, import/export permits and offshore regime requirements.",
+          "Banking, insurance, telecom, energy, mining, tourism, health and transport require licences.",
+          "Environmental impact assessment, land and municipal permits depend on project and site."
+        ],
+        "status": "sector-and-offshore-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI tax audit, assessment, penalties and appeals",
+          "CNSS/CNRPS contribution recovery",
+          "Labour inspection",
+          "INPDP data protection enforcement",
+          "CTAF and sector AML supervision",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values enabled until 2026 Finance Law and current consolidated code are reconciled.",
+        "status": "2026-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Tunisia National Business Register",
+          "sourceUrl": "https://www.registre-entreprises.tn/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official RNE portal."
+        },
+        {
+          "instrument": "Tunisia Investment Authority",
+          "sourceUrl": "https://www.tia.gov.tn/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official investment authority portal."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain 2026 Finance Law and consolidated income/VAT codes with current rates and deadlines.",
+        "Verify CNSS/CNRPS rates, wage ceilings and payment calendar.",
+        "Confirm Labour Code amendments, minimum wage and OHS regulations.",
+        "Verify INPDP authorisations and cross-border transfer requirements.",
+        "Confirm CTAF AML directives and RNE beneficial ownership filings.",
+        "Map onshore/offshore regimes, municipal charges and sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}
