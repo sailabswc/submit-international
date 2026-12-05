@@ -1,0 +1,990 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-008",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Profiles remain drafts until consolidated official laws, commencement/effective dates, regulator guidance, subnational scope and independent legal sign-off are complete. Unknown values remain null; no legal rates or deadlines are inferred.",
+  "countries": [
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "currency": "MZN",
+      "officialWorkingLanguageForLegalSources": [
+        "Portuguese"
+      ],
+      "subnationalModel": {
+        "units": [
+          "10 provinces and Maputo City; districts and municipalities"
+        ],
+        "legalEffect": "National tax, company, labour and data rules apply. Municipalities administer local taxes, licensing, land use and premises permissions; special economic zones and extractive concessions have distinct regimes.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "district",
+          "municipality",
+          "businessAddress",
+          "regulatedActivity",
+          "specialEconomicZone"
+        ],
+        "subnationalRuleStatus": "Municipal taxes and permits vary; national profile must be supplemented with municipal finance and licensing rules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Conservatória do Registo das Entidades Legais",
+          "Balcão de Atendimento Único",
+          "APIEX",
+          "Autoridade Tributária"
+        ],
+        "framework": [
+          "Commercial Code (Decree-Law No. 1/2022)",
+          "Investment Law No. 8/2023 and regulations",
+          "Company registration legislation"
+        ],
+        "requirements": [
+          "Register entity and commercial particulars through legal entities registry/one-stop shop.",
+          "Obtain NUIT tax identification and register for applicable taxes.",
+          "Foreign investment must comply with Investment Law, registration and incentive conditions.",
+          "Register employer and workers with INSS and obtain municipal and sector licences."
+        ],
+        "sourceUrls": [
+          "https://www.at.gov.mz/legislacao",
+          "https://www.inss.gov.mz/legislacao/"
+        ],
+        "status": "commercial-code-and-investment-framework-identified-current-registry-process-pending"
+      },
+      "tax": {
+        "authority": "Autoridade Tributária de Moçambique",
+        "primaryLaw": [
+          "IRPC Code and IRPS Code",
+          "VAT Law No. 22/2022 and amendments",
+          "Tax Base System Law No. 15/2002, as amended",
+          "Customs Tariff and annual Finance Laws"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Use current 2026 Pacote Fiscal and consolidated IRPC code; no rate enabled until all amendments and commencement are checked."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT Law 22/2022 and 2026 updates are listed by the Tax Authority; confirm rate, threshold, exemptions and return periods from consolidated text."
+        },
+        "obligations": [
+          "Tax Authority publishes current general and customs legislation; VAT Law 22/2022 and Excise Code Law 19/2022 appear in its 2026 legal catalogue.",
+          "Register for IRPC, IRPS, VAT, withholding, payroll and customs obligations as applicable.",
+          "Apply national and municipal taxes separately; finance law changes must be effective-dated.",
+          "Maintain tax invoices, electronic fiscal documents where required and statutory accounts."
+        ],
+        "sourceUrls": [
+          "https://www.at.gov.mz/legislacao",
+          "https://www.at.gov.mz/legislacao/aduaneira",
+          "https://www.inss.gov.mz/legislacao/"
+        ],
+        "status": "2026-tax-package-and-vat-code-identified-rate-threshold-and-filing-calendar-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Instituto Nacional de Segurança Social (INSS)",
+          "Autoridade Tributária"
+        ],
+        "framework": [
+          "Social Protection Law No. 4/2007",
+          "INSS mandatory social security regulations, including Decree 51/2017 as amended by Decree 56/2024"
+        ],
+        "requirements": [
+          "Register employers and covered employees with INSS and remit statutory contributions.",
+          "Decree 56/2024 amended the mandatory social security regulation; verify updated contribution bases, reporting and deadlines.",
+          "Apply payroll income tax withholding and maintain monthly payroll records."
+        ],
+        "contributionRate": null,
+        "sourceUrls": [
+          "https://www.inss.gov.mz/legislacao/"
+        ],
+        "status": "2024-social-security-amendment-identified-current-rates-and-payment-dates-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Law No. 13/2023 of 25 August 2023",
+          "Occupational safety and health regulations"
+        ],
+        "requirements": [
+          "Apply new Labour Law 13/2023, not only legacy Law 23/2007, to contracts, hours, leave, termination, foreign workers and collective relations.",
+          "INSS legislation index lists Decree 52/2026 of 3 September 2026 regulating domestic work; assess scope and commencement.",
+          "Maintain workplace safety, medical surveillance, accident reporting and sector-specific OHS."
+        ],
+        "sourceUrls": [
+          "https://www.inss.gov.mz/legislacao/"
+        ],
+        "status": "2023-labour-law-and-2026-domestic-work-regulation-identified-full-article-and-sanction-mapping-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Electronic Transactions Law No. 3/2017 and cybercrime provisions; comprehensive data protection statute status to verify"
+        ],
+        "authority": "Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC) / communications regulator; personal data authority status to confirm",
+        "requirements": [
+          "Do not assume a comprehensive personal data protection statute without official confirmation.",
+          "Map electronic transactions, cybercrime, telecom confidentiality, cross-border data and sector privacy obligations from current laws and regulations."
+        ],
+        "status": "comprehensive-data-protection-law-and-regulator-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Law No. 14/2023 and implementing regulations; current amendments to verify",
+          "Company beneficial ownership and commercial registry rules"
+        ],
+        "authorities": [
+          "Gabinete de Informação Financeira de Moçambique (GIFiM)",
+          "Banco de Moçambique and sector regulators"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, UBO, PEP, sanctions, records, internal controls and suspicious transaction reporting under current AML law.",
+          "Confirm beneficial ownership filing and update requirements at legal entities registry."
+        ],
+        "status": "2023-aml-framework-implementation-and-ubo-register-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial Code Decree-Law 1/2022",
+          "National accounting system (SNC) and applicable IFRS/SME standards"
+        ],
+        "requirements": [
+          "Maintain statutory accounting books and annual financial statements under applicable SNC framework.",
+          "Confirm audit thresholds, statutory auditor requirements, filing/publication and record retention by entity type."
+        ],
+        "status": "accounting-and-audit-rules-require-primary-mapping"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Code and tariff laws",
+          "Environment Law No. 20/1997 and impact assessment regulations",
+          "Mining, petroleum, banking, telecom and special economic zone laws"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, origin and import/export permit rules.",
+          "Mining, oil/gas, ports, banking, insurance, telecom and other regulated sectors require licences and reporting.",
+          "Environmental impact assessment, land, water, resettlement and local content obligations depend on project and location."
+        ],
+        "status": "sectoral-permit-and-environmental-schedules-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Tax authority audit, assessment, penalties and collection",
+          "INSS contribution recovery",
+          "Labour inspection",
+          "GIFiM AML enforcement",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values enabled until current 2026 amendments and statutory articles are reconciled.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "INSS legislation index including Labour Law 13/2023 and Decree 52/2026",
+          "sourceUrl": "https://www.inss.gov.mz/legislacao/",
+          "sourceDate": "2026-09-03",
+          "effectiveDate": null,
+          "verification": "Official INSS legal index; obtain full gazette instruments."
+        },
+        {
+          "instrument": "Tax Authority legislation catalogue",
+          "sourceUrl": "https://www.at.gov.mz/legislacao/aduaneira",
+          "sourceDate": "2026-09-17",
+          "effectiveDate": null,
+          "verification": "Official AT portal listing VAT Law 22/2022 and Excise Law 19/2022."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current Pacote Fiscal 2026 and consolidated IRPC/IRPS/VAT codes.",
+        "Verify VAT rate, registration thresholds, exemptions and filing calendar.",
+        "Confirm INSS Decree 56/2024 contribution changes and employer/employee rates.",
+        "Extract Labour Law 13/2023 and Decree 52/2026 obligations and penalties.",
+        "Confirm comprehensive data protection law and competent authority status.",
+        "Verify AML Law 14/2023 implementing regulations and UBO filing rules.",
+        "Map municipal taxes, special-zone incentives, environmental and extractive permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "currency": "NAD",
+      "officialWorkingLanguageForLegalSources": [
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "14 regions; local authorities, municipalities and town councils"
+        ],
+        "legalEffect": "National tax, company and labour laws apply. Local authorities impose property rates, service charges, trading and planning permits; land and municipal requirements vary by locality.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "localAuthority",
+          "municipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local authority fees, rates and trading permits require locality-specific schedules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Business and Intellectual Property Authority (BIPA)",
+          "Namibia Investment Promotion and Development Board",
+          "Namibia Revenue Agency (NamRA)"
+        ],
+        "framework": [
+          "Companies Act 2004 (Act No. 28 of 2004)",
+          "Close Corporations Act 1988",
+          "Investment Promotion Act and regulations"
+        ],
+        "requirements": [
+          "Register company or close corporation with BIPA and maintain statutory registers and annual returns.",
+          "Obtain NamRA tax registration and register applicable tax obligations.",
+          "Foreign investors should confirm investment and sector licensing rules and any restrictions.",
+          "Register employees with Social Security Commission and obtain local authority permits."
+        ],
+        "sourceUrls": [
+          "https://www.bipa.na/",
+          "https://www.itas.namra.org.na/legislations"
+        ],
+        "status": "bipa-company-law-and-tax-registration-framework-identified-current-filing-details-pending"
+      },
+      "tax": {
+        "authority": "Namibia Revenue Agency (NamRA)",
+        "primaryLaw": [
+          "Income Tax Act 1981 (Act No. 24 of 1981)",
+          "Value Added Tax Act 2000 (Act No. 10 of 2000)",
+          "Transfer Duty Act and Stamp Duties Act",
+          "Customs and Excise legislation"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Current CIT rate depends on sector and incentives; extract from current Income Tax Act and NamRA notices."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Use current VAT Act 2000 and NamRA notices; rate, registration threshold and filing frequency must be verified."
+        },
+        "obligations": [
+          "NamRA official legislation page lists Income Tax Act 1981, VAT Act 2000, Transfer Duty, Stamp Duties and Petroleum Taxation Acts.",
+          "Register for income tax, VAT, PAYE, withholding, customs and applicable levies.",
+          "Confirm provisional tax, annual returns, VAT periods, electronic filing and tax clearance certificate requirements."
+        ],
+        "sourceUrls": [
+          "https://www.itas.namra.org.na/legislations"
+        ],
+        "status": "official-tax-law-index-identified-current-rate-and-return-calendar-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Social Security Commission (SSC)",
+          "NamRA for PAYE"
+        ],
+        "framework": [
+          "Social Security Act 1994",
+          "Employees Compensation Act 1941",
+          "Income Tax Act PAYE rules"
+        ],
+        "requirements": [
+          "Register employers and eligible employees with SSC and pay statutory maternity, sick leave and death benefit contributions as applicable.",
+          "Register with Employees Compensation Fund and comply with accident reporting and assessments.",
+          "Operate PAYE and payroll declarations with NamRA; verify rates, ceilings and due dates."
+        ],
+        "contributionRate": null,
+        "status": "ssc-and-ecf-contribution-schedules-and-payroll-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act 2007 (Act No. 11 of 2007)",
+          "Affirmative Action (Employment) Act 1998",
+          "Employees Compensation Act and occupational safety regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, collective bargaining, affirmative action and foreign worker permits.",
+          "Apply workplace health and safety and report occupational injuries under applicable laws.",
+          "Verify current minimum wage orders and sectoral regulations."
+        ],
+        "status": "labour-and-osh-framework-identified-current-wage-orders-and-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Electronic Transactions Act and cybercrime legislation; comprehensive Data Protection Bill/status requires verification"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not treat proposed bills as enacted law. Verify current Gazette and commencement of any Data Protection Act before creating registration or breach deadlines.",
+          "Assess confidentiality, telecom, financial secrecy, cybercrime and cross-border transfer requirements under enacted law."
+        ],
+        "status": "enacted-data-protection-statute-and-authority-requires-primary-verification"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Financial Intelligence Act 2012, as amended",
+          "Financial Intelligence Regulations and targeted financial sanctions instruments",
+          "Companies Act beneficial ownership provisions"
+        ],
+        "authorities": [
+          "Financial Intelligence Centre (FIC)",
+          "Bank of Namibia and sector supervisors"
+        ],
+        "requirements": [
+          "Map accountable institutions, CDD, beneficial ownership, PEP, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm current beneficial ownership declarations to BIPA and FIU directives."
+        ],
+        "status": "fia-and-company-bo-framework-identified-current-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2004",
+          "Namibian Companies Regulations and applicable IFRS/IFRS for SMEs"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual financial statements; company form and public interest determine audit requirements.",
+          "Confirm annual return, financial statement filing, auditor eligibility, thresholds and record retention."
+        ],
+        "status": "audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "SACU Customs Union and national customs law",
+          "Environmental Management Act 2007",
+          "Sector laws for mining, fisheries, petroleum, financial services and telecom"
+        ],
+        "requirements": [
+          "Apply SACU tariff, origin, customs valuation and import/export controls.",
+          "Mining, fisheries, petroleum, banking, insurance, telecom and tourism require sector licences.",
+          "Environmental clearance certificates and impact assessments apply to listed activities; local authority planning/building permits vary."
+        ],
+        "status": "sectoral-and-local-authority-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "NamRA tax audit, assessment, penalties and collection",
+          "BIPA company filing enforcement",
+          "SSC and ECF contribution recovery",
+          "FIC and sector AML supervision",
+          "Labour inspection and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values loaded until current statute and amendment schedule are verified.",
+        "status": "sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "NamRA domestic tax legislation register",
+          "sourceUrl": "https://www.itas.namra.org.na/legislations",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official NamRA legislation index."
+        },
+        {
+          "instrument": "BIPA company registration",
+          "sourceUrl": "https://www.bipa.na/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official business registry portal."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current consolidated Income Tax and VAT Acts, rate schedules and NamRA tax calendar.",
+        "Verify SSC and ECF contributions, ceilings and payment dates.",
+        "Confirm current minimum wage orders and OHS regulations.",
+        "Establish enacted data protection law status and regulator; distinguish bills from Acts.",
+        "Verify beneficial ownership filing rules and FIC directives.",
+        "Map local authority permits, property rates, environmental clearances and sector licences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "currency": "XOF",
+      "officialWorkingLanguageForLegalSources": [
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "7 regions and Niamey capital district; departments and communes"
+        ],
+        "legalEffect": "National OHADA company and tax rules apply with municipal licensing, land and local charges. Security and territorial administration conditions can affect enforcement and regional permits.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "department",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local commune fees and sector permits need site-specific verification."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence Nigérienne pour la Promotion des Investissements Privés et des Projets Stratégiques (ANPIPS)",
+          "RCCM",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "OHADA Uniform Acts",
+          "Investment Code and national business registration laws"
+        ],
+        "requirements": [
+          "Register entity and constitutive documents through one-stop shop/RCCM under OHADA.",
+          "Obtain tax identification and register with DGI; complete CNSS employer registration.",
+          "Foreign investment incentives and strategic-sector permits require ANPIPS and ministry approvals.",
+          "Obtain municipal and activity-specific licences."
+        ],
+        "status": "ohada-and-investment-registration-framework-identified-current-workflow-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts",
+        "primaryLaw": [
+          "Code Général des Impôts and Livre des Procédures Fiscales",
+          "Annual Finance Laws",
+          "UEMOA and ECOWAS tax/customs directives"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Obtain current CGI and 2026 Finance Law; no corporate rate enabled until current text is verified."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT rates, thresholds, exemptions and return periods must be extracted from current CGI."
+        },
+        "obligations": [
+          "Register for income tax, VAT, withholding, payroll and customs duties according to taxpayer status.",
+          "Use current DGI tax calendar; no deadlines inferred from neighbouring UEMOA states.",
+          "Maintain SYSCOHADA records and compliant invoices; confirm electronic filing and e-invoicing."
+        ],
+        "status": "current-cgi-and-2026-finance-law-primary-source-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "DGI"
+        ],
+        "framework": [
+          "Social security legislation and CNSS schedules",
+          "Labour Code"
+        ],
+        "requirements": [
+          "Register employers and employees with CNSS and remit employer/employee contributions.",
+          "Operate payroll withholding and tax reporting with DGI.",
+          "Verify rates, contribution ceilings, branches, expatriate treatment and due dates."
+        ],
+        "contributionRate": null,
+        "status": "cnss-rates-and-payroll-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 2012-45 of 25 September 2012, as amended",
+          "Occupational health and safety and work injury legislation"
+        ],
+        "requirements": [
+          "Apply written employment terms, wages, hours, leave, termination, labour disputes and foreign worker rules.",
+          "Maintain workplace safety, accident reporting and labour inspection controls.",
+          "Verify minimum wage and sectoral decrees."
+        ],
+        "status": "labour-code-and-current-osh-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 2017-28 on protection of personal data (reported; amendments and implementation to verify)",
+          "Cybercrime and electronic communications laws"
+        ],
+        "authority": "Haute Autorité de Protection des Données à caractère Personnel (HAPDP)",
+        "requirements": [
+          "Map controller registration, rights, security, breach, international transfer and regulator powers from current law and decrees.",
+          "Confirm HAPDP current guidance, forms, fees and cross-border transfer rules."
+        ],
+        "status": "2017-data-protection-law-reported-primary-text-and-decree-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "UEMOA AML/CFT uniform law and national transposition; current version to verify"
+        ],
+        "authorities": [
+          "CENTIF-Niger",
+          "BCEAO and sector regulators"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, record retention, internal controls and STR reporting by obliged entity.",
+          "Confirm company UBO registry filing and current national AML transposition."
+        ],
+        "status": "national-aml-law-and-ubo-register-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual accounts under SYSCOHADA.",
+          "Confirm audit thresholds, filing/publication and retention under current OHADA acts."
+        ],
+        "status": "ohada-audit-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "UEMOA/ECOWAS customs rules",
+          "Mining Code, Petroleum Code, Environment and water laws"
+        ],
+        "requirements": [
+          "Apply regional customs tariff, origin, valuation and import/export permits.",
+          "Mining, uranium, oil, telecom, banking, construction and other regulated activities require licences and environmental approvals.",
+          "Environmental assessment, land and community obligations depend on project location."
+        ],
+        "status": "sector-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI tax audits and collection",
+          "CNSS contribution recovery",
+          "Labour inspection",
+          "HAPDP and CENTIF enforcement",
+          "Customs, mining and environmental regulator enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Article-level sanctions and appeals require current official texts; no penalty values enabled.",
+        "status": "sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "DGI Niger current CGI and tax laws",
+          "sourceUrl": "https://impots.gouv.ne/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official tax authority portal; current code retrieval required."
+        },
+        {
+          "instrument": "OHADA Uniform Acts",
+          "sourceUrl": "https://www.ohada.org/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official OHADA repository."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current CGI and 2026 Finance Law with tax rates, thresholds and deadlines.",
+        "Verify CNSS rates, ceilings and remittance dates.",
+        "Confirm Labour Code amendments, minimum wage and OHS rules.",
+        "Verify Law 2017-28, HAPDP authority and implementing decrees.",
+        "Confirm UEMOA AML transposition, CENTIF directives and UBO registry.",
+        "Map local commune charges, mining/uranium permits and environmental approvals."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "currency": "NGN",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "Hausa",
+        "Yoruba",
+        "Igbo"
+      ],
+      "subnationalModel": {
+        "units": [
+          "36 states and Federal Capital Territory; 774 local government areas"
+        ],
+        "legalEffect": "Federal tax acts operate alongside state personal income tax, state internal revenue service rules and local government levies. Company, labour, data and AML laws are principally federal; state permits and taxes vary.",
+        "jurisdictionCaptureRequired": [
+          "state",
+          "FCT",
+          "localGovernmentArea",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "State and LGA tax/permit schedules are mandatory. Tax administration and relevant authority allocations must be mapped under Tax Administration Act 2025."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Corporate Affairs Commission (CAC)",
+          "Nigeria Investment Promotion Commission (NIPC)",
+          "Nigeria Revenue Service (NRS) and state tax authorities"
+        ],
+        "framework": [
+          "Companies and Allied Matters Act 2020",
+          "Nigeria Tax Acts 2025",
+          "NIPC Act and sector statutes"
+        ],
+        "requirements": [
+          "Register company and beneficial ownership particulars with CAC under CAMA 2020.",
+          "Obtain tax identification and register with NRS or relevant state tax authority as allocated by Tax Administration Act 2025.",
+          "Foreign investors must assess NIPC registration, sector licences, minimum capital and expatriate quota/work permits.",
+          "Obtain state/LGA premises and operating permits."
+        ],
+        "sourceUrls": [
+          "https://www.cac.gov.ng/",
+          "https://www.nrs.gov.ng/tax-laws/nrs-act"
+        ],
+        "status": "cama-cac-and-new-tax-act-framework-identified-state-and-sector-workflow-pending"
+      },
+      "tax": {
+        "authority": "Nigeria Revenue Service (NRS), State Internal Revenue Services and Joint Revenue Board",
+        "primaryLaw": [
+          "Nigeria Tax Act 2025 (Act No. 7)",
+          "Nigeria Tax Administration Act 2025 (Act No. 5)",
+          "Nigeria Revenue Service (Establishment) Act 2025",
+          "Joint Revenue Board (Establishment) Act 2025"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "New Tax Act commenced 1 January 2026 and replaced several prior tax statutes; rates and incentives must be transcribed from the new Act and current guidance."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT is now under Nigeria Tax Act 2025; do not reuse old VAT Act rules without validating transitional provisions."
+        },
+        "obligations": [
+          "Federal Government transition guidelines dated 18 June 2026 state the 2025 Tax Acts apply from their respective commencement dates, including Nigeria Tax Act from 1 January 2026.",
+          "Pre-2026 liabilities and returns for accounting periods ending before 1 January 2026 remain under repealed laws; returns due from 1 January 2026 onward are administered under the new framework.",
+          "Tax Administration Act allocates federal and state tax authority functions and requires taxable persons to register and obtain Tax ID.",
+          "Map NRS, state and LGA responsibilities, filing periods, e-invoicing, withholding and tax incentive transition rules."
+        ],
+        "sourceUrls": [
+          "https://www.nrs.gov.ng/tax-laws/nrs-act",
+          "https://fmino.gov.ng/federal-government-issues-transition-guidelines-for-tax-acts-2025/",
+          "https://www.nipc.gov.ng/wp-content/uploads/2025/08/Nigeria-Tax-Act-2025-Gazette.pdf"
+        ],
+        "status": "2025-tax-acts-effective-2026-and-transition-guidelines-identified-detailed-rates-and-state-allocation-matrix-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Pension Commission (PenCom)",
+          "Nigeria Social Insurance Trust Fund (NSITF)",
+          "NRS and State Internal Revenue Services"
+        ],
+        "framework": [
+          "Pension Reform Act 2014",
+          "Employees' Compensation Act 2010",
+          "Nigeria Tax Act 2025 PAYE provisions"
+        ],
+        "requirements": [
+          "Register eligible employers and employees with pension administrators and remit statutory pension contributions.",
+          "Register with NSITF and comply with employee compensation contributions and accident reporting.",
+          "Apply PAYE under the new Nigeria Tax Act and state administration allocation; verify current rates, due dates and employee categories."
+        ],
+        "contributionRate": null,
+        "status": "pension-and-nsitf-rates-and-state-paye-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Act, Cap L1 LFN 2004",
+          "Factories Act",
+          "Employees' Compensation Act 2010",
+          "National Industrial Court and sector regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, industrial relations and foreign-worker permits.",
+          "Apply workplace safety, factory registration, accident reporting and compensation rules.",
+          "Confirm current national minimum wage and state/sector rules."
+        ],
+        "status": "labour-and-osh-framework-identified-current-minimum-wage-and-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Nigeria Data Protection Act 2023",
+          "Cybercrimes (Prohibition, Prevention, etc.) Act 2015 as amended"
+        ],
+        "authority": "Nigeria Data Protection Commission (NDPC)",
+        "requirements": [
+          "Register data controllers/processors of major importance where required and comply with lawful processing, data-subject rights, security, DPO and DPIA duties.",
+          "Apply breach notification and cross-border transfer rules under NDPA and NDPC regulations/guidance.",
+          "Assess cybersecurity obligations separately."
+        ],
+        "status": "primary-data-protection-statute-identified-current-ndpc-registration-and-sector-guidance-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Money Laundering (Prevention and Prohibition) Act 2022",
+          "Terrorism (Prevention and Prohibition) Act 2022",
+          "CAMA 2020 beneficial ownership provisions"
+        ],
+        "authorities": [
+          "Nigerian Financial Intelligence Unit (NFIU)",
+          "Special Control Unit Against Money Laundering (SCUML)",
+          "Central Bank and sector regulators"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP, sanctions, records, internal controls and STR reporting for financial institutions and DNFBPs.",
+          "Companies must disclose persons with significant control under CAMA and CAC beneficial ownership regulations.",
+          "Verify 2025/2026 AML regulations, sector thresholds and reporting channels."
+        ],
+        "status": "2022-aml-and-cama-bo-framework-identified-current-rules-and-sector-directives-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "CAMA 2020",
+          "Financial Reporting Council of Nigeria Act",
+          "IFRS/IFRS for SMEs and sector reporting rules"
+        ],
+        "requirements": [
+          "Maintain accounting records and annual financial statements under applicable reporting standards.",
+          "Audit exemptions and thresholds depend on small company classification, public interest, sector and group status.",
+          "File annual returns and financial statements with CAC as required."
+        ],
+        "status": "cama-audit-threshold-and-record-retention-mapping-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Nigeria Customs Service Act 2023 and Nigeria Tax Acts 2025",
+          "Environmental Impact Assessment Act",
+          "Petroleum Industry Act 2021, mining, telecom, banking, insurance and sector laws"
+        ],
+        "requirements": [
+          "Apply customs import/export classification, valuation, origin, excise and levies under current federal law.",
+          "Oil/gas, mining, financial services, telecom, health, construction and other regulated activities require licences.",
+          "Environmental impact assessment, waste, emissions and state/LGA land use permits apply by project."
+        ],
+        "status": "sector-and-subnational-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "NRS and state tax audits, assessments, penalties, objection and appeal",
+          "CAC filing and beneficial ownership enforcement",
+          "NDPC privacy enforcement",
+          "NFIU/SCUML AML supervision",
+          "PenCom/NSITF and labour enforcement",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Transition from repealed tax laws to 2025 Acts requires effective-date-specific penalty logic; no general penalty values enabled.",
+        "status": "2025-tax-act-transition-aware-sanctions-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Nigeria Tax Act 2025 (Act No. 7), effective 1 January 2026",
+          "sourceUrl": "https://www.nipc.gov.ng/wp-content/uploads/2025/08/Nigeria-Tax-Act-2025-Gazette.pdf",
+          "sourceDate": "2025",
+          "effectiveDate": "2026-01-01",
+          "verification": "Official Gazette PDF hosted by NIPC."
+        },
+        {
+          "instrument": "Nigeria Tax Administration Act 2025 (Act No. 5)",
+          "sourceUrl": "https://www.nrs.gov.ng/uploads/NIGERIA_TAX_ADMINISTRATION_ACT_2025_8c945071a7.pdf",
+          "sourceDate": "2025",
+          "effectiveDate": "2026 framework commencement; confirm section-specific dates",
+          "verification": "Official NRS-hosted Act."
+        },
+        {
+          "instrument": "Federal Tax Acts transition guidelines",
+          "sourceUrl": "https://fmino.gov.ng/federal-government-issues-transition-guidelines-for-tax-acts-2025/",
+          "sourceDate": "2026-06-18",
+          "effectiveDate": "2026-01-01 for Nigeria Tax Act",
+          "verification": "Official Federal Ministry of Information notice describing Ministry of Finance guidelines."
+        }
+      ],
+      "verificationIssues": [
+        "Extract full Nigeria Tax Act rates, thresholds, exemptions and transitional provisions.",
+        "Map Tax Administration Act allocation among NRS, states and LGAs and all state tax calendars.",
+        "Verify NRS e-invoicing, PAYE, withholding and new tax filing deadlines.",
+        "Confirm pension, NSITF and minimum wage obligations.",
+        "Verify NDPA 2023 registration categories, breach deadlines and cross-border transfer rules.",
+        "Map AML 2022 regulations, SCUML and NFIU reporting requirements, CAC PSC filings.",
+        "Build state-by-state and LGA permits, sector licences and environmental approvals."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "currency": "RWF",
+      "officialWorkingLanguageForLegalSources": [
+        "Kinyarwanda",
+        "English",
+        "French",
+        "Swahili"
+      ],
+      "subnationalModel": {
+        "units": [
+          "4 provinces and City of Kigali; 30 districts, sectors and cells"
+        ],
+        "legalEffect": "National tax, company, labour and privacy rules apply. Districts collect local taxes/fees and administer trading permits, property tax and local licensing; local government revenue laws apply.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "district",
+          "sector",
+          "cell",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "District-level taxes and permits must be captured; national tax calendar does not cover all local obligations."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Rwanda Development Board (RDB) / Office of Registrar General",
+          "Rwanda Revenue Authority",
+          "Rwanda Social Security Board"
+        ],
+        "framework": [
+          "Companies Law No. 007/2021",
+          "Investment Promotion and Facilitation Law No. 006/2021"
+        ],
+        "requirements": [
+          "Register company with ORG through RDB online portal; registration triggers tax registration workflow.",
+          "RRA states taxable business activity must be registered within seven days from start of activity; verify interaction with company registration.",
+          "Register employer and employees with RSSB and obtain district and sector permits.",
+          "Foreign investors should review investment incentives, work permits and sector approvals."
+        ],
+        "sourceUrls": [
+          "https://www.rra.gov.rw/en/domestic-tax-services/registration-de-registration/default-title?cHash=998f462f7c2672b625856bc11f27f08f&form=MG0AV3"
+        ],
+        "status": "rdb-registration-and-rra-tax-registration-rules-identified-current-company-law-filing-pending"
+      },
+      "tax": {
+        "authority": "Rwanda Revenue Authority (RRA) and district authorities",
+        "primaryLaw": [
+          "Law No. 027/2022 establishing taxes on income, as amended by Law No. 014/2025",
+          "VAT Law No. 049/2023, as amended by Law No. 009/2025",
+          "Tax Procedures Law No. 020/2023",
+          "Decentralised Entities Revenue Law No. 048/2023",
+          "2025/2026 ministerial orders and tax directives"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Use current Income Tax Law as amended in 2025 and 2026 ministerial orders; rate and incentives vary by regime."
+        },
+        "vat": {
+          "standardRate": 18,
+          "note": "RRA official VAT material confirms 18% standard rate and 0% for specified zero-rated supplies; Law 009/2025 amends VAT Law."
+        },
+        "obligations": [
+          "RRA lists current income-tax laws and amendments, VAT Law 049/2023 amended by Law 009/2025 and Tax Procedures Law 020/2023.",
+          "RRA VAT guidance reports standard 18% and zero-rated supplies; exemptions and special regimes require current law review.",
+          "RRA administers local taxes and fees on behalf of districts, including property tax, trading licence, rental income tax and property transfer tax.",
+          "Map 2026 electronic invoicing, transfer pricing and other ministerial orders by effective date."
+        ],
+        "sourceUrls": [
+          "https://www.rra.gov.rw/en/domestic-tax-services/investors-starter-pack",
+          "https://www.rra.gov.rw/en/taxes-fees/domestic-taxes/income-tax/about-income-tax",
+          "https://www.rra.gov.rw/en/domestic-tax-services"
+        ],
+        "status": "current-2025-tax-law-amendments-and-local-tax-framework-identified-2026-orders-and-rate-schedules-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Rwanda Social Security Board (RSSB)",
+          "RRA"
+        ],
+        "framework": [
+          "Social Security Law and RSSB contribution regulations",
+          "Income Tax Law PAYE",
+          "Maternity Leave Benefits Scheme"
+        ],
+        "requirements": [
+          "Register employers and employees with RSSB and pay pension, medical, maternity and other applicable contributions.",
+          "Operate PAYE and payroll withholding; RRA lists employment tax and RSSB mandatory contributions.",
+          "Verify 2026 contribution rates, ceilings, employer/employee split, due dates and exemptions from RSSB notices."
+        ],
+        "contributionRate": null,
+        "status": "rssb-contribution-rates-and-payroll-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Law No. 66/2018 regulating labour in Rwanda, as amended",
+          "Occupational safety and health regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, worker representation and foreign worker rules.",
+          "Apply workplace risk controls, accident reporting, labour inspection and OHS rules.",
+          "Verify current minimum wage status, sector rules and labour law amendments."
+        ],
+        "status": "labour-law-and-osh-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 058/2021 relating to protection of personal data and privacy",
+          "Cybersecurity and ICT laws"
+        ],
+        "authority": "National Cyber Security Authority (NCSA) / Data Protection and Privacy Office",
+        "requirements": [
+          "Register controllers/processors as required and comply with data subject rights, lawful processing, security, DPO, breach reporting and cross-border transfer requirements.",
+          "Confirm current registration deadlines, enforcement and transfer approvals from regulator guidance."
+        ],
+        "status": "2021-data-protection-law-identified-current-registration-and-regulator-guidance-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Law No. 028/2023 and amendments",
+          "Companies Law and beneficial ownership requirements"
+        ],
+        "authorities": [
+          "Financial Intelligence Centre (FIC)",
+          "National Bank of Rwanda and sector supervisors"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, UBO, PEP, sanctions, record retention and STR reporting under current FIC guidance.",
+          "Verify company UBO registry filing and update duties."
+        ],
+        "status": "aml-law-and-fic-directives-and-ubo-register-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Law No. 007/2021",
+          "Accounting and auditing laws; ICPAR and applicable IFRS standards"
+        ],
+        "requirements": [
+          "Maintain statutory books and financial statements; comply with RRA financial statement submission for tax.",
+          "Audit requirements depend on company type, public interest, size and sector; verify thresholds and retention."
+        ],
+        "status": "company-audit-and-record-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "East African Community Customs Management Act and EAC Common External Tariff",
+          "Environment Law No. 48/2018 and EIA regulations",
+          "Investment Law and sector statutes"
+        ],
+        "requirements": [
+          "Apply EAC customs classification, valuation, origin and import/export permits.",
+          "RRA administers district taxes and fees; district trading licence and property tax are location-dependent.",
+          "Mining, banking, insurance, telecom, health, tourism, energy and transport require sector licences and environmental approvals."
+        ],
+        "status": "district-and-sector-licence-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "RRA tax audit, assessment, penalties, collection and appeals",
+          "RSSB contribution recovery",
+          "Labour inspection",
+          "Data protection regulator enforcement",
+          "FIC AML enforcement",
+          "District and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Tax and administrative penalties must be linked to current amended laws and 2026 orders; no generic amount enabled.",
+        "status": "current-tax-and-regulatory-sanctions-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "RRA tax laws and investor starter pack",
+          "sourceUrl": "https://www.rra.gov.rw/en/domestic-tax-services/investors-starter-pack",
+          "sourceDate": "2025",
+          "effectiveDate": null,
+          "verification": "Official RRA page lists current income tax and VAT laws/amendments."
+        },
+        {
+          "instrument": "RRA VAT guidance",
+          "sourceUrl": "https://www.rra.gov.rw/fileadmin/user_upload/VAT__EN_2025.pdf",
+          "sourceDate": "2025",
+          "effectiveDate": null,
+          "verification": "Official RRA guide; check full amended statute."
+        },
+        {
+          "instrument": "RRA district taxes and registration",
+          "sourceUrl": "https://www.rra.gov.rw/en/domestic-tax-services",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official RRA services page."
+        }
+      ],
+      "verificationIssues": [
+        "Transcribe 2025 income/VAT amendments and all 2026 ministerial orders including e-invoicing and transfer pricing.",
+        "Verify RSSB pension, medical and maternity contributions and due dates.",
+        "Confirm Labour Law amendments, minimum wage and OHS regulations.",
+        "Verify data protection registration, breach and cross-border transfer guidance.",
+        "Confirm AML law and FIC beneficial ownership reporting.",
+        "Map district local tax and permit schedules and sectoral environmental licences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}

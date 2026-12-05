@@ -1,0 +1,910 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-009",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Draft only until current primary laws, commencement/effective dates, regulator guidance, subnational scope and independent legal review are complete. Unknown rates, thresholds, deadlines and penalties remain null.",
+  "countries": [
+    {
+      "code": "ST",
+      "name": "Sao Tome and Principe",
+      "currency": "STN",
+      "officialWorkingLanguageForLegalSources": [
+        "Portuguese"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Água Grande",
+          "Cantagalo",
+          "Caué",
+          "Lembá",
+          "Lobata",
+          "Mé-Zóchi",
+          "Pagué; Autonomous Region of Príncipe"
+        ],
+        "legalEffect": "National statutory framework applies, supplemented by local authority permits, fees and land-use controls. Where regional/federal institutions or special jurisdictions exist, establish the actual competent authority for each entity and establishment.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "districtOrMunicipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local permits and fees require location-specific confirmation; no local tax variation is inferred."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Guiché Único / Empresa",
+          "Direção dos Impostos",
+          "Conservatória do Registo Comercial"
+        ],
+        "framework": [
+          "Companies and commercial registration laws",
+          "Investment Code and implementing decrees"
+        ],
+        "requirements": [
+          "Select legal form and register with the competent commercial registry or one-stop shop.",
+          "Obtain tax identification and required business/trading licences before commencing operations.",
+          "Register employers and employees with relevant social-security institutions.",
+          "Foreign investment, sector licensing and local permits must be checked for each activity and location."
+        ],
+        "status": "company-registration-framework-identified-operational-forms-and-current-fees-pending"
+      },
+      "tax": {
+        "authority": "Direção dos Impostos / Ministry of Finance",
+        "primaryLaw": [
+          "Código Geral Tributário and annual Finance Laws",
+          "VAT and indirect tax legislation; current consolidated texts required"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not activate a corporate rate until current consolidated law, amendments, incentives and commencement dates have been transcribed."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not activate VAT/GST rate, threshold or filing cadence until current primary law and regulator schedules are verified."
+        },
+        "obligations": [
+          "Register taxable activity and obtain taxpayer identification.",
+          "Determine corporate income tax, VAT, withholding, payroll and customs obligations from current tax code and annual Finance Law.",
+          "Confirm Príncipe autonomous region local administration, permits and fees."
+        ],
+        "status": "current-tax-code-rate-threshold-and-filing-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Instituto Nacional de Segurança Social (INSS)"
+        ],
+        "framework": [
+          "Social security legislation and contribution schedules; current consolidated text required"
+        ],
+        "requirements": [
+          "Register covered employers and employees with the competent pension/social security institution.",
+          "Apply payroll withholding and statutory employer/employee contributions under current schedules.",
+          "Verify contribution rates, earnings bases, ceilings, coverage categories and remittance dates before payroll calculations."
+        ],
+        "contributionRate": null,
+        "status": "contribution-schedules-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code and employment legislation; current consolidated version required",
+          "Occupational safety and work injury rules"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, worker representation and foreign-worker rules.",
+          "Maintain workplace health and safety, accident reporting and labour inspection requirements.",
+          "Verify current wage orders, subsidiary regulations and sector-specific OHS requirements."
+        ],
+        "status": "current-labour-amendments-wage-orders-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal data/privacy and cybercrime instruments; comprehensive statute and commencement require confirmation"
+        ],
+        "authority": null,
+        "requirements": [
+          "Map controller/processor duties, data-subject rights, security, registration, breach notification and international transfers from enacted law and current regulations.",
+          "Distinguish enacted statutes from bills, draft instruments and policy statements.",
+          "Confirm competent regulator and operational guidance before enabling statutory deadlines."
+        ],
+        "status": "primary-data-law-and-regulator-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT legislation and regional Central African instruments as applicable; national implementation to verify"
+        ],
+        "authorities": [
+          "Unidade de Informação Financeira / FIU designation to verify",
+          "Central Bank and sector supervisors"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, beneficial-owner identification, PEP/sanctions screening, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm company beneficial ownership register filings separately from AML customer due diligence.",
+          "Use current FIU and sector-supervisor directives."
+        ],
+        "status": "current-aml-framework-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "National accounting rules and any adopted OHADA/CEMAC instruments; applicability must be confirmed"
+        ],
+        "requirements": [
+          "Maintain statutory books, accounting records and annual financial statements under applicable national or regional accounting rules.",
+          "Confirm audit exemptions/thresholds, filing/publication, approval and retention by legal form, size and regulated status."
+        ],
+        "status": "accounting-audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs legislation and regional trade instruments",
+          "Oil, fisheries, tourism, telecom and environmental laws"
+        ],
+        "requirements": [
+          "Apply current customs classification, valuation, origin, declarations and import/export permits.",
+          "Map activity-specific licences for financial services, telecom, mining, energy, fisheries, tourism, health and other regulated sectors.",
+          "Environmental impact assessment, land, water, waste and local planning permissions depend on project and location."
+        ],
+        "status": "sectoral-customs-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Tax assessment and collection",
+          "Labour and social-security enforcement",
+          "FIU and sector supervision",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values are enabled until exact current provisions, amendments, effective dates and appeal routes are verified.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Government and tax administration legal materials",
+          "sourceUrl": "https://www.gov.st/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official government portal; statutory library retrieval required."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current General Tax Code, VAT law, annual Finance Law and filing calendar.",
+        "Verify company registry, one-stop shop and foreign investment requirements.",
+        "Confirm INSS contributions, Labour Code and OHS rules.",
+        "Identify data protection statute/regulator and AML/FIU legal basis.",
+        "Confirm whether and how OHADA/CEMAC rules apply; do not assume.",
+        "Map Príncipe autonomous region and municipal permit differences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "currency": "XOF",
+      "officialWorkingLanguageForLegalSources": [
+        "French",
+        "Wolof"
+      ],
+      "subnationalModel": {
+        "units": [
+          "14 regions; departments and communes; Dakar metropolitan authorities"
+        ],
+        "legalEffect": "National statutory framework applies, supplemented by local authority permits, fees and land-use controls. Where regional/federal institutions or special jurisdictions exist, establish the actual competent authority for each entity and establishment.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "districtOrMunicipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local permits and fees require location-specific confirmation; no local tax variation is inferred."
+      },
+      "businessFormation": {
+        "authorities": [
+          "APIX",
+          "Bureau d'Appui à la Création d'Entreprise / RCCM",
+          "Direction Générale des Impôts et des Domaines"
+        ],
+        "framework": [
+          "OHADA Uniform Acts",
+          "Investment Code Law No. 2021-31 and implementing texts"
+        ],
+        "requirements": [
+          "Select legal form and register with the competent commercial registry or one-stop shop.",
+          "Obtain tax identification and required business/trading licences before commencing operations.",
+          "Register employers and employees with relevant social-security institutions.",
+          "Foreign investment, sector licensing and local permits must be checked for each activity and location."
+        ],
+        "status": "company-registration-framework-identified-operational-forms-and-current-fees-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts et des Domaines (DGID)",
+        "primaryLaw": [
+          "Code Général des Impôts, current official edition 2025 plus Finance Laws",
+          "Finance Law 2026 and subsequent fiscal amendments"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not activate a corporate rate until current consolidated law, amendments, incentives and commencement dates have been transcribed."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not activate VAT/GST rate, threshold or filing cadence until current primary law and regulator schedules are verified."
+        },
+        "obligations": [
+          "DGID publishes CGI 2025, annual tax calendars and annual Finance Laws.",
+          "Map corporate tax, VAT, withholding, payroll, minimum tax and customs using current CGI and Finance Law 2026.",
+          "A new Labour Code Law No. 2026-18 and Social Security Code Law No. 2026-19 were enacted in September 2026; implementation and commencement must be verified."
+        ],
+        "status": "current-tax-code-rate-threshold-and-filing-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse de Sécurité Sociale (CSS)",
+          "Institution de Prévoyance Retraite du Sénégal (IPRES)",
+          "DGID"
+        ],
+        "framework": [
+          "Social Security Code Law No. 2026-19",
+          "CSS and IPRES implementing regulations"
+        ],
+        "requirements": [
+          "Register covered employers and employees with the competent pension/social security institution.",
+          "Apply payroll withholding and statutory employer/employee contributions under current schedules.",
+          "Verify contribution rates, earnings bases, ceilings, coverage categories and remittance dates before payroll calculations."
+        ],
+        "contributionRate": null,
+        "status": "contribution-schedules-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 2026-18 (September 2026)",
+          "Occupational safety and workplace injury legislation"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, worker representation and foreign-worker rules.",
+          "Maintain workplace health and safety, accident reporting and labour inspection requirements.",
+          "Verify current wage orders, subsidiary regulations and sector-specific OHS requirements."
+        ],
+        "status": "current-labour-amendments-wage-orders-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 2008-12 on protection of personal data",
+          "Commission de Protection des Données Personnelles (CDP)"
+        ],
+        "authority": "Commission de Protection des Données Personnelles (CDP)",
+        "requirements": [
+          "Map controller/processor duties, data-subject rights, security, registration, breach notification and international transfers from enacted law and current regulations.",
+          "Distinguish enacted statutes from bills, draft instruments and policy statements.",
+          "Confirm competent regulator and operational guidance before enabling statutory deadlines."
+        ],
+        "status": "primary-data-law-and-regulator-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "WAEMU AML/CFT uniform framework and national transposition; current consolidated law to verify"
+        ],
+        "authorities": [
+          "CENTIF-Sénégal",
+          "BCEAO and sector supervisors"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, beneficial-owner identification, PEP/sanctions screening, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm company beneficial ownership register filings separately from AML customer due diligence.",
+          "Use current FIU and sector-supervisor directives."
+        ],
+        "status": "current-aml-framework-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA"
+        ],
+        "requirements": [
+          "Maintain statutory books, accounting records and annual financial statements under applicable national or regional accounting rules.",
+          "Confirm audit exemptions/thresholds, filing/publication, approval and retention by legal form, size and regulated status."
+        ],
+        "status": "accounting-audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "UEMOA/ECOWAS customs framework",
+          "Environment Code, mining, petroleum, fisheries and sector laws"
+        ],
+        "requirements": [
+          "Apply current customs classification, valuation, origin, declarations and import/export permits.",
+          "Map activity-specific licences for financial services, telecom, mining, energy, fisheries, tourism, health and other regulated sectors.",
+          "Environmental impact assessment, land, water, waste and local planning permissions depend on project and location."
+        ],
+        "status": "sectoral-customs-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGID tax audit, assessment and collection",
+          "CSS/IPRES contribution recovery",
+          "Labour inspection and courts",
+          "CDP and CENTIF enforcement",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values are enabled until exact current provisions, amendments, effective dates and appeal routes are verified.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "DGID CGI 2025 and annual Finance Laws",
+          "sourceUrl": "https://www.dgid.sn/loi-reglement",
+          "sourceDate": "2025-2026",
+          "effectiveDate": null,
+          "verification": "Official DGID laws, codes and calendars portal."
+        },
+        {
+          "instrument": "Labour Code Law No. 2026-18 and Social Security Code Law No. 2026-19",
+          "sourceUrl": "https://www.vie-publique.sn/documents/codes",
+          "sourceDate": "2026-09",
+          "effectiveDate": null,
+          "verification": "Government public information portal catalogue; obtain promulgated Journal Officiel and commencement provisions."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain 2026 Finance Law and consolidated CGI 2026, including all rates, thresholds, deadlines and penalties.",
+        "Obtain official Gazette texts and commencement of Labour Code 2026-18 and Social Security Code 2026-19.",
+        "Verify CSS/IPRES contribution schedules and due dates.",
+        "Map CDP declarations/authorisations, breach and international transfer requirements.",
+        "Confirm national AML transposition and CENTIF/UBO obligations.",
+        "Map commune/local taxes, APIX investment incentives and sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "currency": "SCR",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "French",
+        "Seychellois Creole"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Mahé",
+          "Praslin",
+          "La Digue",
+          "Outer Islands; district administrations"
+        ],
+        "legalEffect": "National statutory framework applies, supplemented by local authority permits, fees and land-use controls. Where regional/federal institutions or special jurisdictions exist, establish the actual competent authority for each entity and establishment.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "districtOrMunicipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local permits and fees require location-specific confirmation; no local tax variation is inferred."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Seychelles Registration Division",
+          "Seychelles Investment Board",
+          "Seychelles Revenue Commission"
+        ],
+        "framework": [
+          "Companies Act 1972 and amendments",
+          "International Business Companies Act and 2025/2026 amendments",
+          "Beneficial Ownership Act and 2025 amendments"
+        ],
+        "requirements": [
+          "Select legal form and register with the competent commercial registry or one-stop shop.",
+          "Obtain tax identification and required business/trading licences before commencing operations.",
+          "Register employers and employees with relevant social-security institutions.",
+          "Foreign investment, sector licensing and local permits must be checked for each activity and location."
+        ],
+        "status": "company-registration-framework-identified-operational-forms-and-current-fees-pending"
+      },
+      "tax": {
+        "authority": "Seychelles Revenue Commission (SRC)",
+        "primaryLaw": [
+          "Business Tax Act 2009, as amended",
+          "Value Added Tax Act",
+          "Revenue Administration Act 2009 and amendments",
+          "Finance Acts and statutory instruments"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not activate a corporate rate until current consolidated law, amendments, incentives and commencement dates have been transcribed."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not activate VAT/GST rate, threshold or filing cadence until current primary law and regulator schedules are verified."
+        },
+        "obligations": [
+          "SRC official legislation index includes Business Tax, VAT, Social Security, Pension Fund, Customs and revenue administration laws.",
+          "SRC 2025 regulations include electronic filing and registration changes; map all commencement dates and return periods.",
+          "Business tax rates depend on legal form, sector and turnover regime; do not use a single default rate."
+        ],
+        "status": "current-tax-code-rate-threshold-and-filing-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Seychelles Pension Fund",
+          "Social Security Commission / SRC"
+        ],
+        "framework": [
+          "Seychelles Pension Fund Act",
+          "Social Security Act and contribution regulations"
+        ],
+        "requirements": [
+          "Register covered employers and employees with the competent pension/social security institution.",
+          "Apply payroll withholding and statutory employer/employee contributions under current schedules.",
+          "Verify contribution rates, earnings bases, ceilings, coverage categories and remittance dates before payroll calculations."
+        ],
+        "contributionRate": null,
+        "status": "contribution-schedules-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Act",
+          "Occupational Safety and Health Decree and sector regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, worker representation and foreign-worker rules.",
+          "Maintain workplace health and safety, accident reporting and labour inspection requirements.",
+          "Verify current wage orders, subsidiary regulations and sector-specific OHS requirements."
+        ],
+        "status": "current-labour-amendments-wage-orders-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act 2023 and regulations; commencement and current amendments to confirm"
+        ],
+        "authority": "Data Protection Commissioner / competent authority under Data Protection Act; operational scope to confirm",
+        "requirements": [
+          "Map controller/processor duties, data-subject rights, security, registration, breach notification and international transfers from enacted law and current regulations.",
+          "Distinguish enacted statutes from bills, draft instruments and policy statements.",
+          "Confirm competent regulator and operational guidance before enabling statutory deadlines."
+        ],
+        "status": "primary-data-law-and-regulator-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering and Countering the Financing of Terrorism Act",
+          "Beneficial Ownership Act and 2025 amendment",
+          "Financial Intelligence Unit legislation"
+        ],
+        "authorities": [
+          "Financial Intelligence Unit",
+          "Financial Services Authority and Central Bank"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, beneficial-owner identification, PEP/sanctions screening, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm company beneficial ownership register filings separately from AML customer due diligence.",
+          "Use current FIU and sector-supervisor directives."
+        ],
+        "status": "current-aml-framework-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act and applicable IFRS/IFRS for SMEs; FSA sector rules"
+        ],
+        "requirements": [
+          "Maintain statutory books, accounting records and annual financial statements under applicable national or regional accounting rules.",
+          "Confirm audit exemptions/thresholds, filing/publication, approval and retention by legal form, size and regulated status."
+        ],
+        "status": "accounting-audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Management Act",
+          "Environment Protection Act",
+          "International Trade Zone Act and tourism/financial sector laws"
+        ],
+        "requirements": [
+          "Apply current customs classification, valuation, origin, declarations and import/export permits.",
+          "Map activity-specific licences for financial services, telecom, mining, energy, fisheries, tourism, health and other regulated sectors.",
+          "Environmental impact assessment, land, water, waste and local planning permissions depend on project and location."
+        ],
+        "status": "sectoral-customs-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "SRC tax audits and collection",
+          "Registrar and beneficial ownership enforcement",
+          "FIU/FSA AML supervision",
+          "Employment and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values are enabled until exact current provisions, amendments, effective dates and appeal routes are verified.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "SRC legislation and 2025/2026 statutory instruments",
+          "sourceUrl": "https://src.gov.sc/legislation/",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official SRC law register includes tax acts and 2026 IBC amendment."
+        },
+        {
+          "instrument": "Revenue Administration Act and electronic filing regulations",
+          "sourceUrl": "https://src.gov.sc/enabling-laws/",
+          "sourceDate": "2025",
+          "effectiveDate": null,
+          "verification": "Official SRC statutory instrument index."
+        }
+      ],
+      "verificationIssues": [
+        "Extract current Business Tax and VAT rates, thresholds, filing periods and Finance Act amendments.",
+        "Verify Data Protection Act commencement, regulator and registration/transfer procedures.",
+        "Reconcile Beneficial Ownership Act 2025 amendment and IBC Act amendments 2025/2026.",
+        "Confirm social security/pension contribution schedules and payroll due dates.",
+        "Map employment and OHS amendments, minimum wage and permit rules.",
+        "Confirm audit thresholds, island/local authority permits and environmental licences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "currency": "SLE",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "Krio"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Western Area Urban and Rural; 16 districts; local councils"
+        ],
+        "legalEffect": "National statutory framework applies, supplemented by local authority permits, fees and land-use controls. Where regional/federal institutions or special jurisdictions exist, establish the actual competent authority for each entity and establishment.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "districtOrMunicipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local permits and fees require location-specific confirmation; no local tax variation is inferred."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Corporate Affairs Commission",
+          "National Investment Board",
+          "National Revenue Authority"
+        ],
+        "framework": [
+          "Companies Act 2009 and amendments",
+          "National Investment Board Act and investment legislation"
+        ],
+        "requirements": [
+          "Select legal form and register with the competent commercial registry or one-stop shop.",
+          "Obtain tax identification and required business/trading licences before commencing operations.",
+          "Register employers and employees with relevant social-security institutions.",
+          "Foreign investment, sector licensing and local permits must be checked for each activity and location."
+        ],
+        "status": "company-registration-framework-identified-operational-forms-and-current-fees-pending"
+      },
+      "tax": {
+        "authority": "National Revenue Authority (NRA)",
+        "primaryLaw": [
+          "Income Tax Act 2000, as amended",
+          "Goods and Services Tax Act 2009",
+          "Revenue Administration Act 2017",
+          "Finance Act 2026 and annual Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not activate a corporate rate until current consolidated law, amendments, incentives and commencement dates have been transcribed."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not activate VAT/GST rate, threshold or filing cadence until current primary law and regulator schedules are verified."
+        },
+        "obligations": [
+          "NRA tax laws page lists Finance Acts through 2026, Income Tax Act, GST Act 2009, Revenue Administration Act and Customs Act.",
+          "NRA describes GST at 15% for the majority of taxable supplies under GST Act; verify current amendments, thresholds and exceptions.",
+          "Map corporate income, GST, PAYE, withholding, payroll tax, customs and extractive industry taxes by taxpayer type."
+        ],
+        "status": "current-tax-code-rate-threshold-and-filing-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security and Insurance Trust (NASSIT)",
+          "NRA"
+        ],
+        "framework": [
+          "National Social Security and Insurance Trust Act 2001 and amendments",
+          "Income Tax/PAYE and payroll tax legislation"
+        ],
+        "requirements": [
+          "Register covered employers and employees with the competent pension/social security institution.",
+          "Apply payroll withholding and statutory employer/employee contributions under current schedules.",
+          "Verify contribution rates, earnings bases, ceilings, coverage categories and remittance dates before payroll calculations."
+        ],
+        "contributionRate": null,
+        "status": "contribution-schedules-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Act 2023",
+          "National Labour and Employment laws and occupational safety regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, worker representation and foreign-worker rules.",
+          "Maintain workplace health and safety, accident reporting and labour inspection requirements.",
+          "Verify current wage orders, subsidiary regulations and sector-specific OHS requirements."
+        ],
+        "status": "current-labour-amendments-wage-orders-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act 2021 / Data Protection Commission framework; commencement and current status require official confirmation"
+        ],
+        "authority": "Data Protection Commission; statutory commencement and operational powers to confirm",
+        "requirements": [
+          "Map controller/processor duties, data-subject rights, security, registration, breach notification and international transfers from enacted law and current regulations.",
+          "Distinguish enacted statutes from bills, draft instruments and policy statements.",
+          "Confirm competent regulator and operational guidance before enabling statutory deadlines."
+        ],
+        "status": "primary-data-law-and-regulator-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering and Combating of Financing of Terrorism Act 2024 (or current consolidated AML statute; confirm exact current text)",
+          "FIA and sector regulations"
+        ],
+        "authorities": [
+          "Financial Intelligence Agency",
+          "Bank of Sierra Leone and sector regulators"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, beneficial-owner identification, PEP/sanctions screening, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm company beneficial ownership register filings separately from AML customer due diligence.",
+          "Use current FIU and sector-supervisor directives."
+        ],
+        "status": "current-aml-framework-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act and applicable IFRS/IFRS for SMEs; Institute of Chartered Accountants of Sierra Leone"
+        ],
+        "requirements": [
+          "Maintain statutory books, accounting records and annual financial statements under applicable national or regional accounting rules.",
+          "Confirm audit exemptions/thresholds, filing/publication, approval and retention by legal form, size and regulated status."
+        ],
+        "status": "accounting-audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Act 2011",
+          "Extractive Industry Revenue Act 2018",
+          "Environment Protection Agency Act and mining/fisheries/telecom laws"
+        ],
+        "requirements": [
+          "Apply current customs classification, valuation, origin, declarations and import/export permits.",
+          "Map activity-specific licences for financial services, telecom, mining, energy, fisheries, tourism, health and other regulated sectors.",
+          "Environmental impact assessment, land, water, waste and local planning permissions depend on project and location."
+        ],
+        "status": "sectoral-customs-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "NRA audit, assessment and tax collection",
+          "NASSIT contribution recovery",
+          "Labour inspection",
+          "FIA and data protection enforcement",
+          "Customs, mining and environmental sanctions"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values are enabled until exact current provisions, amendments, effective dates and appeal routes are verified.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "NRA tax laws and Finance Act 2026 register",
+          "sourceUrl": "https://nra.gov.sl/tax-laws",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official NRA register."
+        },
+        {
+          "instrument": "GST Act and NRA domestic tax guidance",
+          "sourceUrl": "https://nra.gov.sl/dtd/1",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official NRA guidance states 15% GST on majority of taxable supplies; current amendments to check."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current consolidated Income Tax Act and Finance Act 2026 schedules.",
+        "Verify GST 15% rate, registration threshold, exemptions and current returns.",
+        "Confirm Employment Act 2023, NASSIT contributions and minimum wage/OHS.",
+        "Verify Data Protection Act commencement and Commission powers.",
+        "Confirm current AML statute and FIA reporting rules.",
+        "Map local council business licences, extractive tax regimes and environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "currency": "SOS",
+      "officialWorkingLanguageForLegalSources": [
+        "Somali",
+        "Arabic",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Federal Member States (Puntland, Jubaland, South West, Galmudug, Hirshabelle, SSC-Khaatumo); Banadir; districts"
+        ],
+        "legalEffect": "National statutory framework applies, supplemented by local authority permits, fees and land-use controls. Where regional/federal institutions or special jurisdictions exist, establish the actual competent authority for each entity and establishment.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "districtOrMunicipality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local permits and fees require location-specific confirmation; no local tax variation is inferred."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Ministry of Commerce and Industry",
+          "Federal company registry",
+          "Federal Ministry of Finance / revenue authority",
+          "Federal Member State authorities"
+        ],
+        "framework": [
+          "Company Law (Revised 2019)",
+          "Company Law Regulation No. 001/2021",
+          "Beneficial Ownership Regulation LR.167"
+        ],
+        "requirements": [
+          "Select legal form and register with the competent commercial registry or one-stop shop.",
+          "Obtain tax identification and required business/trading licences before commencing operations.",
+          "Register employers and employees with relevant social-security institutions.",
+          "Foreign investment, sector licensing and local permits must be checked for each activity and location."
+        ],
+        "status": "company-registration-framework-identified-operational-forms-and-current-fees-pending"
+      },
+      "tax": {
+        "authority": "Federal Ministry of Finance / Federal Revenue Authority; Federal Member State revenue administrations",
+        "primaryLaw": [
+          "Income Tax Law No. 37 of 11 May 2025",
+          "Income Tax Regulation 2025",
+          "Revenue Administration Law No. 13 of 27 October 2019",
+          "Federal and state sales/excise/customs instruments"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Do not activate a corporate rate until current consolidated law, amendments, incentives and commencement dates have been transcribed."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not activate VAT/GST rate, threshold or filing cadence until current primary law and regulator schedules are verified."
+        },
+        "obligations": [
+          "Income Tax Law 37/2025 and Income Tax Regulation 2025 state federal territorial applicability.",
+          "Map federal tax administration and any federal member state taxes/fees; avoid assuming full harmonisation of collection or enforcement.",
+          "Separate federal statutory income tax from state/local levies and customs administration."
+        ],
+        "status": "current-tax-code-rate-threshold-and-filing-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security Fund / competent federal and member state bodies; operational framework to verify"
+        ],
+        "framework": [
+          "Labour Code 2024 and social security framework; current enacted pension statute and regulations to verify"
+        ],
+        "requirements": [
+          "Register covered employers and employees with the competent pension/social security institution.",
+          "Apply payroll withholding and statutory employer/employee contributions under current schedules.",
+          "Verify contribution rates, earnings bases, ceilings, coverage categories and remittance dates before payroll calculations."
+        ],
+        "contributionRate": null,
+        "status": "contribution-schedules-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Somali Labour Code 2024",
+          "Federal Member State labour laws and implementation"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, worker representation and foreign-worker rules.",
+          "Maintain workplace health and safety, accident reporting and labour inspection requirements.",
+          "Verify current wage orders, subsidiary regulations and sector-specific OHS requirements."
+        ],
+        "status": "current-labour-amendments-wage-orders-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Law No. 5 of 2023"
+        ],
+        "authority": "National Communications Authority / Data Protection Authority designation and implementation to verify",
+        "requirements": [
+          "Map controller/processor duties, data-subject rights, security, registration, breach notification and international transfers from enacted law and current regulations.",
+          "Distinguish enacted statutes from bills, draft instruments and policy statements.",
+          "Confirm competent regulator and operational guidance before enabling statutory deadlines."
+        ],
+        "status": "primary-data-law-and-regulator-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Act 2016 as amended by Law No. 40 of 2025",
+          "Financial Institutions Law No. 130 of 2012 and amendments"
+        ],
+        "authorities": [
+          "Financial Reporting Centre (FRC)",
+          "National AML/CFT Committee"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, beneficial-owner identification, PEP/sanctions screening, record retention, internal controls and suspicious transaction reporting.",
+          "Confirm company beneficial ownership register filings separately from AML customer due diligence.",
+          "Use current FIU and sector-supervisor directives."
+        ],
+        "status": "current-aml-framework-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Company Law 2019 and applicable accounting rules; federal/state adoption and audit standards to confirm"
+        ],
+        "requirements": [
+          "Maintain statutory books, accounting records and annual financial statements under applicable national or regional accounting rules.",
+          "Confirm audit exemptions/thresholds, filing/publication, approval and retention by legal form, size and regulated status."
+        ],
+        "status": "accounting-audit-thresholds-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Act 2020 (amended)",
+          "Federal and state petroleum, telecom, banking, fisheries and environmental laws"
+        ],
+        "requirements": [
+          "Apply current customs classification, valuation, origin, declarations and import/export permits.",
+          "Map activity-specific licences for financial services, telecom, mining, energy, fisheries, tourism, health and other regulated sectors.",
+          "Environmental impact assessment, land, water, waste and local planning permissions depend on project and location."
+        ],
+        "status": "sectoral-customs-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Federal tax authority and member state revenue enforcement",
+          "Company registry and UBO disclosure enforcement",
+          "FRC AML enforcement",
+          "Labour, customs and sectoral authority enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values are enabled until exact current provisions, amendments, effective dates and appeal routes are verified.",
+        "status": "article-level-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Income Tax Law No. 37/2025 and Income Tax Regulation 2025",
+          "sourceUrl": "https://mof.gov.so/sites/default/files/Publications/Income%20Tax%20Regulation_%200141%2C%202025.pdf",
+          "sourceDate": "2025",
+          "effectiveDate": null,
+          "verification": "Official Federal Ministry of Finance regulation."
+        },
+        {
+          "instrument": "Ministry of Commerce company law and UBO regulations",
+          "sourceUrl": "https://moci.gov.so/en/laws-regulations/",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official federal ministry legal index."
+        },
+        {
+          "instrument": "Federal AML/CFT framework",
+          "sourceUrl": "https://namlc.gov.so/regulatory-framework/",
+          "sourceDate": "2016-2025",
+          "effectiveDate": null,
+          "verification": "Official national committee page describes AML/CFT Act 2016."
+        }
+      ],
+      "verificationIssues": [
+        "Confirm current tax laws and regulations for federal member states and territorial tax administration.",
+        "Verify 2025 Income Tax Law rates, schedules, withholding and filing deadlines from full law.",
+        "Map labour code 2024 and social security implementation by federal/state authority.",
+        "Confirm Data Protection Law 5/2023 regulator, commencement and cross-border transfer procedures.",
+        "Verify AML amendment Law 40/2025 and FRC regulations.",
+        "Map UBO Regulation LR.167 implementation and company registration across federal/member states.",
+        "Identify current audit/accounting rules, local permits and environmental/sector licences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}

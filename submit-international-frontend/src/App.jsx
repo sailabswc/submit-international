@@ -21,6 +21,7 @@ import WhatsAppAlerts from './pages/WhatsAppAlerts';
 import IndustryIntel from './pages/IndustryIntel';
 import Settings from './pages/Settings';
 import AfricaExpansion from './pages/AfricaExpansion';
+import InternationalWorkspace from './pages/InternationalWorkspace';
 import SouthAfricaModuleGuard from './components/SouthAfricaModuleGuard';
 import { useAuthStore } from './stores/authStore';
 import { startUpdateCheck } from './services/updateService';
@@ -74,6 +75,7 @@ function App() {
           <Route path="/whatsapp-alerts" element={<WhatsAppAlerts />} />
           <Route path="/industry-intel" element={<SouthAfricaModuleGuard moduleName="South African industry intelligence"><IndustryIntel /></SouthAfricaModuleGuard>} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/international-workspace" element={<InternationalWorkspace />} />
           <Route path="/africa-expansion" element={<AfricaExpansion />} />
           <Route path="/admin/*" element={<AdminPanel />} />
         </Route>
