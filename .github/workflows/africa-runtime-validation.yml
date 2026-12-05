@@ -1,15 +1,10 @@
 name: Africa runtime verification
+
 on:
   push:
-  feature/africa-compliance-batch-004
-    branches: [feature/africa-runtime-i18n-onboarding, feature/africa-compliance-batch-004, main]
- 	 pull_request:
-   		 branches: [feature/africa-compliance-batch-002, main]
-
-	branches: [main, feature/africa-runtime-i18n-onboarding, feature/africa-compliance-batch-004-mainline]
-	  pull_request:
-   		 branches: [main, feature/africa-compliance-batch-002]
-main
+    branches: [main, feature/africa-runtime-i18n-onboarding, feature/africa-compliance-batch-004-mainline]
+  pull_request:
+    branches: [main, feature/africa-compliance-batch-002]
 
 permissions:
   contents: read
@@ -36,32 +31,17 @@ jobs:
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
           const root = 'submit-international-backend/src/data/compliance';
-feature/africa-compliance-batch-004
-          const batches = ['001','002','003','004'].map((batch) => JSON.parse(fs.readFileSync(`${root}/africa-batch-${batch}.json`, 'utf8')));
-          const countries = batches.flatMap((batch) => batch.countries);
-          const codes = countries.map((country) => country.code);
-          const domains = ['businessFormation','tax','payrollAndSocialSecurity','employmentAndOhs','dataProtectionAndCyber','amlAndBeneficialOwnership','accountingAuditAndRecords','sectorCustomsEnvironment','enforcementAndPenalties'];
-          assert.equal(countries.length, 20, 'Expected 20 research profiles');
-          assert.equal(new Set(codes).size, 20, 'Country profile codes must be unique');
-
           const batches = ['001','002','003','004','005','006','007','008','009','010','011'].map((batch) => JSON.parse(fs.readFileSync(`${root}/africa-batch-${batch}.json`, 'utf8')));
           const countries = batches.flatMap((batch) => batch.countries);
           const codes = countries.map((country) => country.code);
           const domains = ['businessFormation','tax','payrollAndSocialSecurity','employmentAndOhs','dataProtectionAndCyber','amlAndBeneficialOwnership','accountingAuditAndRecords','sectorCustomsEnvironment','enforcementAndPenalties'];
           assert.equal(countries.length, 53, 'Expected 53 research profiles');
           assert.equal(new Set(codes).size, 53, 'Country profile codes must be unique');
-main
           for (const country of countries) {
             assert.match(country.code, /^[A-Z]{2}$/);
             for (const domain of domains) assert.ok(country[domain] && typeof country[domain] === 'object', `${country.code} missing ${domain}`);
             assert.ok(country.subnationalModel, `${country.code} missing subnational model`);
           }
-feature/africa-compliance-batch-004
-          assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5,5]);
-          const catalogue = fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js', 'utf8');
-          for (const code of codes) assert.ok(catalogue.includes(`"code": "${code}"`), `Catalogue missing ${code}`);
-          console.log('Validated 20 unique country profiles, nine compliance domains, subnational models and catalogue entries.');
-
           assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5,5,5,5,5,5,5,5,3]);
           const catalogue = fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js', 'utf8');
           const catalogueCodes = Array.from(catalogue.matchAll(/\"code\": \"([A-Z]{2})\"/g), (match) => match[1]);
@@ -73,7 +53,6 @@ feature/africa-compliance-batch-004
           assert.ok(regionsRoutes.includes('getComplianceBatch011'), 'Unified runtime must load the final research batch');
           assert.ok(regionsRoutes.includes('eleven.countries'), 'Unified runtime must include all eleven batches');
           console.log('Validated 53 unique country profiles across all nine domains, complete 54-country catalogue, subnational models and runtime batch loading.');
-main
           NODE
   frontend:
     runs-on: ubuntu-latest
