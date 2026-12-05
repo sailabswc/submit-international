@@ -58,9 +58,9 @@ async function ollamaStatus() {
 
 function backendRoot() {
   // Child processes cannot use a virtual ASAR path as their working directory.
-  // electron-builder unpacks the backend and frontend into app.asar.unpacked.
+  // electron-builder copies the backend and its production dependencies into resources as real files.
   return app.isPackaged
-    ? path.join(process.resourcesPath, 'app.asar.unpacked', 'submit-international-backend')
+    ? path.join(process.resourcesPath, 'submit-international-backend')
     : path.join(app.getAppPath(), 'submit-international-backend');
 }
 
