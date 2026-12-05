@@ -268,6 +268,7 @@ export default function Settings() {
           const isExpanded   = expandedProvider === provider.id;
           const isTestingThis = testResult?.providerId === provider.id;
           const isCustom     = provider.id === 'custom';
+          const isLocal       = provider.id === 'ollama-local';
 
           return (
             <div key={provider.id} style={{ border: '1px solid #e2e8f0', borderRadius: '10px', marginBottom: '12px', overflow: 'hidden' }}>
@@ -417,8 +418,8 @@ export default function Settings() {
                   <div style={{ display: 'flex', gap: '8px', marginTop: '14px' }}>
                     <button
                       onClick={() => testProvider(provider.id)}
-                      disabled={isCustom ? !config?.endpoint_url : !config?.has_api_key}
-                      style={{ padding: '8px 16px', background: (isCustom ? !!config?.endpoint_url : config?.has_api_key) ? '#059669' : '#e2e8f0', color: (isCustom ? !!config?.endpoint_url : config?.has_api_key) ? '#fff' : '#94a3b8', border: 'none', borderRadius: '6px', cursor: 'pointer', fontSize: '0.85rem' }}
+                      disabled={isLocal ? false : (isCustom ? !config?.endpoint_url : !config?.has_api_key)}
+                      style={{ padding: '8px 16px', background: (isLocal || (isCustom ? !!config?.endpoint_url : config?.has_api_key)) ? '#087879' : '#e2e8f0', color: (isLocal || (isCustom ? !!config?.endpoint_url : config?.has_api_key)) ? '#fff' : '#94a3b8', border: 'none', borderRadius: '6px', cursor: 'pointer', fontSize: '0.85rem' }}
                     >
                       {isTestingThis && testResult.status === 'testing' ? 'Testing...' : 'Test Connection'}
                     </button>
