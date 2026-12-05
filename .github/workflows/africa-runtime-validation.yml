@@ -1,10 +1,17 @@
 name: Africa runtime verification
 
 on:
+<<<<<<ci/africa-runtime-validation
+  pull_request:
+    branches: [feature/africa-compliance-batch-002]
+  push:
+    branches: [ci/africa-runtime-validation]
+=======
   push:
     branches: [feature/africa-runtime-i18n-onboarding]
   pull_request:
     branches: [feature/africa-compliance-batch-002]
+>>>>>>feature/africa-compliance-batch-002
 
 permissions:
   contents: read
