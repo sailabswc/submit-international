@@ -1,0 +1,68 @@
+name: Africa runtime verification
+
+on:
+  push:
+    branches: [feature/africa-runtime-i18n-onboarding]
+  pull_request:
+    branches: [feature/africa-compliance-batch-002]
+
+permissions:
+  contents: read
+
+jobs:
+  backend-and-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: submit-international-backend/package-lock.json
+      - name: Install backend dependencies
+        run: npm ci --prefix submit-international-backend
+      - name: Load backend application
+        run: node -e "import('./submit-international-backend/src/app.js')"
+      - name: Lint backend
+        run: npm run lint --prefix submit-international-backend
+      - name: Validate Africa runtime research datasets
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const root = 'submit-international-backend/src/data/compliance';
+          const batches = ['001','002','003'].map((batch) => JSON.parse(fs.readFileSync(`${root}/africa-batch-${batch}.json`, 'utf8')));
+          const countries = batches.flatMap((batch) => batch.countries);
+          const codes = countries.map((country) => country.code);
+          const domains = ['businessFormation','tax','payrollAndSocialSecurity','employmentAndOhs','dataProtectionAndCyber','amlAndBeneficialOwnership','accountingAuditAndRecords','sectorCustomsEnvironment','enforcementAndPenalties'];
+          assert.equal(countries.length, 15, 'Expected 15 research profiles');
+          assert.equal(new Set(codes).size, 15, 'Country profile codes must be unique');
+          for (const country of countries) {
+            assert.match(country.code, /^[A-Z]{2}$/);
+            for (const domain of domains) assert.ok(country[domain] && typeof country[domain] === 'object', `${country.code} missing ${domain}`);
+            assert.ok(country.subnationalModel, `${country.code} missing subnational model`);
+          }
+          assert.deepEqual(batches.map((batch) => batch.countries.length), [5,5,5]);
+          const catalogue = fs.readFileSync('submit-international-backend/src/data/africa-catalogue.js', 'utf8');
+          for (const code of codes) assert.ok(catalogue.includes(`"code": "${code}"`), `Catalogue missing ${code}`);
+          console.log('Validated 15 unique country profiles, nine compliance domains, subnational models and catalogue entries.');
+          NODE
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: submit-international-frontend/package-lock.json
+      - name: Install frontend dependencies
+        run: npm ci --prefix submit-international-frontend
+      - name: Lint frontend
+        run: npm run lint --prefix submit-international-frontend
+      - name: Run frontend tests
+        run: npm run test:run --prefix submit-international-frontend
+      - name: Build production frontend
+        run: npm run build --prefix submit-international-frontend
+      - name: Verify generated application entry
+        run: test -s submit-international-frontend/dist/index.html

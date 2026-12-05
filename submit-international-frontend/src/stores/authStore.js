@@ -2,6 +2,12 @@ import { create } from 'zustand';
 import api from '../services/api';
 
 const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true';
+const DEMO_PREFERENCES_KEY = 'submit-demo-jurisdiction-preferences';
+const getDemoUser = () => {
+  let preferences = {};
+  try { preferences = JSON.parse(localStorage.getItem(DEMO_PREFERENCES_KEY) || '{}'); } catch { preferences = {}; }
+  return { ...demoUser, ...preferences };
+};
 const demoUser = {
   id: 'local-demo-admin',
   email: 'admin@submit.local',
@@ -11,17 +17,19 @@ const demoUser = {
   companyName: 'SA-iLabs',
   role: 'admin',
   companyId: 'local-demo-company',
+  preferredCountryCode: 'ZA',
+  preferredLocale: 'en-ZA',
 };
 
 export const useAuthStore = create((set) => ({
-  user: DEMO_MODE ? demoUser : null,
+  user: DEMO_MODE ? getDemoUser() : null,
   isAuthenticated: DEMO_MODE || !!localStorage.getItem('token'),
   loading: false,
   error: null,
 
   login: async (email, password) => {
     if (DEMO_MODE) {
-      const user = { ...demoUser, email: email || demoUser.email };
+      const user = { ...getDemoUser(), email: email || demoUser.email };
       localStorage.setItem('token', 'local-demo-session');
       set({ user, isAuthenticated: true, loading: false, error: null });
       return { user, token: 'local-demo-session' };
@@ -41,8 +49,10 @@ export const useAuthStore = create((set) => ({
 
   register: async (userData) => {
     if (DEMO_MODE) {
-      set({ user: demoUser, isAuthenticated: true, loading: false, error: null });
-      return { user: demoUser, token: 'local-demo-session' };
+      const user = { ...getDemoUser(), preferredCountryCode: userData.countryCode || 'ZA', preferredLocale: userData.locale || 'en-ZA' };
+      localStorage.setItem(DEMO_PREFERENCES_KEY, JSON.stringify({ preferredCountryCode: user.preferredCountryCode, preferredLocale: user.preferredLocale }));
+      set({ user, isAuthenticated: true, loading: false, error: null });
+      return { user, token: 'local-demo-session' };
     }
     set({ loading: true, error: null });
     try {
@@ -51,6 +61,8 @@ export const useAuthStore = create((set) => ({
         password: userData.password,
         fullName: `${userData.firstName} ${userData.lastName}`,
         companyName: userData.companyName,
+        countryCode: userData.countryCode || 'ZA',
+        locale: userData.locale || 'en-ZA',
       });
       localStorage.setItem('token', data.token);
       set({ user: data.user, isAuthenticated: true, loading: false, error: null });
@@ -62,9 +74,23 @@ export const useAuthStore = create((set) => ({
     }
   },
 
+  updatePreferences: async (countryCode, locale) => {
+    if (DEMO_MODE) {
+      const user = { ...(useAuthStore.getState().user || getDemoUser()), preferredCountryCode: countryCode, preferredLocale: locale };
+      localStorage.setItem(DEMO_PREFERENCES_KEY, JSON.stringify({ preferredCountryCode: countryCode, preferredLocale: locale }));
+      set({ user });
+      return user;
+    }
+    const { data } = await api.put('/auth/preferences', { countryCode, locale });
+    const current = useAuthStore.getState().user || {};
+    const user = { ...current, ...data.data };
+    set({ user });
+    return user;
+  },
+
   logout: () => {
     if (DEMO_MODE) {
-      set({ user: demoUser, isAuthenticated: true, error: null });
+      set({ user: getDemoUser(), isAuthenticated: true, error: null });
       return;
     }
     localStorage.removeItem('token');
@@ -73,7 +99,7 @@ export const useAuthStore = create((set) => ({
 
   fetchUser: async () => {
     if (DEMO_MODE) {
-      set({ user: demoUser, isAuthenticated: true, error: null });
+      set({ user: getDemoUser(), isAuthenticated: true, error: null });
       return;
     }
     try {
