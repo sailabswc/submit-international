@@ -4,6 +4,7 @@ import { useComplianceStore } from '../stores/complianceStore';
 import { useAuthStore } from '../stores/authStore';
 import { useAIInsightsStore } from '../stores/aiInsightsStore';
 import api from '../services/api';
+import complianceHero from '../assets/compliance-hero.svg';
 import {
   LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer,
 } from 'recharts';
@@ -104,6 +105,7 @@ export default function Dashboard() {
   const upcomingDl      = data?.upcomingDeadlines ?? [];
   const overdueItems    = data?.overdueItems ?? [];
   const maturityLevel   = data?.maturityLevel ?? 1;
+  const maturityProgress = Math.max(0, Math.min(100, ((maturityLevel - 1) / 5) * 100));
 
   const activeAlerts = overdueItems
     .filter(o => !dismissedAlerts.has(o.regulationCode || o.name))
@@ -224,6 +226,9 @@ export default function Dashboard() {
           </p>
           <p className="banner-description">Your all-in-one South African SMME compliance command center. Powered by Emma-i™ AI.</p>
         </div>
+        <div className="hero-visual" aria-hidden="true">
+          <img src={complianceHero} alt="" />
+        </div>
         <div className="banner-actions">
           <button className="notification-btn" onClick={() => setShowNotifications(true)}>
             <span>{'\u{1F514}'}</span> Notifications
@@ -285,7 +290,7 @@ export default function Dashboard() {
 
       {/* AI Smart Insights */}
       {insights.length > 0 && (
-        <div className="section-card" style={{ borderLeft: '4px solid #6366f1' }}>
+        <div className="section-card insights-card">
           <div className="section-header">
             <h3 className="section-title">{'\u{1F9E0}'} Emma-i Smart Insights</h3>
             <button className="link-btn" onClick={fetchInsights} disabled={insightsLoading}>
@@ -294,16 +299,12 @@ export default function Dashboard() {
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
             {insights.map((insight, i) => (
-              <div key={i} style={{
-                padding: '12px 16px', borderRadius: '8px', fontSize: '0.88rem',
-                background: insight.type === 'warning' ? '#fef3c7' : insight.type === 'action' ? '#dbeafe' : insight.type === 'success' ? '#dcfce7' : '#f1f5f9',
-                borderLeft: `3px solid ${insight.type === 'warning' ? '#f59e0b' : insight.type === 'action' ? '#2563eb' : insight.type === 'success' ? '#22c55e' : '#94a3b8'}`,
-              }}>
-                <div style={{ fontWeight: 600, marginBottom: '4px' }}>
+              <div key={i} className={`insight-item insight-item-${insight.type}`}>
+                <div className="insight-title">
                   {insight.type === 'warning' ? '⚠' : insight.type === 'action' ? '→' : insight.type === 'success' ? '✓' : 'ℹ'} {insight.title}
-                  {insight.module && <span style={{ fontSize: '0.72rem', marginLeft: '8px', padding: '1px 6px', borderRadius: '8px', background: 'rgba(0,0,0,0.08)', textTransform: 'uppercase' }}>{insight.module}</span>}
+                  {insight.module && <span className="insight-module">{insight.module}</span>}
                 </div>
-                <div style={{ color: '#475569' }}>{insight.message}</div>
+                <div className="insight-message">{insight.message}</div>
               </div>
             ))}
           </div>
@@ -405,7 +406,15 @@ export default function Dashboard() {
           {maturityLevel < 6 && <span>Next milestone: Level {maturityLevel + 1} — {MATURITY_LABELS[maturityLevel + 1]}</span>}
         </div>
         <div className="maturity-progress">
-          <div className="maturity-bar" style={{ width: `${((maturityLevel - 1) / 5) * 100}%` }} />
+          <div
+            className="maturity-bar"
+            role="progressbar"
+            aria-label="Compliance maturity progress"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={maturityProgress}
+            style={{ transform: `scaleX(${maturityProgress / 100})` }}
+          />
         </div>
         {upcomingDl.length > 0 && (
           <div className="maturity-items">
@@ -439,7 +448,7 @@ export default function Dashboard() {
         </div>
       )}
       {fineRisks.length === 0 && data && (
-        <div className="section-card" style={{ borderLeft: '4px solid #22c55e' }}>
+        <div className="section-card all-clear-card">
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '4px 0' }}>
             <span style={{ fontSize: '1.5rem' }}>✅</span>
             <div>
