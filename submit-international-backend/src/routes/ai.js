@@ -5,7 +5,46 @@ const router = Router();
 
 router.get('/health', async (req, res) => {
   const status = await ollamaStatus();
-  res.status(status.available ? 200 : 503).json({ success: status.available, provider: 'ollama-local', ...status });
+  res.status(status.available && status.modelReady ? 200 : 503).json({
+    success: status.available && status.modelReady,
+    provider: 'ollama-local',
+    ...status,
+  });
+});
+
+// The frontend uses this endpoint to identify the configured runtime.
+router.get('/providers', async (req, res) => {
+  const status = await ollamaStatus();
+  res.json({
+    providers: [{
+      id: 'ollama-local',
+      name: 'Ollama (Local AI)',
+      status: status.available && status.modelReady ? 'active' : 'unavailable',
+      isDefault: true,
+      model: status.model,
+      models: status.models || [],
+      reason: status.reason || (!status.modelReady ? `Model ${status.model} is not installed` : null),
+    }],
+  });
+});
+
+// Emma-i chat endpoint consumed by the desktop frontend.
+router.post('/chat', async (req, res) => {
+  try {
+    const messages = Array.isArray(req.body?.messages) ? req.body.messages : [];
+    const history = messages.slice(-12).map((item) => ({
+      role: item?.role === 'assistant' ? 'assistant' : 'user',
+      content: safeText(item?.content),
+    })).filter((item) => item.content);
+    if (!history.length) {
+      return res.status(400).json({ status: 'error', message: 'Enter a message to start a conversation.' });
+    }
+    const prompt = history.map((item) => `${item.role === 'assistant' ? 'Emma-i' : 'User'}: ${item.content}`).join('\n\n');
+    const result = await generateLocal(prompt);
+    res.json({ status: 'success', provider: 'Ollama (Local)', message: result.text, model: result.model });
+  } catch (error) {
+    res.status(error.status || 500).json({ status: 'error', message: error.message, provider: 'Ollama (Local)' });
+  }
 });
 
 async function run(req, res, prompt, outputKey) {
