@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SubMIT International setup</title>
+  <style>
+    body{font:15px Segoe UI,Arial;background:#101923;color:#eef4fa;margin:0;padding:40px}
+    main{max-width:760px;margin:auto}h1{font-size:30px}
+    section{background:#1a2938;border:1px solid #30465b;border-radius:12px;padding:22px;margin:18px 0}
+    button{background:#20a37a;color:white;border:0;border-radius:7px;padding:12px 18px;margin:5px;cursor:pointer}
+    button.secondary{background:#38516a}button:disabled{opacity:.5;cursor:wait}
+    pre{white-space:pre-wrap;background:#0b121a;padding:12px;border-radius:8px;max-height:180px;overflow:auto}
+    .muted{color:#aebdca}.notice{line-height:1.5}.launch{font-size:17px;padding:15px 24px}
+    #launchStatus{min-height:22px}
+  </style>
+</head>
+<body>
+<main>
+  <h1>SubMIT International</h1>
+  <p class="muted">First-run setup · Local-first · AI is optional. Your application can run without Ollama.</p>
+  <section>
+    <h2>1. Local AI assistant (optional)</h2>
+    <p id="status">Checking local Ollama service…</p>
+    <button id="check">Check again</button>
+    <button class="secondary" id="install">Install / open official Ollama download</button>
+  </section>
+  <section>
+    <h2>2. Emma-i starter model (optional)</h2>
+    <p>Model: <b>qwen2.5:1.5b</b>. A compact general-purpose assistant model; it is not a legal authority. Downloading requires an internet connection and disk space.</p>
+    <button id="pull">Download model</button>
+    <button class="secondary" id="cancel">Cancel download</button>
+    <pre id="log">Waiting for setup…</pre>
+  </section>
+  <section>
+    <h2>3. Open SubMIT</h2>
+    <p class="notice">The local application service will start on this PC. You can continue without AI and configure Ollama later. This build uses demo-mode data when no database is configured; it does not yet provide persistent company records.</p>
+    <button class="launch" id="launch">Continue to SubMIT International</button>
+    <p id="launchStatus" class="muted" role="status"></p>
+  </section>
+  <p class="muted">Cloud AI is never enabled automatically. Cloud services require explicit setup and may incur usage charges. SubMIT does not uninstall Ollama or delete your local models.</p>
+</main>
+<script src="setup.js"></script>
+</body>
+</html>

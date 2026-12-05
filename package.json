@@ -1,19 +1,53 @@
 {
-  "name": "submit-international",
-  "version": "0.9.1",
+  "name": "submit-international-desktop",
+  "version": "2.1.0",
   "private": true,
-  "description": "SubMIT International \u2014 SA-iLabs\u2122 compliance and regulatory intelligence platform",
-  "workspaces": [
-    "submit-international-frontend",
-    "submit-international-backend"
-  ],
+  "description": "SubMIT International Windows desktop application",
+  "main": "electron/main.cjs",
   "scripts": {
-    "install:all": "npm ci --prefix submit-international-backend && npm ci --prefix submit-international-frontend",
-    "build": "npm run build --prefix submit-international-frontend",
-    "test:backend": "npm test --prefix submit-international-backend",
-    "test:frontend": "npm run test:run --prefix submit-international-frontend"
+    "dev:desktop": "electron .",
+    "build:frontend": "node scripts/build-frontend-desktop.cjs",
+    "install:backend": "npm install --omit=dev --prefix submit-international-backend",
+    "dist:win": "npm run install:backend && npm run install:frontend && npm run build:frontend && electron-builder --win nsis --publish never",
+    "install:frontend": "npm install --prefix submit-international-frontend"
   },
-  "engines": {
-    "node": ">=20.0.0"
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.sailabs.submitinternational",
+    "productName": "SubMIT International",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "submit-international-backend/src/**/*",
+      "submit-international-backend/package.json",
+      "submit-international-backend/node_modules/**/*",
+      "submit-international-frontend/dist/**/*"
+    ],
+    "extraMetadata": {
+      "main": "electron/main.cjs"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false
+    }
   }
 }
