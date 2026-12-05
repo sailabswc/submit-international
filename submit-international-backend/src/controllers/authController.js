@@ -6,8 +6,19 @@ import { AppError } from '../middleware/errorHandler.js';
 const JWT_SECRET = process.env.JWT_SECRET || 'secret';
 const JWT_EXPIRY = '24h';
 
+// Additive user preference columns; safe for existing installations and existing users.
+let preferenceSchemaReady;
+const ensurePreferenceSchema = () => {
+  if (!preferenceSchemaReady) preferenceSchemaReady = db.none(`
+    ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_country_code VARCHAR(2) NOT NULL DEFAULT 'ZA';
+    ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_locale VARCHAR(16) NOT NULL DEFAULT 'en-ZA';
+  `).catch((error) => { preferenceSchemaReady = null; throw error; });
+  return preferenceSchemaReady;
+};
+
 export const login = async (req, res, next) => {
   try {
+    await ensurePreferenceSchema();
     const { email, password } = req.body;
 
     if (!email || !password) {
@@ -53,7 +64,8 @@ export const login = async (req, res, next) => {
 
 export const register = async (req, res, next) => {
   try {
-    const { email, password, fullName, companyName } = req.body;
+    await ensurePreferenceSchema();
+    const { email, password, fullName, companyName, countryCode = 'ZA', locale = 'en-ZA' } = req.body;
 
     // Validation
     if (!email || !password || !fullName || !companyName) {
@@ -171,4 +183,20 @@ export const getCurrentUser = async (req, res, next) => {
   } catch (error) {
     next(error);
   }
+};
+
+
+export const updatePreferences = async (req, res, next) => {
+  try {
+    await ensurePreferenceSchema();
+    const countryCode = String(req.body.countryCode || '').toUpperCase();
+    const locale = String(req.body.locale || '');
+    if (!/^[A-Z]{2}$/.test(countryCode)) throw new AppError('A valid ISO country code is required', 400);
+    if (!/^[a-z]{2,3}(?:-[A-Z]{2})?$/.test(locale)) throw new AppError('A valid BCP-47 locale is required', 400);
+    const user = await db.one(
+      'UPDATE users SET preferred_country_code = $1, preferred_locale = $2 WHERE id = $3 RETURNING id, preferred_country_code, preferred_locale',
+      [countryCode, locale, req.user.userId]
+    );
+    res.json({ success: true, data: { preferredCountryCode: user.preferred_country_code, preferredLocale: user.preferred_locale } });
+  } catch (error) { next(error); }
 };
