@@ -41,8 +41,11 @@ export default function Sidebar({ isOpen, onClose }) {
           <span className="logo-icon">🏢</span>
           <span className="logo-text">SubMIT™ International</span>
         </div>
-        <button className="close-btn" onClick={onClose} aria-label="Close sidebar">✕</button>
+        <button className="close-btn" onClick={onClose} aria-label="Close sidebar">
+          ✕
+        </button>
       </div>
+
       <nav className="sidebar-nav">
         {NAVIGATION_ITEMS.map((item) => (
           <div key={item.label} className="nav-item-group">
@@ -51,12 +54,23 @@ export default function Sidebar({ isOpen, onClose }) {
                 <div className="nav-label">{item.icon} {item.label}</div>
                 <div className="submenu">
                   {item.submenu.map((sub) => (
-                    <Link key={sub.path} to={sub.path} className="nav-link submenu-link" onClick={() => onClose()}>{sub.label}</Link>
+                    <Link
+                      key={sub.path}
+                      to={sub.path}
+                      className="nav-link submenu-link"
+                      onClick={() => onClose()}
+                    >
+                      {sub.label}
+                    </Link>
                   ))}
                 </div>
               </>
             ) : (
-              <Link to={item.path} className="nav-link" onClick={() => onClose()}>
+              <Link
+                to={item.path}
+                className="nav-link"
+                onClick={() => onClose()}
+              >
                 <span className="nav-icon">{item.icon}</span>
                 <span className="nav-label">{item.label}</span>
               </Link>
@@ -64,6 +78,7 @@ export default function Sidebar({ isOpen, onClose }) {
           </div>
         ))}
       </nav>
+
       <div className="sidebar-footer">
         <p>Powered by Emma-i™ AI</p>
         <p className="version">v0.1.0</p>
