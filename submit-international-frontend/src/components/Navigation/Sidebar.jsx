@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import './Sidebar.css';
 import { useAuthStore } from '../../stores/authStore';
 import { getNavigationText } from '../../i18n/africaLocales';
@@ -59,26 +59,27 @@ export default function Sidebar({ isOpen, onClose }) {
                 <div className="nav-label">{item.icon} {navText.compliance}</div>
                 <div className="submenu">
                   {item.submenu.map((sub) => (
-                    <Link
+                    <NavLink
                       key={sub.path}
                       to={sub.path}
-                      className="nav-link submenu-link"
+                      className={({ isActive }) => `nav-link submenu-link${isActive ? ' active' : ''}`}
                       onClick={() => onClose()}
                     >
                       {sub.label}
-                    </Link>
+                    </NavLink>
                   ))}
                 </div>
               </>
             ) : (
-              <Link
+              <NavLink
                 to={item.path}
-                className="nav-link"
+                end={item.path === '/'}
+                className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}
                 onClick={() => onClose()}
               >
-                <span className="nav-icon">{item.icon}</span>
+                <span className="nav-icon" aria-hidden="true">{item.icon}</span>
                 <span className="nav-label">{translatedLabels[item.path] || item.label}</span>
-              </Link>
+              </NavLink>
             )}
           </div>
         ))}
