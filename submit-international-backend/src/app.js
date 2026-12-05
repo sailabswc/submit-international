@@ -30,7 +30,7 @@ app.use(cors({
   origin: (origin, cb) => {
     // Local desktop mode serves the UI from this same origin. During development,
     // Vite runs on localhost:5173. Do not reflect arbitrary origins.
-    const localOrigins = ['http://localhost:5000', 'http://127.0.0.1:5000'];
+    const localOrigins = ['http://localhost:5000', 'http://127.0.0.1:5000', 'http://127.0.0.1:5100'];
     if (!origin || allowedOrigins.includes(origin) || localOrigins.includes(origin)) {
       return cb(null, true);
     }
