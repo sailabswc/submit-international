@@ -13,6 +13,8 @@ const demoUser = {
   companyName: 'SA-iLabs',
   role: 'admin',
   companyId: 'local-demo-company',
+  preferredCountryCode: 'ZA',
+  preferredLocale: 'en-ZA',
 };
 
 router.post('/login', (req, res, next) => {
