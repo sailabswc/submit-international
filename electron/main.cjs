@@ -12,8 +12,7 @@ function createWindow() {
     width: 1440, height: 920, minWidth: 1050, minHeight: 700,
     webPreferences: { preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true }
   });
-  const index = path.join(__dirname, '..', 'submit-international-frontend', 'dist', 'index.html');
-  win.loadFile(index);
+  win.loadFile(path.join(__dirname, 'setup.html'));
 }
 async function ollamaStatus() {
   try {
