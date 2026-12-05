@@ -71,6 +71,8 @@ export default function AfricaExpansion() {
   ), [countries, query]);
   const country = runtime?.catalogue || countries.find((item) => item.code === selected);
   const profile = runtime?.profile;
+  const additionalLocales = languages.filter((item) => !localeOptions.some((option) => option.tag.split('-')[0] === item.tag)).map((item) => ({ tag: item.tag, name: item.name, script: item.script, translated: false }));
+  const availableLocales = [...localeOptions, ...additionalLocales];
   const status = selected === 'ZA' ? t.baseline : profile ? t.draft : t.pending;
 
   const save = async () => {
@@ -114,7 +116,7 @@ export default function AfricaExpansion() {
             <label htmlFor="africa-locale">{t.translation}</label>
             <select id="africa-locale" value={locale} onChange={(e) => { setLocale(e.target.value); setSaved(false); }}>
               {localeOptions.map((item) => <option key={item.tag} value={item.tag}>{item.name}{item.translated ? '' : ' — English fallback'}</option>)}
-              {languages.filter((item) => !localeOptions.some((option) => option.tag === item.tag)).map((item) => <option key={item.tag} value={item.tag}>{item.name} — English fallback</option>)}
+              {additionalLocales.map((item) => <option key={item.tag} value={item.tag}>{item.name} — English fallback</option>)}
             </select>
             <p className="africa-detail-note">{localeOptions.find((item) => item.tag === locale)?.translated ? t.translated : t.fallback}</p>
             <button type="button" className="africa-save" disabled={saving} onClick={save}>{saving ? 'Saving…' : t.save}</button>
@@ -134,8 +136,8 @@ export default function AfricaExpansion() {
         <p className="africa-detail-note">{t.legalNotice} Profile provenance: {profile.provenance?.artifact || 'Africa compliance research batches'}. Last verified: {profile.provenance?.verifiedAt || 'Not yet independently verified'}.</p>
       </section>}
       <section className="africa-card africa-languages">
-        <div className="africa-card-head"><div><p className="africa-eyebrow">LANGUAGE FOUNDATION</p><h2>{t.languages}</h2></div><span>{languages.length + localeOptions.filter((item) => !languages.some((entry) => entry.tag === item.tag)).length} available</span></div>
-        <div className="africa-language-grid">{localeOptions.map((item) => <div className="africa-language" key={item.tag}><strong>{item.name}</strong><span>{item.tag} · {item.script}</span><small>{item.translated ? t.translated : t.fallback}</small></div>)}</div>
+        <div className="africa-card-head"><div><p className="africa-eyebrow">LANGUAGE FOUNDATION</p><h2>{t.languages}</h2></div><span>{availableLocales.length} available</span></div>
+        <div className="africa-language-grid">{availableLocales.map((item) => <div className="africa-language" key={item.tag}><strong>{item.name}</strong><span>{item.tag} · {item.script}</span><small>{item.translated ? t.translated : t.fallback}</small></div>)}</div>
         <p className="africa-detail-note">{t.legalNotice}</p>
       </section>
       <p className="africa-back"><Link to="/settings">Settings</Link> · <Link to="/">Dashboard</Link></p>
