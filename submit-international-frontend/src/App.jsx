@@ -30,10 +30,14 @@ function App() {
   const fetchUser = useAuthStore((state) => state.fetchUser);
   const [updateAvailable, setUpdateAvailable] = useState(false);
 
+  // Recover session on app load
   useEffect(() => {
-    if (localStorage.getItem('token') && !isAuthenticated) fetchUser();
+    if (localStorage.getItem('token') && !isAuthenticated) {
+      fetchUser();
+    }
   }, []);
 
+  // Poll for new builds every 60s
   useEffect(() => {
     const stop = startUpdateCheck(() => setUpdateAvailable(true));
     return stop;
@@ -44,9 +48,18 @@ function App() {
       {updateAvailable && <UpdateBanner />}
       <Toaster position="top-right" />
       <Routes>
+        {/* Public Routes */}
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
-        <Route element={<ProtectedRoute><MainLayout /></ProtectedRoute>}>
+
+        {/* Protected Routes */}
+        <Route
+          element={
+            <ProtectedRoute>
+              <MainLayout />
+            </ProtectedRoute>
+          }
+        >
           <Route path="/" element={<Dashboard />} />
           <Route path="/compliance/*" element={<CompliancePage />} />
           <Route path="/vault" element={<VaultPage />} />
@@ -63,6 +76,8 @@ function App() {
           <Route path="/africa-expansion" element={<AfricaExpansion />} />
           <Route path="/admin/*" element={<AdminPanel />} />
         </Route>
+
+        {/* Catch all - redirect to dashboard if authenticated, login otherwise */}
         <Route path="*" element={<Navigate to={isAuthenticated ? '/' : '/login'} replace />} />
       </Routes>
     </BrowserRouter>
