@@ -21,6 +21,7 @@ import WhatsAppAlerts from './pages/WhatsAppAlerts';
 import IndustryIntel from './pages/IndustryIntel';
 import Settings from './pages/Settings';
 import AfricaExpansion from './pages/AfricaExpansion';
+import SouthAfricaModuleGuard from './components/SouthAfricaModuleGuard';
 import { useAuthStore } from './stores/authStore';
 import { startUpdateCheck } from './services/updateService';
 import './App.css';
@@ -61,17 +62,17 @@ function App() {
           }
         >
           <Route path="/" element={<Dashboard />} />
-          <Route path="/compliance/*" element={<CompliancePage />} />
+          <Route path="/compliance/*" element={<SouthAfricaModuleGuard moduleName="South African compliance workspace"><CompliancePage /></SouthAfricaModuleGuard>} />
           <Route path="/vault" element={<VaultPage />} />
-          <Route path="/calendar" element={<Calendar />} />
+          <Route path="/calendar" element={<SouthAfricaModuleGuard moduleName="South African compliance calendar"><Calendar /></SouthAfricaModuleGuard>} />
           <Route path="/emma-i" element={<EmmaChat />} />
-          <Route path="/risk-analytics" element={<RiskAnalytics />} />
-          <Route path="/maturity-roadmap" element={<MaturityRoadmap />} />
-          <Route path="/filing-workflows" element={<FilingWorkflows />} />
-          <Route path="/audit" element={<AuditReport />} />
+          <Route path="/risk-analytics" element={<SouthAfricaModuleGuard moduleName="South African risk analytics"><RiskAnalytics /></SouthAfricaModuleGuard>} />
+          <Route path="/maturity-roadmap" element={<SouthAfricaModuleGuard moduleName="South African maturity roadmap"><MaturityRoadmap /></SouthAfricaModuleGuard>} />
+          <Route path="/filing-workflows" element={<SouthAfricaModuleGuard moduleName="South African filing workflows"><FilingWorkflows /></SouthAfricaModuleGuard>} />
+          <Route path="/audit" element={<SouthAfricaModuleGuard moduleName="South African audit reporting"><AuditReport /></SouthAfricaModuleGuard>} />
           <Route path="/integrations" element={<Integrations />} />
           <Route path="/whatsapp-alerts" element={<WhatsAppAlerts />} />
-          <Route path="/industry-intel" element={<IndustryIntel />} />
+          <Route path="/industry-intel" element={<SouthAfricaModuleGuard moduleName="South African industry intelligence"><IndustryIntel /></SouthAfricaModuleGuard>} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/africa-expansion" element={<AfricaExpansion />} />
           <Route path="/admin/*" element={<AdminPanel />} />
