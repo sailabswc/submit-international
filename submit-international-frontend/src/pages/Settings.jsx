@@ -1,5 +1,8 @@
 import { useState, useEffect } from 'react';
 import { useSettingsStore } from '../stores/settingsStore';
+import { useAuthStore } from '../stores/authStore';
+import api from '../services/api';
+import { localeOptions } from '../i18n/africaLocales';
 import './PageStyles.css';
 
 const Toggle = ({ checked, onChange }) => (
@@ -31,6 +34,21 @@ const inputStyle = {
 
 export default function Settings() {
   const { catalog, preferences, providerConfigs, loading, saving, testResult, fetchCatalog, fetchSettings, savePreferences, saveProviderConfig, removeProviderConfig, testProvider } = useSettingsStore();
+  const user = useAuthStore((state) => state.user);
+  const updateUserPreferences = useAuthStore((state) => state.updatePreferences);
+  const [jurisdictionCountries, setJurisdictionCountries] = useState([]);
+  const [jurisdictionLanguages, setJurisdictionLanguages] = useState([]);
+  const [preferredCountry, setPreferredCountry] = useState(user?.preferredCountryCode || 'ZA');
+  const [preferredLocale, setPreferredLocale] = useState(user?.preferredLocale || 'en-ZA');
+  const [jurisdictionSaving, setJurisdictionSaving] = useState(false);
+  const [jurisdictionSaved, setJurisdictionSaved] = useState(false);
+  const [jurisdictionError, setJurisdictionError] = useState('');
+  useEffect(() => {
+    api.get('/regions/countries').then(({ data }) => setJurisdictionCountries(data.data || [])).catch(() => setJurisdictionCountries([{ code: 'ZA', name: 'South Africa' }]));
+    api.get('/regions/languages').then(({ data }) => setJurisdictionLanguages(data.data || [])).catch(() => setJurisdictionLanguages([]));
+  }, []);
+  useEffect(() => { setPreferredCountry(user?.preferredCountryCode || 'ZA'); setPreferredLocale(user?.preferredLocale || 'en-ZA'); }, [user?.preferredCountryCode, user?.preferredLocale]);
+  const extraLanguageOptions = jurisdictionLanguages.filter((item) => !localeOptions.some((option) => option.tag.split('-')[0] === item.tag)).map((item) => ({ tag: item.tag, name: item.name, translated: false }));
 
   const [defaultProvider, setDefaultProvider] = useState('ollama-local');
   const [defaultModel, setDefaultModel]       = useState('qwen2.5:1.5b');
@@ -129,6 +147,32 @@ export default function Settings() {
       <div className="page-header">
         <h1>{'⚙'} Settings</h1>
         <p>Configure AI providers, models, API keys, and preferences</p>
+      </div>
+
+      <div className="settings-section">
+        <h3>🌍 Compliance Jurisdiction & Language</h3>
+        <p style={{ color: '#64748b', fontSize: '0.82rem', marginTop: 0 }}>Choose the country whose compliance context Emma-i should use and the language for supported interface content. Selecting a country does not activate unverified legal rules.</p>
+        <div className="settings-row">
+          <div className="settings-label">Preferred compliance country<small>Sets your default jurisdiction context across dashboard and AI assistance</small></div>
+          <select className="settings-select" value={preferredCountry} onChange={(event) => { setPreferredCountry(event.target.value); setJurisdictionSaved(false); }}>
+            {jurisdictionCountries.map((country) => <option key={country.code} value={country.code}>{country.name} ({country.code})</option>)}
+          </select>
+        </div>
+        <div className="settings-row">
+          <div className="settings-label">Preferred interface language<small>Unsupported translations display English fallback</small></div>
+          <select className="settings-select" value={preferredLocale} onChange={(event) => { setPreferredLocale(event.target.value); setJurisdictionSaved(false); }}>
+            {[...localeOptions, ...extraLanguageOptions].map((locale) => <option key={locale.tag} value={locale.tag}>{locale.name}{locale.translated ? '' : ' — English fallback'}</option>)}
+          </select>
+        </div>
+        <button type="button" className="settings-save-btn" disabled={jurisdictionSaving} onClick={async () => {
+          setJurisdictionSaving(true); setJurisdictionError(''); setJurisdictionSaved(false);
+          try { await updateUserPreferences(preferredCountry, preferredLocale); setJurisdictionSaved(true); }
+          catch (error) { setJurisdictionError(error.response?.data?.message || error.message || 'Could not save jurisdiction preferences.'); }
+          finally { setJurisdictionSaving(false); }
+        }}>{jurisdictionSaving ? 'Saving jurisdiction…' : 'Save Jurisdiction & Language'}</button>
+        {jurisdictionSaved && <div className="settings-success" role="status">Jurisdiction and language preferences saved.</div>}
+        {jurisdictionError && <div role="alert" style={{ color: '#b42318', marginTop: 8 }}>{jurisdictionError}</div>}
+        <p style={{ color: '#64748b', fontSize: '0.78rem' }}>Current selection: {jurisdictionCountries.find((country) => country.code === preferredCountry)?.name || preferredCountry} · {preferredLocale}</p>
       </div>
 
       {/* ─── Default Provider & Model ─── */}
