@@ -122,7 +122,7 @@ export default function Dashboard() {
     setChatMessages(prev => [...prev, userMsg]);
     setChatLoading(true);
     try {
-      const { data: res } = await api.post('/ai/chat', { messages: [...chatMessages, userMsg] });
+      const { data: res } = await api.post('/ai/chat', { messages: [...chatMessages, userMsg], countryCode: user?.preferredCountryCode || 'ZA', locale: user?.preferredLocale || 'en-ZA' });
       setChatMessages(prev => [...prev, { role: 'assistant', content: res.message || 'No response.' }]);
     } catch {
       setChatMessages(prev => [...prev, { role: 'assistant', content: 'Unable to connect to Emma-i. Please configure an AI provider in Settings.' }]);
