@@ -1,0 +1,728 @@
+{
+  "schemaVersion": "1.1.0",
+  "batch": "AFRICA-003",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "draft-researched-not-production-verified",
+  "publicationPolicy": "Research deliverable ingested for runtime use. This is not legal advice and is not a production-verified rules engine. Conflicting figures, missing official URLs/articles, effective dates and local counsel review are explicitly flagged. No automated tax calculations or filing deadlines may rely on unverified values.",
+  "provenance": {
+    "artifact": "Library: Africa Compliance – Batch 003 (KM, CG, CD, DJ, EG) and deep-research-report-10-15-african-additions.md",
+    "reviewStatus": "secondary research synthesis; primary-source clause-level validation required",
+    "verifiedAt": null
+  },
+  "countries": [
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "currency": "KMF",
+      "officialWorkingLanguageForLegalSources": [
+        "Comorian",
+        "Arabic",
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "Grande Comore",
+          "Anjouan",
+          "Mohéli"
+        ],
+        "legalEffect": "Research indicates national framework; local island/municipal licensing and implementation require confirmation."
+      },
+      "businessFormation": {
+        "framework": [
+          "OHADA Uniform Act on Commercial Companies",
+          "Commercial register and RCCM"
+        ],
+        "authorities": [
+          "Agence Nationale pour la Promotion des Investissements (ANPI)",
+          "Commercial Registry",
+          "Tax Authority"
+        ],
+        "requirements": [
+          "Register company and obtain tax identification; verify current ANPI/RCCM workflow and document list."
+        ],
+        "status": "draft-research"
+      },
+      "tax": {
+        "primaryLaw": [
+          "Code Général des Impôts",
+          "Loi n°11-07/2011 (reported in research; current amendments to verify)"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "conflictingResearchValues": [
+            15,
+            35
+          ],
+          "note": "The research deliverables conflict materially on the standard CIT rate (15% versus 35%). Do not calculate tax until current CGI and Finance Law are reconciled."
+        },
+        "vat": {
+          "standardRate": 10,
+          "verification": "reported in research; verify current scope, thresholds, exemptions and commencement"
+        },
+        "obligations": [
+          "Confirm annual CIT filing/payment dates and VAT periodicity directly from current OBR/Ministry guidance."
+        ],
+        "status": "conflicting-rate-review-required"
+      },
+      "payrollAndSocialSecurity": {
+        "framework": [
+          "Labour Code Law 12/2012",
+          "CNPS legislation and Decree No. 14-176/PR/2014"
+        ],
+        "obligations": [
+          "Employer and employee registration with CNPS; contribution base, rates and remittance cadence require current decree verification."
+        ],
+        "contributionRate": null,
+        "status": "draft-research"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law 12/2012"
+        ],
+        "obligations": [
+          "Research reports 40-hour workweek and statutory annual leave; confirm current text, sector exceptions, OHS regulations and enforcement."
+        ],
+        "status": "draft-research"
+      },
+      "dataProtectionAndCyber": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "The research deliverables do not establish a reliable current comprehensive data-protection position. Do not infer absence of law."
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Ordinance No. 3-002/PR/2003 (as amended; verify current consolidated text)"
+        ],
+        "authorities": [
+          "Banque Centrale des Comores",
+          "Cellule de Renseignement Financier"
+        ],
+        "obligations": [
+          "Confirm current AML/CFT law, covered entities, beneficial-owner filing obligations and FIU reporting requirements."
+        ],
+        "status": "draft-research"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA"
+        ],
+        "obligations": [
+          "Prepare statutory accounts; audit thresholds and filing deadlines require current OHADA and local-law validation."
+        ],
+        "status": "draft-research"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "National customs and environmental legislation",
+          "OHADA"
+        ],
+        "obligations": [
+          "Sector licences (including banking and tourism) and environmental approvals may apply; obtain activity-specific local confirmation."
+        ],
+        "status": "draft-research"
+      },
+      "enforcementAndPenalties": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "Penalty rates and interest figures in the research are inconsistent; no amounts are activated."
+      },
+      "sourceRegister": [
+        {
+          "instrument": "OHADA Uniform Act on Commercial Companies",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "obtain official OHADA text and amendments"
+        },
+        {
+          "instrument": "Comoros Code Général des Impôts / Loi n°11-07/2011",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "obtain consolidated official text and current Finance Law"
+        }
+      ],
+      "verificationIssues": [
+        "CIT rate conflict: 15% versus 35%.",
+        "VAT base, thresholds, filing cadence and current amendments need primary-source confirmation.",
+        "Social contribution rates differ between deliverables; verify CNPS schedules.",
+        "BO registry status and data-protection framework unresolved."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "CG",
+      "name": "Republic of the Congo",
+      "currency": "XAF",
+      "officialWorkingLanguageForLegalSources": [
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "12 departments"
+        ],
+        "legalEffect": "Research indicates national tax/company framework; confirm municipal licensing and local levies."
+      },
+      "businessFormation": {
+        "framework": [
+          "OHADA Uniform Act on Commercial Companies",
+          "Commercial Code"
+        ],
+        "authorities": [
+          "Agence pour la Promotion des Investissements (API-Congo)",
+          "Agence Congolaise pour la Création des Entreprises (ACPCE)",
+          "RCCM"
+        ],
+        "requirements": [
+          "Register at RCCM and obtain tax identification; company form/capital rules must be checked against current OHADA text."
+        ],
+        "status": "draft-research"
+      },
+      "tax": {
+        "primaryLaw": [
+          "Code Général des Impôts",
+          "Annual Finance Laws"
+        ],
+        "corporateIncomeTax": {
+          "rate": 30,
+          "note": "Reported standard rate; verify current CGI, minimum tax and sector exceptions before calculations."
+        },
+        "vat": {
+          "standardRate": 18,
+          "surtax": 5,
+          "effectiveCombinedRate": 18.9,
+          "note": "Research reports 18% plus 5% surtax; verify legal base and calculation rather than assuming arithmetic."
+        },
+        "obligations": [
+          "Research deliverables disagree on CIT filing deadline (end-June versus March/May). Treat deadline as unknown until current DGI calendar is checked.",
+          "VAT periodicity reported monthly; confirm taxpayer categories and due date."
+        ],
+        "status": "draft-research"
+      },
+      "payrollAndSocialSecurity": {
+        "framework": [
+          "Labour Code Law 45-75 (as amended)",
+          "CNSS legislation"
+        ],
+        "contributionRate": null,
+        "obligations": [
+          "Research reports employer CNSS 20.28% and employee 4%, plus ONEM/INPP levies; validate each component and base against current schedules."
+        ],
+        "status": "draft-research"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law 45-75 (as amended)"
+        ],
+        "obligations": [
+          "Research reports 40-hour week and 26 days annual leave; verify current consolidated law, minimum wage, termination and OHS requirements."
+        ],
+        "status": "draft-research"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 29-2019 of 10 October 2019 (reported)"
+        ],
+        "authorities": [
+          "Commission Nationale pour la Protection des Données Personnelles (CNDP)"
+        ],
+        "status": "draft-research",
+        "note": "Confirm commencement, implementing regulations, registration/permit requirements and cross-border transfer rules."
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Law No. 35-2001 (amended; verify consolidation)"
+        ],
+        "authorities": [
+          "Central Bank",
+          "Commission Bancaire"
+        ],
+        "obligations": [
+          "Confirm current beneficial ownership register, DNFBP coverage, CDD and suspicious transaction reporting."
+        ],
+        "status": "draft-research"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts / SYSCOHADA"
+        ],
+        "obligations": [
+          "Maintain OHADA statutory accounts; confirm statutory audit thresholds and filing obligations."
+        ],
+        "status": "draft-research"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "CEMAC Common External Tariff",
+          "National environmental and sector legislation"
+        ],
+        "obligations": [
+          "Oil, gas and mining require sector authorisations; large projects may require environmental impact assessment."
+        ],
+        "status": "draft-research"
+      },
+      "enforcementAndPenalties": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "Penalty amounts and interest require current CGI article-level validation."
+      },
+      "sourceRegister": [
+        {
+          "instrument": "OHADA Uniform Acts",
+          "sourceUrl": "https://www.ohada.org/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official OHADA repository; confirm applicable act versions"
+        },
+        {
+          "instrument": "Republic of the Congo CGI and Finance Laws",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official Journal Officiel / DGI source required"
+        }
+      ],
+      "verificationIssues": [
+        "CIT filing deadlines conflict between research artifacts.",
+        "VAT surtax mechanics and rate need statute-level verification.",
+        "Payroll contribution components and bases need CNSS/ONEM/INPP schedules.",
+        "Personal-data law commencement and CNDP powers need confirmation."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of the Congo",
+      "currency": "CDF",
+      "officialWorkingLanguageForLegalSources": [
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "26 provinces"
+        ],
+        "legalEffect": "National company/tax framework with provincial and local levies/administration; province-specific obligations must be modelled separately and are not yet populated."
+      },
+      "businessFormation": {
+        "framework": [
+          "OHADA Uniform Acts (DRC accession 2012)",
+          "National business registration legislation"
+        ],
+        "authorities": [
+          "Guichet Unique de Création d’Entreprise",
+          "RCCM",
+          "Direction Générale des Impôts",
+          "CNSS"
+        ],
+        "requirements": [
+          "Register at the Guichet Unique/RCCM and complete tax and social-security registrations; confirm capital rules and local workflow."
+        ],
+        "status": "draft-research"
+      },
+      "tax": {
+        "primaryLaw": [
+          "Code des impôts",
+          "VAT legislation",
+          "Annual Finance Laws"
+        ],
+        "corporateIncomeTax": {
+          "rate": 30,
+          "note": "Reported standard rate; confirm tax base, sector-specific royalties and current amendments."
+        },
+        "vat": {
+          "standardRate": 16,
+          "registrationThreshold": null,
+          "note": "Research reports 16% standard VAT and zero-rating for exports; threshold figures conflict and must not be used."
+        },
+        "obligations": [
+          "Research reports annual CIT filing by 31 May and quarterly provisional payments; confirm current DGI calendar and taxpayer-specific deadlines.",
+          "Payroll withholding reported monthly; verify."
+        ],
+        "status": "draft-research"
+      },
+      "payrollAndSocialSecurity": {
+        "framework": [
+          "Labour Code Law 16/010 of 15 July 2016 (verify reference)",
+          "CNSS legislation"
+        ],
+        "contributionRate": null,
+        "obligations": [
+          "Research reports employer CNSS 9%, employee 3.5%, plus ONEM 0.2% and INPP 1–3%; reconcile with current CNSS schedules and statutory bases."
+        ],
+        "status": "draft-research"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law 16/010 (reported)"
+        ],
+        "obligations": [
+          "Research reports 40-hour week and 24 days annual leave; verify current minimum wage, working-time exceptions, termination and OHS rules."
+        ],
+        "status": "draft-research"
+      },
+      "dataProtectionAndCyber": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "Research states no comprehensive personal-data law, but this negative finding must be checked against current legislation and enacted digital laws."
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Law No. 22/068 of 27 December 2022 (verify scope and amendments)"
+        ],
+        "authorities": [
+          "CENAREF",
+          "Banque Centrale du Congo"
+        ],
+        "obligations": [
+          "Confirm current UBO filing rules, covered persons, reporting duties and registry access."
+        ],
+        "status": "draft-research"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts / SYSCOHADA",
+          "National audit legislation"
+        ],
+        "obligations": [
+          "Prepare OHADA accounts; research reports audit obligations for companies above employee/size thresholds, but exact Law 17/2022 scope and thresholds require primary validation."
+        ],
+        "status": "draft-research"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "DRC Mining Code",
+          "Environment Law No. 11/2002",
+          "OHADA"
+        ],
+        "obligations": [
+          "Mining and telecoms require sector authorisations; customs and trade regime membership/implementation must be confirmed from official customs sources."
+        ],
+        "status": "draft-research"
+      },
+      "enforcementAndPenalties": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "Penalty amounts and interest require article-level validation."
+      },
+      "sourceRegister": [
+        {
+          "instrument": "OHADA Uniform Acts",
+          "sourceUrl": "https://www.ohada.org/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official OHADA repository"
+        },
+        {
+          "instrument": "DRC Code des impôts / Finance Laws",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official DGI / Journal Officiel required"
+        },
+        {
+          "instrument": "DRC Labour Code",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official Journal Officiel required"
+        }
+      ],
+      "verificationIssues": [
+        "VAT registration threshold appears inconsistent (currency mismatch in report); withheld from runtime calculations.",
+        "Social contribution rates conflict with other research notes; verify current CNSS schedules.",
+        "Provincial taxes and local licensing need province-level coverage.",
+        "BO and data-protection positions need current official confirmation."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "currency": "DJF",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic",
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "National jurisdiction",
+          "Djibouti International Free Trade Zone"
+        ],
+        "legalEffect": "National regime with distinct free-zone/investment incentive treatment; confirm eligibility and zone-specific obligations."
+      },
+      "businessFormation": {
+        "framework": [
+          "Commercial Code 2010",
+          "Investment Code"
+        ],
+        "authorities": [
+          "Agence Nationale de Promotion des Investissements (ANPI)",
+          "Guichet Unique",
+          "Trade Register",
+          "Tax Authority",
+          "CNSS"
+        ],
+        "requirements": [
+          "Register through ANPI/Guichet Unique, trade register, tax and social-security authorities; verify current forms and fees."
+        ],
+        "status": "draft-research"
+      },
+      "tax": {
+        "primaryLaw": [
+          "Code Général des Impôts",
+          "Investment Code",
+          "Free-zone legislation"
+        ],
+        "corporateIncomeTax": {
+          "rate": 25,
+          "note": "Reported standard rate; research also refers to IBP terminology and special regimes. Verify tax base and exemptions."
+        },
+        "vat": {
+          "standardRate": 10,
+          "note": "Reported standard VAT; verify registration threshold, exemptions, filing categories and due date."
+        },
+        "obligations": [
+          "Research reports annual filing around April and monthly VAT for taxpayers above a turnover threshold; exact current statutory due dates and threshold are not production-ready."
+        ],
+        "status": "draft-research"
+      },
+      "payrollAndSocialSecurity": {
+        "framework": [
+          "Labour Code Law 133/AN/05/5ème L of 28 January 2006",
+          "CNSS legislation"
+        ],
+        "contributionRate": null,
+        "obligations": [
+          "Research reports CNSS payroll rates of 13% or 15.7% in different sources and a separate free-zone rate. Do not use until reconciled against current CNSS schedule."
+        ],
+        "status": "conflicting-rate-review-required"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law 133/AN/05/5ème L"
+        ],
+        "obligations": [
+          "Research reports 48-hour week and no statutory minimum wage; verify current amendments, collective agreements, leave and OHS rules."
+        ],
+        "status": "draft-research"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Electronic communications legislation (2018 reported)"
+        ],
+        "status": "unknown-needs-primary-source-review",
+        "note": "Research says no comprehensive data-protection act; confirm against current Gazette and regulator materials before treating this as absence."
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Act 2004-005 (as amended; verify consolidation)"
+        ],
+        "authorities": [
+          "Commission Nationale Anti-Blanchiment",
+          "Banque Centrale de Djibouti"
+        ],
+        "obligations": [
+          "Confirm current UBO disclosure, customer due diligence, DNFBP coverage and FIU reporting."
+        ],
+        "status": "draft-research"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial Code",
+          "Applicable accounting standards"
+        ],
+        "obligations": [
+          "Confirm statutory accounting basis, record-retention periods and audit triggers from current legislation."
+        ],
+        "status": "draft-research"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Code",
+          "Investment Code",
+          "Free-zone rules"
+        ],
+        "obligations": [
+          "Port, logistics, financial, telecom and other regulated activities require activity-specific authorisations; free-zone benefits are conditional."
+        ],
+        "status": "draft-research"
+      },
+      "enforcementAndPenalties": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "Penalty multiples and interest rates in research are not reconciled to current statutory text."
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Djibouti Code Général des Impôts",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official Ministry of Budget / Journal Officiel required"
+        },
+        {
+          "instrument": "Commercial Code 2010 and Investment Code",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official ANPI / Journal Officiel required"
+        }
+      ],
+      "verificationIssues": [
+        "Social-security rates conflict (13% versus 15.7%; free-zone rate also reported).",
+        "CIT terminology and filing dates need confirmation.",
+        "VAT threshold and return cadence need current DGI circulars.",
+        "Data-protection law status and AML/BO registry rules need primary validation."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "currency": "EGP",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic"
+      ],
+      "subnationalModel": {
+        "units": [
+          "27 governorates",
+          "Special Economic Zones and investment zones"
+        ],
+        "legalEffect": "National tax/labour/privacy law with zone- and activity-specific licensing/incentive regimes."
+      },
+      "businessFormation": {
+        "framework": [
+          "Companies Law No. 159/1981 (as amended)",
+          "Investment Law No. 72/2017"
+        ],
+        "authorities": [
+          "General Authority for Investment and Free Zones (GAFI)",
+          "Commercial Registry",
+          "Egyptian Tax Authority"
+        ],
+        "requirements": [
+          "Use GAFI/Commercial Registry incorporation processes; complete tax registration and activity-specific licensing. Foreign ownership and minimum capital depend on legal form and sector."
+        ],
+        "status": "draft-research"
+      },
+      "tax": {
+        "primaryLaw": [
+          "Income Tax Law No. 91/2005 (as amended)",
+          "VAT Law No. 67/2016",
+          "Annual Finance Laws"
+        ],
+        "corporateIncomeTax": {
+          "rate": 22.5,
+          "note": "Reported standard rate; oil/gas and other special sectors differ. Verify current amendments and tax base."
+        },
+        "vat": {
+          "standardRate": 14,
+          "registrationThreshold": null,
+          "note": "Reported standard rate; registration threshold and exemptions must be checked against current ETA rules."
+        },
+        "obligations": [
+          "Corporate tax return deadline and instalment schedules in research need current ETA calendar verification.",
+          "VAT filing cadence is reported monthly; confirm small-taxpayer exceptions and e-invoice obligations."
+        ],
+        "status": "draft-research"
+      },
+      "payrollAndSocialSecurity": {
+        "framework": [
+          "Labour Law No. 12/2003 (replaced/updated by Law No. 14/2025; transition and commencement to verify)",
+          "Social Insurance and Pensions Law No. 148/2019"
+        ],
+        "contributionRate": null,
+        "obligations": [
+          "Research contains materially conflicting social-insurance estimates (employer 18%/24% and employee 6%/14%). Do not calculate payroll contributions until wage caps, branches and current schedule are validated."
+        ],
+        "status": "conflicting-rate-review-required"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Law No. 14/2025 (new labour law; confirm commencement and transitional rules)",
+          "Occupational safety legislation"
+        ],
+        "obligations": [
+          "Review current new Labour Law rather than relying on 2003 law summary; validate hours, leave, termination, contracts and OHS rules."
+        ],
+        "status": "new-law-transition-review-required"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal Data Protection Law No. 151/2020",
+          "Cybercrime Law No. 175/2018",
+          "Executive Regulations Decree No. 816/2025 (reported; verify official publication)"
+        ],
+        "authorities": [
+          "Personal Data Protection Center"
+        ],
+        "obligations": [
+          "Confirm commencement and operational licensing/permit requirements, cross-border transfer approvals, DPO and breach notification rules against official executive regulations."
+        ],
+        "status": "draft-research"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering Law No. 80/2002 (as amended)"
+        ],
+        "authorities": [
+          "Egyptian Money Laundering and Terrorist Financing Combating Unit",
+          "Central Bank of Egypt"
+        ],
+        "obligations": [
+          "Confirm beneficial-owner disclosure requirements, GAFI registry scope, covered entities and current CDD/STR rules."
+        ],
+        "status": "draft-research"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Egyptian Accounting Standards",
+          "Companies Law No. 159/1981"
+        ],
+        "obligations": [
+          "Audit obligations depend on legal form and thresholds; validate auditor appointment, filing and record retention."
+        ],
+        "status": "draft-research"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Law No. 207/2020",
+          "Environmental Law No. 4/1994",
+          "Sector-specific licensing laws"
+        ],
+        "obligations": [
+          "Customs registration and activity-specific approvals; oil/gas, telecom, financial and other regulated sectors require regulator licences."
+        ],
+        "status": "draft-research"
+      },
+      "enforcementAndPenalties": {
+        "status": "unknown-needs-primary-source-review",
+        "note": "Penalty amounts, interest and surcharges require article-level verification against current laws and ETA decisions."
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Companies Law No. 159/1981",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "GAFI / official Gazette required"
+        },
+        {
+          "instrument": "Income Tax Law No. 91/2005 and VAT Law No. 67/2016",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Egyptian Tax Authority consolidated texts required"
+        },
+        {
+          "instrument": "Personal Data Protection Law No. 151/2020 and Executive Regulations",
+          "sourceUrl": null,
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "official Gazette / PDPC publication required"
+        }
+      ],
+      "verificationIssues": [
+        "Social insurance rates conflict materially; no payroll calculator values enabled.",
+        "New Labour Law 14/2025 transition/commencement must be reconciled with legacy Law 12/2003.",
+        "VAT threshold, tax filing deadlines and e-invoice scope require current ETA confirmation.",
+        "PDPL executive regulations and operational permit/registration rules require official text."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}
