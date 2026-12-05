@@ -8,7 +8,7 @@ export const useAIStore = create((set, get) => ({
   loading: false,
   error: null,
 
-  sendMessage: async (content) => {
+  sendMessage: async (content, context = {}) => {
     const userMsg = { role: 'user', content, timestamp: Date.now() };
     set((state) => ({
       messages: [...state.messages, userMsg],
@@ -18,7 +18,7 @@ export const useAIStore = create((set, get) => ({
 
     try {
       const history = get().messages.map((m) => ({ role: m.role, content: m.content }));
-      const { data } = await api.post('/ai/chat', { messages: history });
+      const { data } = await api.post('/ai/chat', { messages: history, countryCode: context.countryCode || 'ZA', locale: context.locale || 'en-ZA' });
 
       const assistantMsg = {
         role: 'assistant',
