@@ -32,8 +32,8 @@ const inputStyle = {
 export default function Settings() {
   const { catalog, preferences, providerConfigs, loading, saving, testResult, fetchCatalog, fetchSettings, savePreferences, saveProviderConfig, removeProviderConfig, testProvider } = useSettingsStore();
 
-  const [defaultProvider, setDefaultProvider] = useState('emma-i');
-  const [defaultModel, setDefaultModel]       = useState('anthropic/claude-3-haiku');
+  const [defaultProvider, setDefaultProvider] = useState('ollama-local');
+  const [defaultModel, setDefaultModel]       = useState('qwen2.5:1.5b');
   const [aiToggles, setAiToggles]             = useState({ chat: true, insights: true, risk: true, documents: true });
   const [notifications, setNotifications]     = useState({ email: true, whatsapp: false, inApp: true });
   const [expandedProvider, setExpandedProvider] = useState(null);
@@ -51,8 +51,8 @@ export default function Settings() {
 
   useEffect(() => {
     if (preferences) {
-      setDefaultProvider(preferences.default_provider || 'emma-i');
-      setDefaultModel(preferences.default_model || 'anthropic/claude-3-haiku');
+      setDefaultProvider(preferences.default_provider || 'ollama-local');
+      setDefaultModel(preferences.default_model || 'qwen2.5:1.5b');
       setAiToggles({
         chat:      preferences.chat_enabled !== false,
         insights:  preferences.auto_insights !== false,
@@ -141,7 +141,7 @@ export default function Settings() {
             <small>Which AI engine powers Emma-i across the app</small>
           </div>
           <select className="settings-select" value={defaultProvider}
-            onChange={(e) => { setDefaultProvider(e.target.value); setDefaultModel(''); }}>
+            onChange={(e) => { setDefaultProvider(e.target.value); setDefaultModel(catalog?.providers?.find(p => p.id === e.target.value)?.recommendedModel || ''); }}>
             {catalog?.providers?.map(p => (
               <option key={p.id} value={p.id}>
                 {p.name}{p.tier === 'free' ? ' — Free tier available' : ' — Paid'}
