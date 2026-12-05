@@ -7,12 +7,20 @@ import { africanJurisdictions, languageCatalogue, southAfricanOfficialLanguages 
 const router = Router();
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const complianceBatchPath = path.resolve(__dirname, '../data/compliance/africa-batch-001.json');
+const complianceBatch002Path = path.resolve(__dirname, '../data/compliance/africa-batch-002.json');
 let complianceBatch001Promise;
+let complianceBatch002Promise;
 const getComplianceBatch001 = () => {
   if (!complianceBatch001Promise) {
     complianceBatch001Promise = readFile(complianceBatchPath, 'utf8').then((raw) => JSON.parse(raw));
   }
   return complianceBatch001Promise;
+};
+const getComplianceBatch002 = () => {
+  if (!complianceBatch002Promise) {
+    complianceBatch002Promise = readFile(complianceBatch002Path, 'utf8').then((raw) => JSON.parse(raw));
+  }
+  return complianceBatch002Promise;
 };
 
 // Read-only catalogue endpoints. They do not modify or replace existing compliance modules.
@@ -37,6 +45,27 @@ router.get('/languages', (_req, res) => res.json({
   data: languageCatalogue,
   note: 'This is a language catalogue, not a claim of complete UI or legal translation coverage.',
 }));
+
+router.get('/compliance/batches/002', async (_req, res, next) => {
+  try {
+    const batch = await getComplianceBatch002();
+    return res.json({ success: true, data: batch });
+  } catch (error) {
+    return next(error);
+  }
+});
+
+router.get('/countries/:code/compliance-batch-002', async (req, res, next) => {
+  try {
+    const code = String(req.params.code || '').toUpperCase();
+    const batch = await getComplianceBatch002();
+    const country = batch.countries.find((item) => item.code === code);
+    if (!country) return res.status(404).json({ success: false, error: 'Research profile not found in batch 002' });
+    return res.json({ success: true, data: country });
+  } catch (error) {
+    return next(error);
+  }
+});
 
 router.get('/compliance/batches/001', async (_req, res, next) => {
   try {

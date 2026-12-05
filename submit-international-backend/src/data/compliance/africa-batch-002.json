@@ -1,0 +1,930 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-002",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Research draft only. Production activation requires clause-level review of current primary law, commencement, amendments, territorial scope, regulator guidance, filing form, deadline, enforcement and penalty. Null means not verified; do not infer.",
+  "countries": [
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "officialWorkingLanguageForLegalSources": [
+        "Kirundi",
+        "French"
+      ],
+      "currency": "BIF",
+      "subnationalModel": {
+        "units": "Provinces, communes and collines",
+        "legalEffect": "Core company, income tax, VAT, employment, social security, AML and data rules are national. Local authorities administer local taxes, premises, construction, market and activity permissions; verify commune-specific instruments.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "commune",
+          "colline",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No province-level corporate income tax variation identified; commune-level duties and licences require a local schedule."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence de Développement du Burundi (ADB)",
+          "Office Burundais des Recettes (OBR)",
+          "Registre du Commerce"
+        ],
+        "framework": [
+          "Law No. 1/09 of 3 May 2011 on private and state-participated companies",
+          "OHADA does not apply to Burundi; national company law governs"
+        ],
+        "requirements": [
+          "Select permitted legal form and register the company with the competent commercial registry through the business-development/registration process.",
+          "Obtain tax registration and taxpayer identification; OBR states any person undertaking commercial or other activity potentially creating tax obligations must register.",
+          "Cooperatives use the national cooperative promotion/regulation authority rather than the ordinary company route.",
+          "Complete activity-specific authorisations and municipal premises permits before commencing regulated operations."
+        ],
+        "sourceUrls": [
+          "https://investburundi.bi/reglementation/",
+          "https://infocommerce.obr.bi/objective/1011?l=en",
+          "https://www.obr.bi/index.php/lois-et-reglements"
+        ],
+        "status": "national-company-law-and-tax-registration-identified-operational-forms-and-deadlines-pending"
+      },
+      "tax": {
+        "authority": "Office Burundais des Recettes (OBR)",
+        "primaryLaw": [
+          "General Tax Code",
+          "Law No. 1/02 of 24 January 2013 on income taxes, as amended",
+          "Law No. 1/12 of 29 July 2013 on VAT, as amended",
+          "Annual Finance Laws; OBR currently lists the 2026/2027 budget law No. 1/10 of 30 June 2026"
+        ],
+        "corporateIncomeTax": {
+          "headlineRate": "30% (secondary tax atlas; verify against current consolidated statute and 2026/27 amendments before production)",
+          "sourceUrls": [
+            "https://www.a-tla.org/country/burundi",
+            "https://www.obr.bi/index.php/lois-et-reglements"
+          ]
+        },
+        "vat": {
+          "rates": [
+            {
+              "type": "standard",
+              "rate": "18%"
+            },
+            {
+              "type": "intermediate",
+              "rate": "10%",
+              "scope": "Specified food imports, locally processed agricultural products and agricultural inputs under the VAT statute"
+            },
+            {
+              "type": "zero",
+              "scope": "Exports and qualifying international transport"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.obr.bi/images/PDF/Loi_num_1_12_du_29_juillet_TVA_LOI_copy.pdf"
+          ],
+          "note": "The VAT statute's 18%, 10% and zero rates are evidenced in the published law; confirm all subsequent amendments and current product classifications."
+        },
+        "obligations": [
+          "OBR's laws page lists the 2026/2027 Budget Law and prior 2025/2026 amendment; the live tax calendar must be rebuilt from these enactments, not copied from an older tax guide.",
+          "Income tax, VAT, withholding, customs and local taxes apply according to taxpayer category and transactions.",
+          "VAT-registered persons must issue compliant invoices, maintain separate VAT accounting and observe input-credit restrictions. The published VAT text penalises invoice failures by loss of deduction and a 5% fine on the undeclared tax in the cited provision; check amendments before applying."
+        ],
+        "sourceUrls": [
+          "https://www.obr.bi/index.php/lois-et-reglements",
+          "https://www.obr.bi/images/PDF/Loi_num_1_12_du_29_juillet_TVA_LOI_copy.pdf"
+        ],
+        "status": "primary-tax-laws-and-2026-27-finance-update-identified-current-full-rate-and-return-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authority": "Institut National de Sécurité Sociale (INSS); OBR for payroll taxes",
+        "requirements": [
+          "Register employer and covered workers with INSS under the social security framework.",
+          "Withhold and remit employee income tax and employer payroll obligations under current tax law.",
+          "Contribution rates, ceilings, declaration periodicity, due dates and employee categories must be taken from current INSS/OBR schedules; not asserted here."
+        ],
+        "sourceUrls": [
+          "https://www.obr.bi/index.php/lois-et-reglements"
+        ],
+        "status": "registration-and-contribution-schedule-verification-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Law No. 1/11 of 24 November 2020 revising the Labour Code (Decree-Law No. 1/037 of 7 July 1993)"
+        ],
+        "requirements": [
+          "Apply current labour code rules to employment contracts, wages, working time, rest, leave, termination, worker representation and labour inspection.",
+          "Map workplace health, safety, occupational injury and employer reporting requirements from current implementing instruments."
+        ],
+        "sourceUrls": [
+          "https://investburundi.bi/reglementation/"
+        ],
+        "enforcement": [
+          "Labour administration and labour inspectorate"
+        ],
+        "status": "2020-revised-code-identified-full-article-and-sanction-extraction-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal-data protection framework: specific current national act not verified in primary sources reviewed for this batch"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not assume GDPR-equivalent duties or create a fictitious regulator. Legal basis, registration, breach notification, cross-border transfer and cybersecurity duties require primary-source confirmation."
+        ],
+        "status": "primary-law-and-authority-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT legislation and EAC/COMESA-related commitments; current consolidated national AML statute not verified in this pass"
+        ],
+        "authority": "Financial Intelligence Unit / competent national financial supervisors (official current designation and name to verify)",
+        "requirements": [
+          "Financial institutions and other obliged entities should be mapped for risk assessment, CDD/KYC, beneficial-owner identification, PEP screening, record retention and suspicious transaction reporting only after confirming current national enactment and regulator instructions."
+        ],
+        "status": "national-law-current-text-authority-and-beneficial-owner-register-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "National accounting and company law; applicable regional accounting commitments require confirmation"
+        ],
+        "requirements": [
+          "Determine applicable accounting standards, statutory books, annual accounts, filing/publication, audit triggers and record-retention periods by entity type and size. Do not apply OHADA SYSCOHADA merely because neighbouring states are OHADA members."
+        ],
+        "status": "primary-accounting-and-audit-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "requirements": [
+          "EAC and COMESA trade arrangements and national customs law apply according to Burundi's membership and the transaction; confirm current tariff schedules and rules of origin.",
+          "Environmental, mining, financial services, insurance, telecoms, health, construction and import/export activities require sector-specific permits.",
+          "The OBR lists a national prohibition on importation, manufacture, commercialisation and use of plastic bags and other packaging under Decree No. 100/99 of 8 August 2018; product and exemption scope should be verified before enforcement logic is generated."
+        ],
+        "sourceUrls": [
+          "https://www.obr.bi/index.php/lois-et-reglements"
+        ],
+        "status": "sector-permit-and-customs-code-mapping-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "OBR audits, reassessments, tax collection and statutory tax penalties.",
+          "Labour inspection and employment-law sanctions.",
+          "INSS contribution recovery.",
+          "Sectoral licensing and environmental enforcement."
+        ],
+        "penaltyValues": null,
+        "note": "Only the specific VAT invoice penalty noted above is surfaced from the statute; no general penalty schedule is inferred.",
+        "status": "article-level-penalty-matrix-pending"
+      },
+      "localisation": {
+        "administrativeLanguage": [
+          "Kirundi",
+          "French"
+        ],
+        "translationStatus": "No certified legal translation asserted."
+      },
+      "researchStatus": "in-progress",
+      "openVerificationItems": [
+        "Download and reconcile full 2026/2027 Finance Law with the consolidated CGI and VAT law; identify effective dates and transitional rules.",
+        "Confirm current corporate income tax rates, minimum tax, turnover thresholds and filing calendar.",
+        "Verify INSS employer/employee contribution rates, ceilings and due dates from official current schedules.",
+        "Extract 2020 Labour Code amendment, decrees, minimum wage and OHS rules.",
+        "Identify any enacted personal-data protection/cybersecurity statute and competent authority.",
+        "Obtain current AML/CFT statute, FIU rules, beneficial ownership disclosure and sector-supervisor instructions.",
+        "Confirm statutory accounting/audit standards and retention.",
+        "Build commune-specific taxes, permits and fees."
+      ]
+    },
+    {
+      "code": "CV",
+      "name": "Cabo Verde",
+      "officialWorkingLanguageForLegalSources": [
+        "Portuguese"
+      ],
+      "currency": "CVE",
+      "subnationalModel": {
+        "units": "22 municipalities across 9 inhabited islands",
+        "legalEffect": "Core corporate, tax, labour, social-security, data-protection and AML laws are national. Municipal licensing, urban planning, construction, sanitation, occupation of public space, local fees and tourism-related permissions can differ by municipality/island.",
+        "jurisdictionCaptureRequired": [
+          "island",
+          "municipality",
+          "parishOrLocality",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No municipal corporate income tax variation asserted; local by-laws and licensing schedules must be captured per municipality."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Portal Único / Casa do Cidadão",
+          "Commercial Registry (Registo Comercial)",
+          "Direção Nacional de Receitas do Estado (DNRE)"
+        ],
+        "framework": [
+          "Commercial companies legislation",
+          "Commercial registry legislation",
+          "Investment Law and Tax Benefits Code"
+        ],
+        "requirements": [
+          "Company formation is available online through the government Portal Único, from name approval to commercial registration and issuance of official documents.",
+          "Obtain NIF; government guidance describes tax identification as a prerequisite for incorporation, legalisation and operation.",
+          "Complete declaration of commencement of activity and register with relevant tax, labour and INPS systems; regulated sectors require additional licences.",
+          "The TradeInvest company formation guide lists commercial registry, publication of statutes, tax declaration, social security and labour registration as subsequent formalities; validate current portal workflow before operationalising."
+        ],
+        "sourceUrls": [
+          "https://govt.cv/en/empresas-e-negocios",
+          "https://www.gov.cv/en/registo-nif",
+          "https://www.cvtradeinvest.cv/assets/files/INFORMAO-CONSTITUIO-DE-EMPRESA_ENG-.pdf"
+        ],
+        "status": "government-one-stop-formation-and-NIF-guidance-verified"
+      },
+      "tax": {
+        "authority": "Direção Nacional de Receitas do Estado (DNRE)",
+        "primaryLaw": [
+          "Código do Imposto sobre o Rendimento das Pessoas Coletivas (IRPC) / IUR framework and amendments",
+          "VAT Code and Decree-Law 47/2024 on mandatory e-Fatura from 2025",
+          "General Tax Code and annual budget/finance amendments",
+          "REMPE special regime for micro and small enterprises"
+        ],
+        "corporateIncomeTax": {
+          "rates": null,
+          "note": "Rates and taxable bases must be extracted from current IUR/IRPC code and subsequent Law 82/IX/2024 amendments; do not copy historic rates without effective-date checks.",
+          "sourceUrls": [
+            "https://sigacv.cv/en/recursos-fiscais"
+          ]
+        },
+        "vat": {
+          "rates": null,
+          "registrationThreshold": null,
+          "note": "Current VAT rates, exemptions, thresholds and filing periods require clause-level extraction from the updated VAT Code and 2024 amendments. The SIGA portal lists Decree-Law 47/2024 making e-Fatura mandatory from 2025."
+        },
+        "obligations": [
+          "Use e-Fatura requirements for in-scope taxpayers from the 2025 commencement date; determine covered taxpayers, exemptions, software certification and transition rules from Decree-Law 47/2024.",
+          "Assess eligibility for REMPE micro/small enterprise regime; eligibility and tax treatment are not interchangeable with ordinary VAT/IRPC registration.",
+          "Maintain compliant invoices, tax records, returns and payments under the current DNRE calendar."
+        ],
+        "sourceUrls": [
+          "https://sigacv.cv/en/recursos-fiscais"
+        ],
+        "status": "e-invoicing-law-and-tax-code-inventory-identified-rates-and-calendar-extraction-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authority": "Instituto Nacional de Previdência Social (INPS)",
+        "requirements": [
+          "Register employer and covered employees with INPS and report remuneration under the applicable social protection regime.",
+          "INPS states contributions must be paid by the 15th of the month following the month concerned; if the 15th is a weekend or public holiday, payment is due the next working day.",
+          "Employer must withhold the worker share and remit total contributions using the INPS collection document; current rates and contribution bases must be read from the current INPS table."
+        ],
+        "sourceUrls": [
+          "https://inps.cv/pagamento-2/"
+        ],
+        "status": "payment-deadline-verified-contribution-rates-and-coverage-rules-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Decree-Legislative No. 5/2007 approving the Cabo Verde Labour Code, as amended",
+          "Occupational health and safety legislation and Labour Inspectorate statute"
+        ],
+        "requirements": [
+          "Apply Labour Code requirements to contracts, working time, leave, wages, discipline, termination and collective relations.",
+          "IGT publishes current labour legislation and OHS instruments, including workplace safety requirements and construction-site safety planning/coordination rules.",
+          "Sector-specific worksite and construction OHS obligations should be triggered by activity and site."
+        ],
+        "sourceUrls": [
+          "https://igt.gov.cv/legislacao",
+          "https://www.mf.gov.cv/web/mf/legislacao-sobre-a-organica/-/document_library/Zv3JbeqlHg4p/view_file/4153941"
+        ],
+        "enforcement": [
+          "Inspeção-Geral do Trabalho"
+        ],
+        "status": "official-code-and-inspectorate-inventory-identified-full-amendment-and-sanction-review-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 133/V/2001 on personal data protection, amended by Law No. 41/VIII/2013",
+          "Law No. 42/VIII/2013 establishing the CNPD, amended by Law No. 120/IX/2021",
+          "Law No. 121/IX/2021 amending the general data protection regime"
+        ],
+        "authority": "Comissão Nacional de Protecção de Dados (CNPD)",
+        "requirements": [
+          "Personal-data processing is subject to transparency, data-subject rights and prior notification/authorisation or registration where the law requires.",
+          "CNPD has investigative and inspection powers and may order blocking, erasure/destruction or temporary/permanent prohibition of processing; it authorises or registers processing and specified international transfers/interconnections.",
+          "The current CNPD website lists controller obligations including security, incident reporting, processing records and impact assessments; validate each duty against statute and regulations before creating deadlines."
+        ],
+        "sourceUrls": [
+          "https://www.cnpd.cv/legislacao/",
+          "https://www.cnpd.cv/wp-content/uploads/2025/03/Lei-120.IX_.2021-alteracao-Lei-42.VIII_.2013.pdf",
+          "https://www.cnpd.cv/obrigacoes/"
+        ],
+        "status": "primary-statutes-and-regulator-powers-verified-operational-deadlines-require-article-review"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "National AML/CFT legislation and implementing regulations; Cabo Verde is within GIABA framework"
+        ],
+        "authority": "Banco de Cabo Verde and sector-specific supervisors; national FIU designation and registry scope require confirmation",
+        "requirements": [
+          "Financial and designated non-financial businesses must be mapped for customer due diligence, beneficial-owner identification, PEP/sanctions screening, record retention, ongoing monitoring and suspicious transaction reporting according to sector rules.",
+          "BCV publishes national AML/CFT legislation and regulatory measures for financial-market operators; apply the correct supervisor-specific instrument."
+        ],
+        "sourceUrls": [
+          "https://www.bcv.cv/pt/Supervisao/Mercado%20de%20Capitais/AGMVM/Paginas/AGMVM-EC.aspx"
+        ],
+        "status": "framework-and-sector-supervisor-source-identified-national-law-and-deadline-matrix-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial companies legislation",
+          "National accounting and statutory audit framework"
+        ],
+        "requirements": [
+          "Map annual accounts, accounting standards, audit thresholds, publication and retention by company form and regulated sector; current numeric thresholds not asserted."
+        ],
+        "sourceUrls": [
+          "https://sigacv.cv/en/recursos-fiscais"
+        ],
+        "status": "accounting-audit-thresholds-and-filing-dates-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "requirements": [
+          "Customs duties and procedures under national customs legislation and ECOWAS/CPLP trade arrangements as applicable.",
+          "Environmental licensing and impact assessment for prescribed projects; tourism, fisheries, maritime, aviation, construction, financial services, telecoms and health activities require sector permissions.",
+          "Municipal urban planning, building, sanitation, public-space occupation and local commercial permits can differ by island/municipality."
+        ],
+        "status": "sector-and-municipality-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DNRE tax audits, assessments, late payment and e-invoicing enforcement.",
+          "IGT labour inspection and employment/OHS sanctions.",
+          "INPS contribution recovery.",
+          "CNPD investigation, corrective orders, restrictions on processing and statutory sanctions.",
+          "Financial-sector AML supervision and criminal enforcement."
+        ],
+        "penaltyValues": null,
+        "status": "article-level-tax-labour-data-and-AML-penalty-matrix-pending"
+      },
+      "localisation": {
+        "administrativeLanguage": [
+          "Portuguese"
+        ],
+        "translationStatus": "No certified English legal translation asserted."
+      },
+      "researchStatus": "in-progress",
+      "openVerificationItems": [
+        "Extract current IUR/IRPC and VAT rates, thresholds, filing/payment due dates and penalties from current consolidated legislation.",
+        "Inspect Decree-Law 47/2024 full e-Fatura rules and software/issuer scope.",
+        "Current INPS contribution rates, ceilings and employee categories.",
+        "Labour Code amendments, minimum wage, OHS regulations and administrative fine schedule.",
+        "CNPD statute amendments, current regulations, transfer authorisations and breach-reporting deadlines.",
+        "AML law, FIU identity, beneficial-owner register and sector-specific reporting deadlines.",
+        "Accounting/audit thresholds, filing/publication dates and retention.",
+        "Municipality-specific permit and fee matrices."
+      ]
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "officialWorkingLanguageForLegalSources": [
+        "French",
+        "English"
+      ],
+      "currency": "XAF",
+      "subnationalModel": {
+        "units": "10 regions, subdivided into divisions and subdivisions; special status for North-West and South-West regions",
+        "legalEffect": "Tax law is national but includes a distinct local taxation book and council taxes/fees. Regional and council authorities administer land, building, trade, hygiene, market, occupation and other local permits. Cameroon has English-speaking common-law regions and French-speaking civil-law regions; applicable court/procedure context and local administration must be captured.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "division",
+          "subdivision",
+          "council",
+          "businessAddress",
+          "languageOfProceeding",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Do not infer separate regional tax codes; capture national General Tax Code Book III/local taxation and council by-laws and regionally administered permits."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Centres de Formalités de Création d'Entreprises (CFCE/CFE)",
+          "Commercial Registry",
+          "Ministry of Finance / DGI",
+          "CNPS"
+        ],
+        "framework": [
+          "OHADA Uniform Act relating to Commercial Companies and Economic Interest Groups",
+          "OHADA Uniform Act on General Commercial Law",
+          "National investment and sector laws"
+        ],
+        "requirements": [
+          "Register through competent CFE/CFCE and commercial registry; complete statistical registration and obtain taxpayer identification.",
+          "Ministry of Finance guidance lists registry deposit, trade-register registration, statistical registration, NSIF/CNPS declaration of existence, labour declaration and legal-notice publication.",
+          "Tax registration is required within 15 working days after start of activities; significant business or address changes must also be declared within 15 working days under Section M1 of the 2026 General Tax Code.",
+          "Regulated activity licences are additional to company incorporation."
+        ],
+        "sourceUrls": [
+          "https://minfi.gov.cm/en/formalities-for-setting-up-an-enterprise-in-cameroon/",
+          "https://impots.cm/en/documents",
+          "https://impots.cm/sites/default/files/documents/CODE%20GENERAL%20DES%20IMPOTS%202026%20DGI%20VERSION%20ANGLAISE.pdf"
+        ],
+        "status": "official-formation-guidance-and-2026-tax-registration-deadline-verified"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts (DGI), Ministry of Finance; customs authority for border taxes",
+        "primaryLaw": [
+          "General Tax Code, official DGI edition updated 1 January 2026",
+          "Finance Law No. 2025/012 of 17 December 2025 for FY2026",
+          "Law No. 2024/020 of 23 December 2024 on local taxation, incorporated in Book III"
+        ],
+        "corporateIncomeTax": {
+          "rates": null,
+          "note": "The 2026 CGI is the controlling source; rates, minimum tax and surtaxes depend on regime, turnover and sector. Extract exact provisions rather than relying on historic 38.5% summaries.",
+          "sourceUrls": [
+            "https://www.impots.cm/en/documents",
+            "https://impots.cm/sites/default/files/documents/CODE%20GENERAL%20DES%20IMPOTS%202026%20DGI%20VERSION%20ANGLAISE.pdf"
+          ]
+        },
+        "vat": {
+          "rates": null,
+          "note": "Use the 2026 CGI for VAT rate, additional council tax, exemptions, withholding and return deadlines; do not rely on older secondary summaries."
+        },
+        "obligations": [
+          "Tax registration within 15 working days of commencement; declare material changes and change of business location within 15 working days (2026 CGI Section M1).",
+          "Taxpayers are classified by tax regime and turnover; the 2026 CGI sets the comprehensive tax system thresholds at under XAF 50 million for commercial/industrial/handicraft/agro-pastoral activity and under XAF 30 million for liberal professions, with actual-earnings regimes above the relevant limits, subject to statutory exceptions.",
+          "The 2026 CGI includes a Book III local tax system; business licence tax and additional council charges must be modelled as local-tax obligations with turnover bands and council recipients.",
+          "DGI issued an order dated 5 January 2026 specifying private companies, public enterprises, mixed companies and non-profits required to withhold VAT and income-tax instalments during 2026."
+        ],
+        "sourceUrls": [
+          "https://impots.cm/sites/default/files/documents/CODE%20GENERAL%20DES%20IMPOTS%202026%20DGI%20VERSION%20ANGLAISE.pdf",
+          "https://www.impots.cm/sites/default/files/documents/arr%C3%AAt%C3%A9%20RTS%202026%20VF.pdf"
+        ],
+        "status": "2026-official-tax-code-and-withholding-order-identified-full-rate-calendar-extraction-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authority": "Caisse Nationale de Prévoyance Sociale (CNPS); DGI for PAYE/IRPP",
+        "requirements": [
+          "Employer must register with CNPS from commencement; online pre-registration must be confirmed at a social-security centre within 30 days.",
+          "Register all permanent, seasonal, temporary and occasional workers within eight days of recruitment.",
+          "Electronically declare monthly employees and wages by the 15th of the following month; pay contributions within 15 days following the month concerned under current CNPS guidance.",
+          "Employer is responsible for calculating and paying both employer and employee shares; family benefit rates vary by scheme (general 7%, agricultural 5.65%, private education 3.70%, domestic 7% as listed by CNPS). Pension and occupational-risk contribution rates require the current CNPS schedule."
+        ],
+        "sourceUrls": [
+          "https://www.cnps.cm/en/employeurs/regles-generales-pour-les-employeurs1.html",
+          "https://www.cnps.cm/fr/component/content/article/employeurs.html?Itemid=203&catid=25"
+        ],
+        "status": "registration-eight-day-worker-affiliation-and-monthly-deadlines-verified-rates-branch-breakdown-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Law No. 92/007 of 14 August 1992 Labour Code and implementing decrees",
+          "Occupational health and safety provisions and sectoral regulations"
+        ],
+        "requirements": [
+          "Written and legally compliant employment arrangements, payroll, working time, leave, wage, termination, collective relations and employee records.",
+          "Employers must ensure safe and healthy working conditions and implement preventive measures; labour inspection and CNPS can inspect relevant employer duties.",
+          "Map statutory minimum wage, work permits for foreign workers, workplace medical services, accident reporting and sector OHS requirements from current decrees."
+        ],
+        "enforcement": [
+          "Ministry of Labour and Social Security; labour inspectors; CNPS"
+        ],
+        "status": "framework-identified-full-current-amendment-and-penalty-review-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "No comprehensive general personal-data protection statute confirmed in the primary official sources reviewed; sectoral telecoms, cybercrime and confidentiality rules may apply"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not publish GDPR-style controller deadlines or claim a national data protection authority without verifying enacted law. Map cybercrime, electronic communications, banking confidentiality, health records and cross-border data restrictions by sector."
+        ],
+        "status": "general-data-protection-law-and-authority-verification-required"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "CEMAC regional AML/CFT framework, including Regulation No. 01/CEMAC/UMAC/CM of 11 April 2016 and subsequent amendments/updates; national implementation and sector rules"
+        ],
+        "authority": "Agence Nationale d'Investigation Financière (ANIF) Cameroon and sector supervisors",
+        "requirements": [
+          "Obliged entities must be mapped for risk-based CDD, beneficial-owner identification, PEP/sanctions checks, record retention, internal controls, suspicious transaction reporting and group-wide controls.",
+          "Use CEMAC regional instruments and current national ANIF guidance; verify current beneficial-owner register obligations and the current regional AML text before enabling deadlines."
+        ],
+        "status": "regional-framework-and-authority-identified-current-amendments-and-sector-matrix-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Act on Accounting Law and Financial Reporting (AUDCIF/SYSCOHADA)",
+          "Decree No. 2025/076 of 20 March 2025 amending implementation of OHADA accounting system and statistical/tax return"
+        ],
+        "requirements": [
+          "OHADA accounting systems are made mandatory throughout Cameroon by Decree 2025/076; actual-earnings taxpayers fall under the normal system, while smaller categories follow applicable simplified systems.",
+          "Prepare statutory accounts, tax/statistical return package and audit where required by OHADA company law, entity type and thresholds.",
+          "Record-retention, publication and audit threshold details require clause-level extraction."
+        ],
+        "sourceUrls": [
+          "https://www.prc.cm/files/b4/a7/5e/163e1fde99d7ea03e8e2be4bc6e6a669.pdf",
+          "https://www.ohada.org/en/uniform-acts/"
+        ],
+        "status": "2025-accounting-decree-verified-detailed-audit-thresholds-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "requirements": [
+          "CEMAC customs code/common external tariff, customs declarations, valuation, origin and import/export controls.",
+          "Environmental framework law, environmental and social impact assessment, pollution, waste, water and sector permits apply to prescribed activities.",
+          "Mining, oil and gas, forestry, banking, insurance, telecoms, construction, health, transport and public procurement require additional licences.",
+          "Council-level business licence tax, local development tax, additional council tax and local permits must be location-specific."
+        ],
+        "status": "regional-customs-and-local-tax-system-identified-sector-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI audit, reassessment, tax collection, late-payment interest and penalties under the 2026 CGI and Tax Procedure Manual.",
+          "CNPS contribution audits, recovery and surcharges for late/missing declarations.",
+          "Labour inspectorate enforcement and labour-court processes.",
+          "ANIF/CEMAC AML supervisory measures and criminal prosecution.",
+          "Environmental and sector regulators and councils enforce permits and local taxes."
+        ],
+        "penaltyValues": null,
+        "status": "2026-tax-penalty-and-sector-specific-sanction-matrix-pending"
+      },
+      "localisation": {
+        "administrativeLanguage": [
+          "French",
+          "English"
+        ],
+        "translationStatus": "The DGI publishes an English 2026 tax code version; other official legal sources may be French. Legal translation status must be tracked per instrument."
+      },
+      "researchStatus": "in-progress",
+      "openVerificationItems": [
+        "Extract exact 2026 corporate tax, VAT, withholding, business licence and local tax rates/thresholds/due dates and penalties.",
+        "Reconcile Finance Law 2026 and 5 January 2026 withholding order with CGI.",
+        "CNPS current contribution rates by branch, ceilings, late charges and employer annual self-regulation.",
+        "Consolidate Labour Code amendments, minimum wage, foreign worker permits, OHS and sanctions.",
+        "Confirm general data-protection law status and sector-specific data/cyber requirements.",
+        "Current CEMAC AML regulation, national ANIF instructions and beneficial-owner registry scope.",
+        "OHADA audit triggers, annual filing and retention.",
+        "Regional and council-level licences/fees, especially in NW/SW and special-status localities."
+      ]
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "officialWorkingLanguageForLegalSources": [
+        "French",
+        "Sango"
+      ],
+      "currency": "XAF",
+      "subnationalModel": {
+        "units": "Prefectures, sub-prefectures and communes",
+        "legalEffect": "Core business, tax, labour, social security and company law are national, with OHADA and CEMAC regional instruments. Local authority permits and fees may vary by commune and locality; security/access and administrative capacity may affect practical procedures but do not change statutory law.",
+        "jurisdictionCaptureRequired": [
+          "prefecture",
+          "subprefecture",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No prefecture-level corporate tax differences asserted; local permits/fees require municipality-specific primary evidence."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Guichet Unique de Formalités des Entreprises (GUFE RCA)",
+          "Commercial Registry (RCCM)",
+          "Direction Générale des Impôts et des Domaines"
+        ],
+        "framework": [
+          "OHADA Uniform Act relating to Commercial Companies and Economic Interest Groups",
+          "OHADA Uniform Act on General Commercial Law",
+          "Law No. 16.006 on the Commercial Code of the Central African Republic",
+          "Investment Charter, Law No. 18.006"
+        ],
+        "requirements": [
+          "Use GUFE for business formalities and obtain RCCM registration and tax identification.",
+          "OHADA harmonises company forms and commercial registration; the national Commercial Code and Investment Charter supplement regional rules.",
+          "Complete tax registration, employer registration and sector permits; mining, forestry, transport and other regulated activities require separate licences."
+        ],
+        "sourceUrls": [
+          "https://gufe-rca.org/actualites-annonces/textes-juridiques/",
+          "https://www.ohada.org/en/uniform-acts/"
+        ],
+        "status": "GUFE-legal-library-and-OHADA-framework-verified-operational-filing-steps-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts et des Domaines (DGID); customs authority",
+        "primaryLaw": [
+          "General Tax Code (Code Général des Impôts)",
+          "Finance Law 2026, published 29 December 2025",
+          "CEMAC tax and customs instruments"
+        ],
+        "corporateIncomeTax": {
+          "rates": null,
+          "note": "2026 Finance Law is published by the Ministry of Finance, but exact corporate tax rates and amendments must be extracted from the complete Finance Law and current consolidated CGI before production.",
+          "sourceUrls": [
+            "https://finances.gouv.cf/finances/les-lois-de-finances-ldf",
+            "https://gufe-rca.org/actualites-annonces/textes-juridiques/"
+          ]
+        },
+        "vat": {
+          "rates": null,
+          "thresholds": null,
+          "note": "Do not assume historic CEMAC VAT headline rates; verify current RCA CGI, Finance Law 2026 and taxpayer regime."
+        },
+        "obligations": [
+          "The Ministry of Finance published the 2026 Finance Law on 29 December 2025; it is the mandatory annual amendment layer for tax obligations.",
+          "Taxpayer identification, filing regime, withholding, VAT, payroll taxes, business licence and local tax obligations must be drawn from the current CGI and 2026 Finance Law.",
+          "The GUFE legal library identifies the CGI, Customs Code and Investment Charter as key business texts."
+        ],
+        "sourceUrls": [
+          "https://finances.gouv.cf/finances/les-lois-de-finances-ldf",
+          "https://gufe-rca.org/actualites-annonces/textes-juridiques/"
+        ],
+        "status": "2026-finance-law-and-code-library-identified-tax-rates-and-calendar-extraction-required"
+      },
+      "payrollAndSocialSecurity": {
+        "authority": "Caisse Nationale de Sécurité Sociale (CNSS RCA); tax authority for payroll withholding",
+        "requirements": [
+          "Register employer and covered workers with CNSS under the national Social Security Code.",
+          "Apply statutory employer and employee contributions, payroll tax withholding and workplace injury/benefit rules.",
+          "Contribution rates, ceilings, filing frequency, payment due dates and penalties are not asserted until confirmed from current CNSS schedules and social security legislation."
+        ],
+        "sourceUrls": [
+          "https://gufe-rca.org/actualites-annonces/textes-juridiques/"
+        ],
+        "status": "social-security-code-identified-rates-and-operational-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Central African Labour Code and implementing decrees; exact current consolidated edition to be obtained from GUFE legal library"
+        ],
+        "requirements": [
+          "Map employment contracts, wages, working time, leave, termination, worker representation, labour inspection and OHS obligations from the current Labour Code.",
+          "Apply workplace safety, occupational injury reporting and sector-specific controls; mining, forestry, construction and transport require enhanced risk review."
+        ],
+        "enforcement": [
+          "Labour inspectorate and competent ministries"
+        ],
+        "status": "code-library-identified-consolidated-text-and-sanctions-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "General data protection law and competent supervisory authority not confirmed in primary sources reviewed"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not assume a GDPR-style national law. Check constitutional privacy, telecoms, cybercrime, banking and health-sector rules; identify any enacted general data protection statute and commencement instrument before creating compliance tasks."
+        ],
+        "status": "primary-law-and-regulator-verification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "CEMAC regional AML/CFT framework and national implementing laws"
+        ],
+        "authority": "Agence Nationale d'Investigation Financière (ANIF RCA) / current official designation to verify",
+        "requirements": [
+          "Map regulated entities and designated non-financial businesses for risk assessment, customer due diligence, beneficial-owner identification, record retention, transaction monitoring and suspicious transaction reporting under current CEMAC and national rules.",
+          "Beneficial ownership register filing scope, access and deadlines remain unverified."
+        ],
+        "status": "regional-framework-identified-national-current-instruments-and-BO-register-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA AUDCIF/SYSCOHADA",
+          "OHADA company law and statutory audit rules"
+        ],
+        "requirements": [
+          "Maintain accounts and annual financial statements under applicable OHADA accounting system; statutory auditor appointment depends on company form, public-interest status and thresholds.",
+          "Map filing/publication and retention requirements by legal form and size; do not substitute local tax rules for OHADA financial reporting."
+        ],
+        "sourceUrls": [
+          "https://www.ohada.org/en/uniform-acts/"
+        ],
+        "status": "OHADA-framework-verified-thresholds-and-filing-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "requirements": [
+          "CEMAC customs code and common external tariff for import/export, valuation, origin and restricted goods.",
+          "National Environmental Code and environmental impact assessment for prescribed projects; forestry, mining, oil, water, wildlife, transport and construction have sector-specific controls.",
+          "Investment incentives under Law No. 18.006 are conditional and must be checked against eligible investment, approval and duration provisions.",
+          "GUFE publishes Law No. 09.005 Mining Code and Law No. 20.026 Wildlife and Protected Areas Management Code."
+        ],
+        "sourceUrls": [
+          "https://gufe-rca.org/actualites-annonces/textes-juridiques/"
+        ],
+        "status": "sector-code-inventory-identified-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGID tax audit, reassessment, recovery and penalties under CGI/Finance Law.",
+          "CNSS assessment and contribution recovery.",
+          "Labour inspection and employment sanctions.",
+          "ANIF/CEMAC AML supervision and criminal enforcement.",
+          "Customs, environmental, mining and forestry regulator enforcement."
+        ],
+        "penaltyValues": null,
+        "status": "article-level-tax-labour-social-security-and-sector-penalty-matrix-pending"
+      },
+      "localisation": {
+        "administrativeLanguage": [
+          "French",
+          "Sango"
+        ],
+        "translationStatus": "No certified English legal translation asserted."
+      },
+      "researchStatus": "in-progress",
+      "openVerificationItems": [
+        "Download and analyse complete 2026 Finance Law and current consolidated CGI; extract rates, thresholds, forms, deadlines and penalties.",
+        "Verify VAT regime and CEMAC amendments.",
+        "Obtain current Social Security Code and CNSS rates/ceilings/calendar.",
+        "Obtain current consolidated Labour Code, OHS regulations and fine schedule.",
+        "Verify existence/status of national data protection law and authority.",
+        "Current CEMAC AML regulation, national implementing act, ANIF mandate and BO register.",
+        "OHADA audit thresholds and financial-statement filing deadlines.",
+        "Municipal permits and local taxes; sectoral licensing for mining, forestry, transport and petroleum."
+      ]
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "officialWorkingLanguageForLegalSources": [
+        "French",
+        "Arabic"
+      ],
+      "currency": "XAF",
+      "subnationalModel": {
+        "units": "23 provinces, departments and communes",
+        "legalEffect": "Tax, company, labour and social-security law is national, with OHADA and CEMAC regional instruments. Provincial and municipal authorities administer land, construction, market, occupation, sanitation and local permissions; municipal fees and local procedures can vary.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "department",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No province-level corporate tax differences asserted; local taxes/permits need commune-specific evidence."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence Nationale des Investissements et des Exportations (ANIE) / Guichet Unique",
+          "Registre du Commerce et du Crédit Mobilier (RCCM)",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "OHADA Uniform Act relating to Commercial Companies and Economic Interest Groups",
+          "OHADA Uniform Act on General Commercial Law",
+          "Chadian commercial and investment legislation"
+        ],
+        "requirements": [
+          "Select legal form and complete RCCM registration through the competent one-stop formalities route.",
+          "Obtain tax identification and complete tax existence registration before/at commencement according to CGI.",
+          "Complete employer registration and sector-specific permits; oil, mining, telecoms, finance, transport, construction and import/export activities require additional approvals."
+        ],
+        "sourceUrls": [
+          "https://www.observatoire.td/en/applications",
+          "https://www.ohada.org/en/uniform-acts/"
+        ],
+        "status": "OHADA-and-official-tax-code-service-identified-one-stop-forms-and-filing-deadlines-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts et des Domaines (DGID); Direction Générale des Douanes et Droits Indirects",
+        "primaryLaw": [
+          "General Tax Code (CGI), digital version maintained by Public Finance Observatory",
+          "Finance Law No. 008/AN/SENAT/2025 for FY2026",
+          "CEMAC tax and customs instruments"
+        ],
+        "corporateIncomeTax": {
+          "rates": null,
+          "note": "Use the official CGI digital edition and Finance Law 2026. Exact corporate income tax rates, minimum tax, withholding and incentives require article-level extraction."
+        },
+        "vat": {
+          "rates": null,
+          "thresholds": null,
+          "note": "Current VAT rates, registration threshold, returns and exemptions must be confirmed from the official CGI and Finance Law 2026; not asserted here."
+        },
+        "obligations": [
+          "The Public Finance Observatory provides an official CGI application described as a complete, up-to-date tax code with amendment alerts; this should be the reference for tax rule versioning.",
+          "Finance Law No. 008/AN/SENAT/2025 governs FY2026. It creates a special tax/customs regime for qualifying Special Economic Zone developers from 1 January 2026, with conditions including investment of at least XAF 250 million, eligible zones, a grouping/portfolio of at least five enterprises, national workforce ratio and training programme.",
+          "The 2026 SEZ regime applies only to qualifying developers and eligible activities; do not extend its benefits to every company located in an SEZ."
+        ],
+        "sourceUrls": [
+          "https://www.observatoire.td/en/applications",
+          "https://ecofinances.gouv.td/wp-content/uploads/2026/06/Loi-n008-AN-SENAT-2025-Portant-loi-de-Finances-2026-LF-2026.pdf"
+        ],
+        "status": "official-CGI-service-and-2026-finance-law-identified-general-rates-and-calendar-extraction-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authority": "Caisse Nationale de Prévoyance Sociale (CNPS Tchad) / competent social security authority; tax administration for payroll withholding",
+        "requirements": [
+          "Register employer and covered workers under national social protection law.",
+          "Calculate and remit employer/employee social contributions and payroll withholding; rates, contribution bases, ceilings, due dates and forms require current CNPS and CGI schedules.",
+          "Keep payroll registers and employee declarations, and report workplace injuries under applicable labour/social-security law."
+        ],
+        "status": "current-official-CNPS-rates-and-calendar-verification-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Chadian Labour Code (current consolidated version and amendments to be verified)",
+          "Occupational health and safety implementing regulations"
+        ],
+        "requirements": [
+          "Map written contracts, working time, leave, minimum wage, wage records, termination, foreign worker permits, collective relations, labour inspection and OHS from current consolidated law.",
+          "Sector-specific OHS controls are especially important for petroleum, mining, construction, transport and industrial activity."
+        ],
+        "status": "current-consolidated-labour-code-and-penalty-review-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal data protection and cybersecurity instruments require current primary-source verification"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not invent a national data protection authority or assume GDPR equivalence. Verify enacted data-protection statute, regulator, controller registration, cross-border transfer, breach notification and cybersecurity requirements; include telecoms/banking/health sector confidentiality rules."
+        ],
+        "status": "primary-law-and-authority-verification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "CEMAC regional AML/CFT framework and Chadian implementing legislation"
+        ],
+        "authority": "Agence Nationale d'Investigation Financière (ANIF Tchad) / current official mandate to verify",
+        "requirements": [
+          "Map CDD/KYC, beneficial-owner identification, PEP/sanctions screening, transaction monitoring, record retention, internal controls and suspicious transaction reporting for financial and designated non-financial sectors.",
+          "Confirm current CEMAC AML amendments and Chadian implementing instruments, including beneficial-owner registry obligations and deadlines."
+        ],
+        "status": "regional-framework-identified-national-current-instruments-and-sector-rules-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA AUDCIF/SYSCOHADA and company law"
+        ],
+        "requirements": [
+          "Prepare statutory accounts under OHADA standards; auditor appointment and filing/publication depend on legal form, size and regulated status.",
+          "Map statutory record retention and tax supporting-document retention from current OHADA and CGI provisions."
+        ],
+        "sourceUrls": [
+          "https://www.ohada.org/en/uniform-acts/"
+        ],
+        "status": "OHADA-framework-verified-thresholds-and-filing-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "requirements": [
+          "CEMAC Customs Code and common external tariff; import/export permits, customs declarations, valuation and origin.",
+          "Environmental assessment and permits for prescribed projects; oil, mining, water, forestry, wildlife, transport and construction have sector-specific regimes.",
+          "Special Economic Zone developer tax/customs incentives under Finance Law 2026 require the qualifying developer test and zone/activity eligibility; minimum investment condition identified as XAF 250 million."
+        ],
+        "sourceUrls": [
+          "https://ecofinances.gouv.td/wp-content/uploads/2026/06/Loi-n008-AN-SENAT-2025-Portant-loi-de-Finances-2026-LF-2026.pdf"
+        ],
+        "status": "2026-SEZ-rule-identified-customs-and-sector-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGID tax audit, reassessment, tax collection and penalties under CGI and Finance Law.",
+          "CNPS contribution recovery and employer sanctions.",
+          "Labour inspection and workplace safety enforcement.",
+          "ANIF/CEMAC AML supervisory and criminal enforcement.",
+          "Customs, environmental and sector regulators enforce licensing and border controls."
+        ],
+        "penaltyValues": null,
+        "status": "article-level-tax-labour-social-security-and-sector-penalty-matrix-pending"
+      },
+      "localisation": {
+        "administrativeLanguage": [
+          "French",
+          "Arabic"
+        ],
+        "translationStatus": "No certified English legal translation asserted."
+      },
+      "researchStatus": "in-progress",
+      "openVerificationItems": [
+        "Obtain official CGI digital text and extract current 2026 tax rates, thresholds, returns, due dates and penalties.",
+        "Parse all Finance Law 2026 amendments and SEZ implementing rules, zone map and eligibility process.",
+        "Verify company formation portal, RCCM forms, fees, beneficial-owner filing and annual obligations.",
+        "Current CNPS contribution rates, caps, due dates and forms.",
+        "Consolidated Labour Code, minimum wage, foreign worker permits, OHS and sanctions.",
+        "Data protection/cybersecurity legislation and authority status.",
+        "Current CEMAC AML text, national ANIF instruments, BO registry and sector guidance.",
+        "OHADA audit thresholds and filing/retention rules.",
+        "Province/commune permits, local fees and sector-specific environmental approvals."
+      ]
+    }
+  ],
+  "subnationalCoveragePolicy": {
+    "rule": "A state/province/region is a separate legal jurisdiction only where a binding subnational instrument or delegated local rule changes the obligation, rate, licence, filing, enforcement or deadline. Otherwise inherit national and regional (OHADA/CEMAC/EAC) rules and add local council permit/fee checklists separately.",
+    "requiredFields": [
+      "parentCountry",
+      "adminLevel",
+      "adminCode",
+      "adminName",
+      "legalInstrument",
+      "provision",
+      "subjectMatter",
+      "territorialScope",
+      "effectiveFrom",
+      "effectiveTo",
+      "issuingAuthority",
+      "enforcingAuthority",
+      "sourceUrl",
+      "sourcePublicationDate",
+      "lastVerifiedAt",
+      "verificationStatus"
+    ],
+    "fallback": "Never fabricate province-level rules. Distinguish regional supranational law from domestic national law and local administrative practice."
+  }
+}
