@@ -40,6 +40,8 @@ export const login = async (req, res, next) => {
         email: user.email,
         role: user.role,
         companyId: user.company_id,
+        preferredCountryCode: user.preferred_country_code || 'ZA',
+        preferredLocale: user.preferred_locale || 'en-ZA',
       },
       JWT_SECRET,
       { expiresIn: JWT_EXPIRY }
@@ -102,10 +104,10 @@ export const register = async (req, res, next) => {
 
     // Create user in database
     const user = await db.one(
-      `INSERT INTO users (email, password_hash, first_name, last_name, company_name, role)
-       VALUES ($1, $2, $3, $4, $5, 'admin')
-       RETURNING id, email, first_name, last_name, company_name, role`,
-      [email, hashedPassword, firstName, lastName, companyName]
+      `INSERT INTO users (email, password_hash, first_name, last_name, company_name, role, preferred_country_code, preferred_locale)
+       VALUES ($1, $2, $3, $4, $5, 'admin', $6, $7)
+       RETURNING id, email, first_name, last_name, company_name, role, preferred_country_code, preferred_locale`,
+      [email, hashedPassword, firstName, lastName, companyName, String(countryCode).toUpperCase(), locale]
     );
 
     const token = jwt.sign(
@@ -126,6 +128,8 @@ export const register = async (req, res, next) => {
         fullName: `${user.first_name} ${user.last_name}`,
         companyName: user.company_name,
         role: user.role,
+        preferredCountryCode: user.preferred_country_code || 'ZA',
+        preferredLocale: user.preferred_locale || 'en-ZA',
       },
     });
   } catch (error) {
@@ -164,8 +168,9 @@ export const getCurrentUser = async (req, res, next) => {
       throw new AppError('Unauthorized', 401);
     }
 
+    await ensurePreferenceSchema();
     const user = await db.oneOrNone(
-      'SELECT id, email, first_name, last_name, role, company_id, company_name FROM users WHERE id = $1',
+      'SELECT id, email, first_name, last_name, role, company_id, company_name, preferred_country_code, preferred_locale FROM users WHERE id = $1',
       [req.user.userId]
     );
 
@@ -179,6 +184,8 @@ export const getCurrentUser = async (req, res, next) => {
       role: user.role,
       companyId: user.company_id,
       companyName: user.company_name,
+      preferredCountryCode: user.preferred_country_code || 'ZA',
+      preferredLocale: user.preferred_locale || 'en-ZA',
     });
   } catch (error) {
     next(error);
