@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-006",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Profiles remain drafts until current consolidated official laws, commencement/effective dates, regulator guidance, subnational rules and independent reviewer sign-off are complete. Unknown values remain null; no legal rates or deadlines are inferred.",
+  "countries": [
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "currency": "LSL",
+      "officialWorkingLanguageForLegalSources": [
+        "Sesotho",
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "10 districts; community councils and urban local authorities"
+        ],
+        "legalEffect": "National tax, company, labour and social-security laws apply. District and local councils administer trading, premises, building, health and local charges.",
+        "jurisdictionCaptureRequired": [
+          "district",
+          "communityCouncil",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local authority permit and fee schedules require district/council verification."
+      },
+      "businessFormation": {
+        "authorities": [
+          "One Stop Business Facilitation Centre",
+          "Registrar of Companies",
+          "Lesotho Revenue Authority (LRA)",
+          "Lesotho National Development Corporation"
+        ],
+        "framework": [
+          "Companies Act 2011",
+          "Business licensing and investment legislation"
+        ],
+        "requirements": [
+          "Register company with Registrar and obtain required business/trading licence through the competent one-stop service.",
+          "Obtain LRA tax identification and register applicable taxes; foreign investors should confirm reserved sectors and investment approvals.",
+          "Complete employer registration with relevant social-security/pension and workers' compensation bodies.",
+          "Obtain district/local council premises and activity permits."
+        ],
+        "status": "company-and-business-licensing-framework-identified-current-filing-procedures-pending"
+      },
+      "tax": {
+        "authority": "Lesotho Revenue Authority",
+        "primaryLaw": [
+          "Income Tax Act 1993, as amended",
+          "Value Added Tax Act 2001, as amended",
+          "Customs and Excise legislation and SACU instruments",
+          "Annual Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Current rates and incentive conditions must be taken from the latest consolidated LRA statutes and Finance Act."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Do not enable a VAT rate or threshold until current LRA Act and amendments are reconciled."
+        },
+        "obligations": [
+          "Register for applicable taxes and maintain tax invoices and records.",
+          "Map corporate income tax, VAT, PAYE, withholding, fringe benefits, customs and provisional tax requirements by entity and transaction.",
+          "SACU customs tariff and origin rules apply to cross-border trade; confirm current tariff schedule.",
+          "Confirm LRA return periods, due dates, e-filing and penalties from current tax calendar."
+        ],
+        "sourceUrls": [
+          "https://www.lra.org.ls/"
+        ],
+        "status": "tax-statutes-and-current-rates-thresholds-calendar-require-primary-source-extraction"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Lesotho Revenue Authority",
+          "Public Officers Defined Contribution Pension Fund and applicable private pension arrangements"
+        ],
+        "framework": [
+          "Income Tax Act PAYE provisions",
+          "Pension and employment benefit laws; national social insurance coverage requires confirmation"
+        ],
+        "requirements": [
+          "Operate PAYE and employer payroll reporting with LRA.",
+          "Determine whether employees are covered by statutory pension, occupational scheme or employer-specific arrangement; do not assume a universal national social security contribution.",
+          "Verify contribution rates, ceilings and deadlines for applicable pension and workers' compensation schemes."
+        ],
+        "contributionRate": null,
+        "status": "national-social-insurance-coverage-and-pension-contribution-rules-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Order 1992, as amended",
+          "Labour Code (Amendment) Act 2024 and applicable wage orders",
+          "Factories Act and occupational safety rules"
+        ],
+        "requirements": [
+          "Comply with employment contract, wages, working hours, leave, termination, redundancy and labour dispute rules under current amended Labour Code.",
+          "Apply current minimum wage orders by sector and employee category.",
+          "Maintain workplace safety, accident notification, inspection and workers' compensation obligations."
+        ],
+        "status": "current-labour-code-amendments-wage-orders-and-osh-schedules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act 2011 and implementing regulations (current amendments and commencement to verify)"
+        ],
+        "authority": "National Data Protection Authority / designated regulator under Act; current institutional status to confirm",
+        "requirements": [
+          "Verify controller registration, processing principles, data-subject rights, security, breach reporting and international transfer requirements from current Act and regulations.",
+          "Confirm regulator operational status and any registration/notification rules before assigning deadlines."
+        ],
+        "status": "primary-data-protection-law-identified-regulator-and-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Money Laundering and Proceeds of Crime Act 2008, as amended",
+          "Financial Intelligence and sectoral AML regulations"
+        ],
+        "authorities": [
+          "Central Bank of Lesotho",
+          "Lesotho Financial Intelligence Unit"
+        ],
+        "requirements": [
+          "Map covered entities, CDD, UBO identification, PEP screening, record retention, internal controls and STR reporting.",
+          "Confirm company beneficial ownership filings and current FIU directives separately from customer due diligence."
+        ],
+        "status": "aml-law-and-fiu-framework-identified-current-amendments-and-ubo-filing-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2011",
+          "Applicable IFRS/IFRS for SMEs and professional accounting requirements"
+        ],
+        "requirements": [
+          "Maintain statutory books, registers and annual financial statements.",
+          "Confirm statutory audit exemptions and thresholds, filing/publication and retention by company type and size."
+        ],
+        "status": "audit-thresholds-and-annual-filing-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "SACU Customs Union and national customs law",
+          "Environment Act 2008 and sector laws"
+        ],
+        "requirements": [
+          "Apply SACU common external tariff, origin, valuation and customs procedures.",
+          "Mining, water, energy, financial services, telecom, health and tourism activities require sector permits.",
+          "Environmental assessment, water use, waste, construction and local authority permits depend on activity and site."
+        ],
+        "status": "sector-and-local-permit-schedules-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "LRA audits, reassessments, collection and penalties",
+          "Labour inspection and dispute enforcement",
+          "Central Bank/FIU AML supervision",
+          "Environmental and sector regulator enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Article-specific sanctions and appeal routes require current statute and amendment review.",
+        "status": "sanctions-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Lesotho Revenue Authority tax laws and notices",
+          "sourceUrl": "https://www.lra.org.ls/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official authority portal; obtain current consolidated Acts and Finance Act."
+        },
+        {
+          "instrument": "Labour Code and amendments",
+          "sourceUrl": "https://www.gov.ls/",
+          "sourceDate": "2024",
+          "effectiveDate": null,
+          "verification": "Official government portal; current consolidated text and commencement to retrieve."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain latest consolidated Income Tax and VAT Acts and 2026 Finance Act with rate/threshold tables.",
+        "Verify Data Protection Act commencement, regulator and cross-border transfer regulations.",
+        "Confirm current labour code amendment, wage orders and OHS rules.",
+        "Establish private-sector pension/social-security coverage and rates.",
+        "Verify AML amendments, FIU directives and company UBO filings.",
+        "Map district/local council fees and sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "currency": "LRD",
+      "officialWorkingLanguageForLegalSources": [
+        "English"
+      ],
+      "subnationalModel": {
+        "units": [
+          "15 counties; county administrations and municipalities"
+        ],
+        "legalEffect": "National corporate, tax and labour laws apply. County/municipal permits, land and environmental authorisations may vary; concession and natural-resource regimes can be project-specific.",
+        "jurisdictionCaptureRequired": [
+          "county",
+          "municipality",
+          "businessAddress",
+          "regulatedActivity",
+          "concessionArea"
+        ],
+        "subnationalRuleStatus": "County and municipal business permits and concession conditions require locality-specific review."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Liberia Business Registry",
+          "Ministry of Commerce and Industry",
+          "Liberia Revenue Authority"
+        ],
+        "framework": [
+          "Business Corporation Act (as amended)",
+          "Liberia Business Registry legislation",
+          "Investment Act of 2010"
+        ],
+        "requirements": [
+          "Register corporation/LLC and statutory company particulars through Liberia Business Registry.",
+          "Obtain tax identification and business operating licence; register with LRA and relevant employer/social-security institutions.",
+          "Foreign investment, minimum capital and reserved sectors must be checked under Investment Act and sector laws.",
+          "Complete county, municipal and environmental permissions before operations."
+        ],
+        "status": "business-registry-and-corporation-framework-identified-current-forms-and-foreign-investment-conditions-pending"
+      },
+      "tax": {
+        "authority": "Liberia Revenue Authority",
+        "primaryLaw": [
+          "Liberia Consolidated Revenue Code as amended",
+          "Tax Amendment Act of December 2024",
+          "Tax Amendment Act of December 2025",
+          "Customs and Excise laws"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "The 2025 amendment is enacted and published by LRA; obtain the consolidated 2026 Revenue Code before loading rates and tax bases."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Revenue Code VAT chapter and amendments require current consolidated reading; no VAT/GST rate or filing cadence enabled here."
+        },
+        "obligations": [
+          "LRA lists a December 2025 Tax Amendment Act and December 2024 amendments to the Revenue Code.",
+          "The December 2025 Act states it takes effect upon publication into handbills unless transitional rules provide otherwise; confirm publication date and affected sections.",
+          "Register for applicable income, goods/services, payroll, withholding, excise and customs taxes; use current LRA schedules.",
+          "Maintain tax invoices, books, withholding records and customs declarations."
+        ],
+        "sourceUrls": [
+          "https://www.lra.gov.lr/tax-laws-and-amendments/",
+          "https://revenue.lra.gov.lr/laws-issuances/"
+        ],
+        "status": "2024-and-2025-tax-amendments-identified-consolidated-code-and-effective-date-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Social Security and Welfare Corporation (NASSCORP)",
+          "Liberia Revenue Authority"
+        ],
+        "framework": [
+          "National Social Security and Welfare Corporation Act",
+          "Decent Work Act, 2015",
+          "Revenue Code payroll tax provisions"
+        ],
+        "requirements": [
+          "Register covered employers and employees with NASSCORP and remit pension/social-security contributions.",
+          "Operate payroll withholding and other statutory payroll taxes under the current Revenue Code.",
+          "Verify contribution rates, earnings ceilings, employee coverage, work injury and remittance deadlines from NASSCORP and LRA."
+        ],
+        "contributionRate": null,
+        "status": "nasscorp-rates-and-payroll-tax-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Decent Work Act, 2015",
+          "Public Health and occupational safety regulations; sector-specific safety laws"
+        ],
+        "requirements": [
+          "Comply with written employment terms, wages, working time, leave, termination, worker representation, discrimination and labour dispute provisions.",
+          "Maintain occupational safety, workplace accident reporting and workers' compensation arrangements.",
+          "Verify current regulations, wage orders, enforcement and foreign-worker rules."
+        ],
+        "status": "decent-work-act-identified-implementing-regulations-and-penalty-mapping-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "No comprehensive national personal-data protection statute verified in this research pass; cybercrime/electronic transaction rules require review"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not infer absence of privacy duties. Verify constitutional, telecom, financial confidentiality, cybercrime, consumer and sector-specific rules.",
+          "Implement prudent security and retention controls without representing them as specific statutory obligations until primary laws are confirmed."
+        ],
+        "status": "primary-data-protection-and-cyber-law-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Anti-Money Laundering, Terrorist Financing, Preventive Measures and Proceeds of Crime Act, 2021",
+          "Financial Intelligence Agency Act, 2021",
+          "Regulation No. CBL/FIA/AML/CFT/001/2026"
+        ],
+        "authorities": [
+          "Financial Intelligence Agency",
+          "Central Bank of Liberia"
+        ],
+        "requirements": [
+          "Apply 2021 AML/CFT Act and Financial Intelligence Agency Act; revised joint CBL/FIA Regulation No. 001/2026 was published in Gazette Vol. XXVI No. 39 on 11 August 2026.",
+          "Map CDD, UBO, PEP, sanctions, record keeping, internal controls, suspicious transaction reporting and risk-based supervision from 2026 regulations.",
+          "Confirm company registry beneficial ownership filing duties and current FIA reporting templates."
+        ],
+        "sourceUrls": [
+          "https://www.fialiberia.gov.lr/aml-cft-laws/",
+          "https://www.fialiberia.gov.lr/liberia-issues-revised-aml-cft-regulations-to-strengthen-fight-against-financial-crimes/"
+        ],
+        "status": "2021-aml-statutes-and-2026-joint-regulation-identified-detailed-obligation-mapping-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Business Corporation Act",
+          "Liberia Revenue Code",
+          "Applicable IFRS/IFRS for SMEs and sector rules"
+        ],
+        "requirements": [
+          "Maintain company statutory records, accounting books and annual financial statements.",
+          "Confirm audit appointment and filing requirements by legal form, regulated status, concession and size.",
+          "Check retention requirements in tax, AML and employment laws."
+        ],
+        "status": "company-audit-and-record-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Modernized Customs Code and ECOWAS Common External Tariff",
+          "Environmental Protection and Management Law",
+          "Mining and petroleum concession laws"
+        ],
+        "requirements": [
+          "Apply ECOWAS customs tariff, origin, valuation and import/export controls.",
+          "Mining, forestry, petroleum, banking, telecom, fisheries and public procurement are subject to licences/concession terms and local content obligations.",
+          "Environmental permits, impact assessments, land and community obligations depend on project and county."
+        ],
+        "status": "sector-permit-and-concession-obligations-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "LRA tax audit and revenue collection",
+          "Labour Ministry inspection and dispute enforcement",
+          "FIA/CBL AML enforcement",
+          "NASSCORP contribution recovery",
+          "Environmental and concession regulator sanctions"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty amounts loaded until the 2025 Revenue Code consolidation and 2026 AML regulation are fully mapped.",
+        "status": "article-level-sanctions-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Liberia Tax Amendment Act December 2025",
+          "sourceUrl": "https://revenue.lra.gov.lr/wp-content/uploads/2026/04/LRC-Amendment-December-2025.pdf",
+          "sourceDate": "2025-12",
+          "effectiveDate": "Upon publication into handbills unless transitional provisions differ",
+          "verification": "Official LRA-hosted Act."
+        },
+        {
+          "instrument": "LRA tax laws and amendments index",
+          "sourceUrl": "https://www.lra.gov.lr/tax-laws-and-amendments/",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official LRA index."
+        },
+        {
+          "instrument": "AML/CFT/CPF Regulation No. CBL/FIA/AML/CFT/001/2026",
+          "sourceUrl": "https://www.fialiberia.gov.lr/liberia-issues-revised-aml-cft-regulations-to-strengthen-fight-against-financial-crimes/",
+          "sourceDate": "2026-08-11",
+          "effectiveDate": "2026-08-11 Gazette publication; commencement clause to confirm",
+          "verification": "Official FIA notice."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain consolidated Revenue Code incorporating 2025 amendment and identify commencement/publication into handbills.",
+        "Confirm current CIT, GST/VAT, withholding, payroll tax, thresholds and filing dates.",
+        "Verify NASSCORP contributions, ceilings and remittance deadlines.",
+        "Map Decent Work Act rules, wage orders, OHS and work injury provisions.",
+        "Identify enacted privacy/cybersecurity legislation and regulator.",
+        "Extract 2026 AML regulation, UBO and sector-specific obligations.",
+        "Verify county licences, environmental permits and concession/local content requirements."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "currency": "LYD",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic"
+      ],
+      "subnationalModel": {
+        "units": [
+          "22 districts (shabiyat/municipalities) and municipal councils"
+        ],
+        "legalEffect": "National tax, commercial and labour laws coexist with decentralised municipal permits and differing administrative implementation. Political and institutional fragmentation can affect tax collection, licensing and enforcement by territory.",
+        "jurisdictionCaptureRequired": [
+          "municipality",
+          "district",
+          "businessAddress",
+          "competentAuthority",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "No regional tax rate variation asserted; confirm competent authority, local licence and territorial enforceability for each establishment."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Ministry of Economy and Trade",
+          "Commercial Registry",
+          "Libyan Investment Promotion Board",
+          "Tax Department"
+        ],
+        "framework": [
+          "Commercial Activity Law No. 23 of 2010",
+          "Foreign Capital Investment Law No. 5 of 1997 as amended by Law No. 7 of 2003",
+          "Company and commercial registry legislation"
+        ],
+        "requirements": [
+          "Confirm legal form and eligibility under Commercial Activity Law and current implementing regulations.",
+          "Register with the competent commercial registry and obtain tax number, trade licence and any foreign investment approval.",
+          "Foreign ownership, capital transfer, import and sector restrictions require legal and bank confirmation.",
+          "Verify the territorial authority and validity of licences in the relevant municipality and administrative jurisdiction."
+        ],
+        "sourceUrls": [
+          "https://cbl.gov.ly/en/laws/",
+          "https://mof.gov.ly/legislation/"
+        ],
+        "status": "commercial-activity-and-investment-laws-identified-current-registry-and-territorial-implementation-review-pending"
+      },
+      "tax": {
+        "authority": "Libyan Tax Department / Ministry of Finance",
+        "primaryLaw": [
+          "Income Tax Law No. 11 of 2004 and executive regulations",
+          "Income Tax Law No. 7 of 2010 and amendments (reconcile repeal/transition)",
+          "Customs Law No. 10 and implementing rules",
+          "Stamp tax legislation"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Official sources list multiple income-tax enactments (Law 11/2004 and Law 7/2010); reconcile repeal, amendments and taxpayer scope before loading rates."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "No VAT rate is enabled; current consumption tax regime and any recent amendments require official confirmation."
+        },
+        "obligations": [
+          "Tax authority lists implementing regulations for Income Tax Law 7/2010 and labour legislation; Central Bank lists Income Tax Law 11/2004, so legal succession and current operative law must be resolved.",
+          "Register with the tax authority, maintain accounting records and comply with applicable income, withholding, stamp and customs duties.",
+          "No VAT/GST should be assumed; confirm the current tax base and any replacement indirect tax before transaction treatment.",
+          "Territorial split and collection authority require transaction and location-specific review."
+        ],
+        "sourceUrls": [
+          "https://tax.gov.ly/Law2.aspx",
+          "https://mof.gov.ly/legislation/",
+          "https://cbl.gov.ly/en/laws/"
+        ],
+        "status": "conflicting-income-tax-instrument-history-and-current-regime-review-required"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Social Security Fund",
+          "Tax Department"
+        ],
+        "framework": [
+          "Social Security Law No. 13 of 1980 and amendments",
+          "Labour Relations Law No. 12 of 2010"
+        ],
+        "requirements": [
+          "Register covered workers with Social Security Fund and remit statutory contributions under current schedules.",
+          "Apply payroll tax/stamp duties and any social solidarity contributions only after current legal confirmation.",
+          "Confirm employer/employee contribution rates, wage base, ceilings, expatriate coverage, treaty relief and monthly payment deadlines."
+        ],
+        "contributionRate": null,
+        "status": "social-security-schedule-and-coverage-require-current-primary-verification"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Relations Law No. 12 of 2010",
+          "Executive Regulation No. 59 of 2010",
+          "Industrial safety legislation"
+        ],
+        "requirements": [
+          "Apply written employment, wages, hours, leave, termination, worker participation and foreign worker rules under Law 12/2010 and its regulation.",
+          "Current Civil Service Ministry sources list 2025 labour inspection procedures and 2026 contract renewal circulars; assess applicability to private employers separately.",
+          "Maintain occupational safety and accident reporting controls."
+        ],
+        "sourceUrls": [
+          "https://www.publicguardian.gov.ly/Law6.php",
+          "https://civil-service.gov.ly/Laws"
+        ],
+        "status": "labour-law-and-executive-regulation-identified-private-sector-implementation-and-current-amendments-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "No comprehensive personal-data protection statute verified in official sources reviewed; cybercrime and telecom confidentiality laws require review"
+        ],
+        "authority": null,
+        "requirements": [
+          "Do not infer that no privacy law exists; verify constitutional, banking, telecom, communications and cybercrime provisions.",
+          "Assess data transfer, government access, records localisation and sectoral confidentiality requirements before cloud processing."
+        ],
+        "status": "primary-data-protection-and-cyber-framework-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML Law No. 2 of 2005 and executive regulations",
+          "AML/CFT Law No. 1013 of 2017 and Security Council sanctions regulations"
+        ],
+        "authorities": [
+          "Libyan Financial Information Unit",
+          "Central Bank of Libya and sector supervisors"
+        ],
+        "requirements": [
+          "Central Bank and FIU legal portals list AML Law 2/2005, its executive regulation and Law 1013/2017.",
+          "Reconcile current scope, amendments, repeal/transition, CDD, UBO, PEP, sanctions, record retention and STR obligations.",
+          "Confirm company UBO register and current FIU reporting channels; account for regional operational fragmentation."
+        ],
+        "sourceUrls": [
+          "https://cbl.gov.ly/en/laws/",
+          "https://www.fiu.gov.ly/legislation-category/laws/"
+        ],
+        "status": "2005-and-2017-aml-laws-identified-consolidation-and-current-fiu-instructions-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial Activity Law No. 23 of 2010",
+          "National accounting, audit and tax recordkeeping rules"
+        ],
+        "requirements": [
+          "Maintain statutory accounting books, invoices and annual statements in the form required by the competent registry and tax authority.",
+          "Confirm auditor appointment, financial statement filing, retention and currency rules from current company and accounting legislation."
+        ],
+        "status": "accounting-and-audit-primary-text-review-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Law No. 10",
+          "Investment Law No. 9 of 2010 and Law No. 5 of 1997",
+          "Petroleum, banking, telecom, mining and environmental laws"
+        ],
+        "requirements": [
+          "Import/export requires customs classification, valuation, foreign currency and relevant permits.",
+          "Oil and gas, banking, insurance, telecom, mining and other regulated activities require sector approval and reporting.",
+          "Environmental, land, water and municipal permits vary by activity and locality; verify the controlling administration."
+        ],
+        "status": "sector-licensing-and-territorial-customs-environment-mapping-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "Tax Department assessment and collection; territorial enforcement uncertainty",
+          "Social Security Fund contribution recovery",
+          "Labour inspection and employment sanctions",
+          "Central Bank/FIU AML enforcement",
+          "Customs and sector regulator enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "Penalty and appeal rules require current consolidated legal texts and identification of the competent authority in the relevant territory.",
+        "status": "sanctions-and-territorial-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Central Bank of Libya official laws register",
+          "sourceUrl": "https://cbl.gov.ly/en/laws/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official CBL index lists Income Tax Law 11/2004, Commercial Activity Law 23/2010 and AML Law 2/2005."
+        },
+        {
+          "instrument": "Ministry of Finance legislative register",
+          "sourceUrl": "https://mof.gov.ly/legislation/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official Ministry list includes Customs Law 10 and Income Tax Law 7."
+        },
+        {
+          "instrument": "Labour Relations Law 12/2010 and Executive Regulation",
+          "sourceUrl": "https://www.publicguardian.gov.ly/Law6.php",
+          "sourceDate": "2010",
+          "effectiveDate": null,
+          "verification": "Official legal text; check subsequent changes."
+        },
+        {
+          "instrument": "AML/CFT Law 1013/2017",
+          "sourceUrl": "https://www.fiu.gov.ly/legislation-category/laws/",
+          "sourceDate": "2017",
+          "effectiveDate": null,
+          "verification": "Official FIU legal index."
+        }
+      ],
+      "verificationIssues": [
+        "Reconcile Income Tax Law 11/2004 and Law 7/2010, current amendments, rates and taxpayer scope.",
+        "Verify VAT/indirect tax status and current stamp/customs duties.",
+        "Confirm Social Security Law amendments, rates, wage base and expatriate coverage.",
+        "Review Labour Law 12/2010 and executive regulations plus current inspection circulars.",
+        "Identify personal-data/cybercrime laws and territorial applicability.",
+        "Consolidate AML Law 2/2005 and Law 1013/2017, FIU directives and UBO requirements.",
+        "Map commercial registry, accounting/audit, municipal licences and territorial enforcement."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "currency": "MGA",
+      "officialWorkingLanguageForLegalSources": [
+        "Malagasy",
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "6 provinces; 23 regions; districts and communes"
+        ],
+        "legalEffect": "National tax, company, labour and privacy laws apply, with communes administering local taxes, business permits and land/building permissions. Some sector permits and land rights are site-specific.",
+        "jurisdictionCaptureRequired": [
+          "province",
+          "region",
+          "district",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Commune-level local taxes, business permits and site approvals must be captured; national tax rates do not substitute for local fees."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Economic Development Board of Madagascar (EDBM)",
+          "Registre du Commerce et des Sociétés",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "Law No. 2003-036 on Commercial Companies, as amended",
+          "Investment Law and implementing decrees",
+          "Commercial Registry legislation"
+        ],
+        "requirements": [
+          "Register company with RCS and complete tax identification through competent registration process.",
+          "Foreign investors should confirm sector restrictions, investment incentives, foreign exchange and repatriation requirements.",
+          "Register employees with CNAPS and health/social schemes; obtain municipal and activity-specific permits.",
+          "Maintain statutory registers, annual accounts and required change filings."
+        ],
+        "status": "company-and-investment-registration-framework-identified-current-edbm-procedures-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts (DGI) and Customs Directorate",
+        "primaryLaw": [
+          "Code Général des Impôts (CGI) and Code des Procédures Fiscales",
+          "Finance Law No. 2025-021 for 2026",
+          "Annual Finance Laws and DGI circulars"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "2026 Finance Law amends the CGI including income tax regime thresholds; extract the full amended tax tables before loading rates."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Current VAT rates, thresholds and filing frequency must be transcribed from 2026 CGI and DGI notices."
+        },
+        "obligations": [
+          "Finance Law No. 2025-021 for 2026 amends the Code des Impôts; one reported threshold change concerns income-tax regime eligibility at MGA 400m and optional regime at MGA 200m, subject to full statutory text review.",
+          "Determine income tax, VAT, payroll, withholding, local taxes, customs and e-invoice requirements by taxpayer regime.",
+          "Use the current 2026 Finance Law and DGI tax calendar; do not carry forward old thresholds or filing deadlines."
+        ],
+        "sourceUrls": [
+          "https://www.mef.gov.mg/assets/vendor/ckeditor/plugins/kcfinder/upload/files/2026/janv/LOI_n%C2%B0_2025-021_VF_LFI__2026.pdf",
+          "https://www.cnlegis.gov.mg/"
+        ],
+        "status": "2026-finance-law-and-official-gazette-library-identified-full-tax-table-and-calendar-review-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Prévoyance Sociale (CNAPS)",
+          "DGI",
+          "Organismes sanitaires and occupational health services"
+        ],
+        "framework": [
+          "Social security legislation and CNAPS contribution schedules",
+          "Labour Code"
+        ],
+        "requirements": [
+          "Register employers and covered employees with CNAPS and applicable health/occupational schemes.",
+          "Withhold payroll taxes and remit employer/employee social contributions under current schedules.",
+          "Verify contribution rates, wage ceilings, family benefits, occupational injury, expatriate rules and monthly filing deadlines."
+        ],
+        "contributionRate": null,
+        "status": "cnaps-rates-and-payroll-deadlines-pending-current-schedule"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 2003-044, as amended",
+          "Occupational safety and health regulations and sectoral decrees"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, hours, leave, termination, collective relations, child labour and foreign worker permits.",
+          "Maintain workplace safety, medical surveillance, accident reporting and labour inspection requirements.",
+          "Check current minimum wage decree and sectoral rules annually."
+        ],
+        "status": "labour-code-and-osh-amendments-and-wage-orders-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 2014-038 on personal data protection",
+          "Cybersecurity and electronic communications legislation"
+        ],
+        "authority": "Commission Malagasy de l'Informatique et des Libertés (CMIL)",
+        "requirements": [
+          "Map controller/processor declarations or authorisations, data-subject rights, security, retention and international transfer conditions from Law 2014-038 and implementing decrees.",
+          "Verify current regulator powers, forms, fees, breach reporting and cross-border transfer requirements.",
+          "Apply separate cybercrime, telecom and critical infrastructure requirements."
+        ],
+        "status": "primary-data-protection-law-identified-current-implementing-rules-and-regulator-procedures-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Law No. 2018-043 and amendments",
+          "Company beneficial ownership disclosure requirements and regional standards"
+        ],
+        "authorities": [
+          "SAMIFIN (Financial Intelligence Unit)",
+          "Banky Foiben'i Madagasikara and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, beneficial-owner identification, PEP screening, record retention, STR reporting and risk-based controls by obliged entity.",
+          "Confirm current UBO register and company filing rules, including the effective date and scope of amendments."
+        ],
+        "status": "aml-statute-and-fiu-identified-ubo-register-and-current-directives-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial Companies Law",
+          "PCG 2005 Malagasy accounting plan and applicable IFRS rules for regulated entities"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual financial statements under applicable accounting framework.",
+          "Confirm statutory auditor thresholds, filing/publication, approval and retention by entity form and size."
+        ],
+        "status": "accounting-audit-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Code and COMESA/SADC trade instruments",
+          "Environment Charter and Environmental Impact Assessment Decree (MECIE)",
+          "Mining, tourism, telecom, financial and natural resource laws"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, origin, import/export permits and relevant trade agreement rules.",
+          "Mining, tourism, forestry, fisheries, telecom and financial services require sector licences.",
+          "Environmental impact assessment and permits may be required under MECIE; commune, land and water approvals depend on site."
+        ],
+        "status": "sectoral-and-environmental-permit-schedule-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI tax audit, assessment and collection",
+          "CNAPS contribution recovery",
+          "Labour inspection",
+          "CMIL data protection enforcement",
+          "SAMIFIN/FIU and sector regulator enforcement",
+          "Customs and environmental authorities"
+        ],
+        "penaltyValues": null,
+        "note": "2026 Finance Law amendments require article-level tax sanctions review; no general penalties are activated.",
+        "status": "2026-article-level-sanctions-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Finance Law No. 2025-021 for 2026",
+          "sourceUrl": "https://www.mef.gov.mg/assets/vendor/ckeditor/plugins/kcfinder/upload/files/2026/janv/LOI_n%C2%B0_2025-021_VF_LFI__2026.pdf",
+          "sourceDate": "2025-12",
+          "effectiveDate": "2026 fiscal year; article-specific commencement to verify",
+          "verification": "Official Ministry of Economy and Finance PDF."
+        },
+        {
+          "instrument": "Madagascar official Gazette and legal texts",
+          "sourceUrl": "https://www.cnlegis.gov.mg/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official Secretariat General du Gouvernement legislation and Journal Officiel portal."
+        }
+      ],
+      "verificationIssues": [
+        "Extract all 2026 CGI amendments, tax rates, regime thresholds, VAT thresholds and filing deadlines.",
+        "Verify CNAPS contributions, wage ceilings and monthly due dates.",
+        "Confirm current Labour Code amendments, minimum wage and OHS decrees.",
+        "Verify Law 2014-038 implementing decrees, CMIL powers and cross-border transfer process.",
+        "Confirm AML amendments, SAMIFIN rules and beneficial ownership filings.",
+        "Map commune-level taxes and site permits; confirm audit thresholds and retention."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "currency": "MWK",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "Chichewa"
+      ],
+      "subnationalModel": {
+        "units": [
+          "3 regions; 28 districts; city, municipal and town councils"
+        ],
+        "legalEffect": "National company, tax, labour and data laws apply. Local councils administer business licences, property rates, planning, health and local service charges; district-specific schedules vary.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "district",
+          "localAuthority",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local authority fees and business permits require district/council-specific schedules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Registrar General",
+          "Malawi Investment and Trade Centre (MITC)",
+          "Malawi Revenue Authority"
+        ],
+        "framework": [
+          "Companies Act, 2013",
+          "Investment and Export Promotion Act, 2024 (No. 6 of 2024)",
+          "Business licensing legislation"
+        ],
+        "requirements": [
+          "Register company with Registrar General and file beneficial ownership particulars where required.",
+          "Register with MRA for applicable taxes and obtain local business licence and sector permits.",
+          "Foreign investors should review Investment and Export Promotion Act 2024 and current reserved activity/incentive rules.",
+          "Register employer and eligible employees with pension/social protection schemes."
+        ],
+        "status": "companies-act-and-2024-investment-act-identified-current-registrar-and-licensing-procedures-pending"
+      },
+      "tax": {
+        "authority": "Malawi Revenue Authority",
+        "primaryLaw": [
+          "Taxation Act (Cap. 41:01)",
+          "Value Added Tax Act",
+          "Customs and Excise Act",
+          "Tax Administration Act, 2021 (Act No. 13 of 2021)",
+          "Annual Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Rates and thresholds must be transcribed from current Taxation Act and 2026 Finance Act amendments."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Current VAT rate, thresholds, exemptions and return deadlines require MRA's current Act and notices."
+        },
+        "obligations": [
+          "MRA administers income tax, PAYE, fringe benefits, presumptive tax, VAT, capital gains, dividend, non-resident, withholding, excise and customs taxes.",
+          "Tax Administration Act 2021 establishes registration, assessment, payment, enforcement and taxpayer rights framework.",
+          "Confirm current 2026 Finance Act amendments, MRA filing periods, e-filing and electronic invoicing requirements."
+        ],
+        "sourceUrls": [
+          "https://www.mra.mw/assets/upload/downloads/ATI_MANUAL.pdf",
+          "https://elibrary.rat.gov.mw/items/6e9b6d2c-5810-4541-93ad-4c581bcf49eb"
+        ],
+        "status": "tax-statutes-and-tax-administration-act-identified-current-rate-threshold-and-filing-calendar-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "National Pension Scheme Authority (NPSA)",
+          "MRA for PAYE"
+        ],
+        "framework": [
+          "Pension Act, 2011 and amendments",
+          "Taxation Act PAYE rules"
+        ],
+        "requirements": [
+          "Register eligible employers and employees with pension scheme and remit contributions under current statutory schedule.",
+          "Operate PAYE and monthly employee tax reporting; 2023 amended PAYE rules specify employer return within 14 days after month end, subject to later amendment.",
+          "Verify pension contribution rates, wage floor/ceiling, exemptions and deadlines from current NPSA guidance."
+        ],
+        "contributionRate": null,
+        "sourceUrls": [
+          "https://www.mra.mw/assets/upload/downloads/Taxation_Gvt_Notices%2C_2023.pdf"
+        ],
+        "status": "pension-rates-and-current-paye-calendar-require-verification"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Employment Act (Cap. 55:01)",
+          "Labour Relations Act",
+          "Occupational Safety, Health and Welfare Act (Cap. 55:07)",
+          "Workers Compensation Act"
+        ],
+        "requirements": [
+          "Comply with written employment, wages, hours, leave, termination, redundancy, worker representation and labour dispute provisions.",
+          "Apply workplace safety, accident reporting, inspection and workers compensation duties.",
+          "Check current minimum wage orders and sector-specific rules."
+        ],
+        "sourceUrls": [
+          "https://www.justice.gov.mw/resources/laws-and-regulations"
+        ],
+        "status": "employment-and-osh-statutes-identified-current-amendments-and-wage-orders-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act, 2024"
+        ],
+        "authority": "Data Protection Authority / designated regulator under 2024 Act; establishment and commencement instruments to confirm",
+        "requirements": [
+          "Malawi Government Acts and Laws portal lists Data Protection Act 2024.",
+          "Map lawful processing, rights, controller/processor registration, security, breach notification, DPO, cross-border transfers and regulator enforcement from full Act and commencement regulations.",
+          "Do not assume all operational provisions commenced solely from publication listing."
+        ],
+        "sourceUrls": [
+          "https://malawi.gov.mw/index.php/resources/publications/acts"
+        ],
+        "status": "2024-data-protection-act-identified-commencement-and-regulatory-implementation-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Financial Crimes Act, 2017 (as amended)",
+          "Companies Act, 2013 and beneficial ownership provisions",
+          "Anti-Money Laundering regulations and FIU directives"
+        ],
+        "authorities": [
+          "Financial Intelligence Authority",
+          "Reserve Bank of Malawi and sector supervisors"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, beneficial ownership, PEP screening, record keeping, internal controls and STR reporting.",
+          "Verify current company beneficial-owner register filing requirements and FIU directives.",
+          "Apply targeted financial sanctions and sector-specific AML rules."
+        ],
+        "status": "fia-framework-and-ubo-filing-scope-pending-current-primary-text"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act, 2013",
+          "Applicable IFRS/IFRS for SMEs and Institute of Chartered Accountants in Malawi standards"
+        ],
+        "requirements": [
+          "Maintain statutory accounting records, registers and annual financial statements.",
+          "Confirm audit exemptions/thresholds, filing/publication and record-retention periods by entity type and regulated status."
+        ],
+        "status": "audit-threshold-and-retention-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and Excise Act",
+          "Environmental Management Act, 2017",
+          "Mines and Minerals Act, 2023",
+          "Investment and Export Promotion Act, 2024"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, origin and import/export permits.",
+          "Mining, financial services, telecom, energy, health, fisheries and other regulated sectors require licences and reporting.",
+          "Environmental assessment and permits apply to prescribed projects; local councils control planning, building and trading permissions."
+        ],
+        "status": "sector-permit-and-local-authority-fee-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "MRA audits, assessments, tax penalties and collection",
+          "Registrar company filing enforcement",
+          "NPSA contribution recovery",
+          "FIA AML enforcement",
+          "Data Protection Authority enforcement",
+          "Labour, OSH, environmental and mining inspections"
+        ],
+        "penaltyValues": null,
+        "note": "Use current Tax Administration Act and sector statutes; no penalty values enabled pending article-level validation.",
+        "status": "current-sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Tax Administration Act 2021 (Act No. 13 of 2021)",
+          "sourceUrl": "https://elibrary.rat.gov.mw/items/6e9b6d2c-5810-4541-93ad-4c581bcf49eb",
+          "sourceDate": "2021-08-13",
+          "effectiveDate": null,
+          "verification": "Malawi Government e-library item."
+        },
+        {
+          "instrument": "Data Protection Act 2024",
+          "sourceUrl": "https://malawi.gov.mw/index.php/resources/publications/acts",
+          "sourceDate": "2024",
+          "effectiveDate": null,
+          "verification": "Official Malawi Government Acts and Laws portal."
+        },
+        {
+          "instrument": "MRA legislation and PAYE rules",
+          "sourceUrl": "https://www.mra.mw/assets/upload/downloads/ATI_MANUAL.pdf",
+          "sourceDate": "2024",
+          "effectiveDate": null,
+          "verification": "Official MRA manual; use current MRA notices for operational dates."
+        },
+        {
+          "instrument": "Companies, labour, environment and sector laws",
+          "sourceUrl": "https://www.justice.gov.mw/resources/laws-and-regulations",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official Ministry of Justice legal resources."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain consolidated Taxation and VAT Acts plus 2026 Finance Act rate and threshold schedules.",
+        "Verify NPSA contribution rates, wage bases and remittance deadlines.",
+        "Confirm Data Protection Act 2024 commencement, authority, regulations and cross-border transfer rules.",
+        "Verify current minimum wage orders, Employment Act amendments and OSH regulations.",
+        "Confirm FIA current AML/CFT rules and company beneficial ownership filing.",
+        "Map district/local council permits, environmental, mining and sector licences.",
+        "Confirm company audit thresholds and record-retention periods."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}
