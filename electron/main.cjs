@@ -119,6 +119,7 @@ async function startBackend() {
         PORT: String(API_PORT),
         NODE_ENV: app.isPackaged ? 'production' : 'development',
         DEMO_MODE: 'true',
+        LOG_DIR: path.join(app.getPath('userData'), 'logs'),
       },
     });
     backendProcess = child;
