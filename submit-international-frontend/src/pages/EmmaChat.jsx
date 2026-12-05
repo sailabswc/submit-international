@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { useAIStore } from '../stores/aiStore';
+import { useAuthStore } from '../stores/authStore';
 import './PageStyles.css';
 
 const SUGGESTED_QUESTIONS = [
@@ -24,6 +25,7 @@ function formatMessage(content) {
 
 export default function EmmaChat() {
   const { messages: storeMessages, loading, error, sendMessage: storeSend, fetchProviders, clearMessages } = useAIStore();
+  const user = useAuthStore((state) => state.user);
   const [input, setInput] = useState('');
   const [providerStatus, setProviderStatus] = useState(null);
   const endRef = useRef(null);
@@ -50,8 +52,8 @@ export default function EmmaChat() {
     const content = (text || input).trim();
     if (!content || loading) return;
     setInput('');
-    storeSend(content);
-  }, [input, loading, storeSend]);
+    storeSend(content, { countryCode: user?.preferredCountryCode || 'ZA', locale: user?.preferredLocale || 'en-ZA' });
+  }, [input, loading, storeSend, user?.preferredCountryCode, user?.preferredLocale]);
 
   const handleKeyDown = (e) => {
     if (e.key === 'Enter' && !e.shiftKey && input.trim()) {
