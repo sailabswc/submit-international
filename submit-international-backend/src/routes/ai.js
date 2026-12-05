@@ -68,7 +68,8 @@ router.post('/chat', async (req, res) => {
 
 async function run(req, res, prompt, outputKey) {
   try {
-    const result = await generateLocal(prompt);
+    const jurisdiction = await jurisdictionContext(req);
+    const result = await generateLocal(`${jurisdiction}\n\n${prompt}`);
     const value = outputKey === 'insights'
       ? [{ title: 'Emma-i recommendations', description: result.text, priority: 'info' }]
       : result.text;
