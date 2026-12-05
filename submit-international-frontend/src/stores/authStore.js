@@ -51,6 +51,8 @@ export const useAuthStore = create((set) => ({
         password: userData.password,
         fullName: `${userData.firstName} ${userData.lastName}`,
         companyName: userData.companyName,
+        countryCode: userData.countryCode || 'ZA',
+        locale: userData.locale || 'en-ZA',
       });
       localStorage.setItem('token', data.token);
       set({ user: data.user, isAuthenticated: true, loading: false, error: null });
@@ -60,6 +62,19 @@ export const useAuthStore = create((set) => ({
       set({ loading: false, error: errorMessage, isAuthenticated: false });
       throw error;
     }
+  },
+
+  updatePreferences: async (countryCode, locale) => {
+    if (DEMO_MODE) {
+      const user = { ...(useAuthStore.getState().user || demoUser), preferredCountryCode: countryCode, preferredLocale: locale };
+      set({ user });
+      return user;
+    }
+    const { data } = await api.put('/auth/preferences', { countryCode, locale });
+    const current = useAuthStore.getState().user || {};
+    const user = { ...current, ...data.data };
+    set({ user });
+    return user;
   },
 
   logout: () => {
