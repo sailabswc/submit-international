@@ -2,9 +2,9 @@ name: Windows desktop build
 
 on:
   push:
-    branches: [main, feature/electron-ollama-wizard]
+    branches: [main, feature/electron-ollama-wizard, feature/africa-runtime-i18n-onboarding]
   pull_request:
-    branches: [main]
+    branches: [main, feature/africa-compliance-batch-002]
   workflow_dispatch:
 
 permissions:
