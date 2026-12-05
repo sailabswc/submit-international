@@ -1,0 +1,965 @@
+{
+  "schemaVersion": "1.0.0",
+  "batch": "AFRICA-007",
+  "researchAsOf": "2026-12-05",
+  "releaseStatus": "research-in-progress",
+  "publicationPolicy": "Profiles remain drafts until consolidated official laws, commencement/effective dates, regulator guidance, subnational scope and independent legal sign-off are complete. Unknown values remain null; no legal rates or deadlines are inferred.",
+  "countries": [
+    {
+      "code": "CI",
+      "name": "Côte d’Ivoire",
+      "currency": "XOF",
+      "officialWorkingLanguageForLegalSources": [
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "14 districts including autonomous districts; regions, departments and communes"
+        ],
+        "legalEffect": "National OHADA company, tax and labour rules apply. Local authorities have statutory shares of local taxes and administer land, premises, municipal and business permits.",
+        "jurisdictionCaptureRequired": [
+          "district",
+          "region",
+          "department",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local tax allocation and municipal permits must be distinguished from national taxes; see Law 2003-489 and current local tax schedules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Centre de Promotion des Investissements en Côte d’Ivoire (CEPICI)",
+          "RCCM",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "OHADA Uniform Acts",
+          "Investment Code (Law No. 2018-646)",
+          "CEPICI one-stop shop and commercial registry"
+        ],
+        "requirements": [
+          "Register company through CEPICI and RCCM under applicable OHADA form.",
+          "Obtain tax identification and complete tax registration; obtain investment approval/incentive status where applicable.",
+          "Complete CNPS employer/employee registration and activity-specific permits.",
+          "Check municipal business licences and local charges at the establishment location."
+        ],
+        "sourceUrls": [
+          "https://www.cepici.gouv.ci/",
+          "https://www.dgi.gouv.ci/"
+        ],
+        "status": "cepici-ohada-registration-framework-identified-current-filing-and-annual-obligations-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts (DGI); Customs Directorate",
+        "primaryLaw": [
+          "Code Général des Impôts 2026",
+          "Annexe fiscale à la Loi de Finances No. 2025-987 for 2026",
+          "Tax procedure code and implementing circulars"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "DGI publishes official CGI 2026 and 2026 fiscal annex; rates and sector exemptions must be extracted from the current consolidated code before activation."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Use CGI 2026 and current annex fiscal; no VAT rate/threshold is loaded without article-level verification."
+        },
+        "obligations": [
+          "DGI portal provides CGI 2026, 2026 fiscal annex, doctrine and official bulletin.",
+          "Register and file corporate income, VAT, withholding, payroll, local taxes and customs according to taxpayer regime.",
+          "Electronic invoicing platform FNE and standardised receipt terminal (TERNE) are referenced by DGI; verify compulsory taxpayer scope, phased dates and technical requirements.",
+          "Local tax sharing and local authority charges follow Law No. 2003-489 and local schedules."
+        ],
+        "sourceUrls": [
+          "https://www.dgi.gouv.ci/",
+          "https://www.fiscalitelocale.dgi.gouv.ci/legislation.php"
+        ],
+        "status": "2026-cgi-and-fiscal-annex-identified-tax-rates-and-filing-schedule-pending-transcription"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Prévoyance Sociale (CNPS)",
+          "DGI"
+        ],
+        "framework": [
+          "Social security legislation and CNPS contribution schedules",
+          "Labour Code and payroll withholding laws"
+        ],
+        "requirements": [
+          "Register employers and employees with CNPS and comply with pension, family allowance and occupational injury branches.",
+          "Operate payroll tax withholding and monthly declarations with DGI.",
+          "Verify employer/employee rates, wage ceilings, branch-specific bases, expatriate coverage and deadlines from current CNPS schedules."
+        ],
+        "contributionRate": null,
+        "status": "cnps-contribution-schedule-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 2015-532 of 20 July 2015, as amended",
+          "Occupational health and safety and social dialogue instruments"
+        ],
+        "requirements": [
+          "Apply rules for employment contracts, wages, working time, leave, termination, collective bargaining, worker representation and foreign workers.",
+          "Maintain workplace safety, occupational medicine and accident reporting controls.",
+          "Verify current decrees, sectoral collective agreements, minimum wage and penalties."
+        ],
+        "status": "labour-code-identified-current-decrees-and-osh-rules-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 2013-450 of 19 June 2013 on protection of personal data",
+          "Cybersecurity and electronic communications laws"
+        ],
+        "authority": "Autorité de Régulation des Télécommunications/TIC de Côte d’Ivoire (ARTCI) / personal data protection authority functions under Law 2013-450",
+        "requirements": [
+          "Map controller declarations/authorisations, data-subject rights, security, transfers, retention and regulator powers from Law 2013-450 and implementing decrees.",
+          "Confirm current registration forms, cross-border transfer approvals and breach notification requirements.",
+          "Assess cybercrime and telecom obligations separately."
+        ],
+        "status": "2013-personal-data-law-identified-current-regulator-procedures-and-decrees-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "WAEMU AML/CFT uniform framework and national transposition; current law and amendments to verify",
+          "OHADA company beneficial ownership disclosure requirements"
+        ],
+        "authorities": [
+          "CENTIF-CI",
+          "BCEAO and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, beneficial owner, PEP, sanctions, record keeping, internal controls and STR duties by obliged entity.",
+          "Verify company UBO filing requirements under national implementation and RCCM processes."
+        ],
+        "status": "waemu-aml-framework-and-centif-identified-current-national-text-and-ubo-register-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA",
+          "OHADA accounting law and financial information"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual accounts under SYSCOHADA.",
+          "Determine statutory audit requirements and thresholds, filing/publication and retention by company form and size."
+        ],
+        "sourceUrls": [
+          "https://www.ohada.org/"
+        ],
+        "status": "ohada-accounting-framework-identified-audit-threshold-mapping-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "UEMOA and ECOWAS customs arrangements",
+          "Environmental Code and environmental assessment rules",
+          "Mining, petroleum, telecom, banking, insurance and sector laws"
+        ],
+        "requirements": [
+          "Apply regional customs classification, valuation, origin, transit and import/export permits.",
+          "Mining, hydrocarbons, banking, insurance, telecom, health, construction and other regulated activities require licences and reporting.",
+          "Environmental assessment, land, water and waste permits depend on project and location."
+        ],
+        "status": "sector-and-environmental-permit-schedules-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI tax audits, reassessments, penalties and collection",
+          "CNPS contribution recovery",
+          "Labour inspection",
+          "ARTCI data protection/cyber enforcement",
+          "CENTIF-CI and sector AML supervision",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "2026 tax amendments and current privacy/AML rules require article-level sanction and appeal mapping.",
+        "status": "2026-article-level-sanctions-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Code Général des Impôts 2026 and Annexe fiscale 2026",
+          "sourceUrl": "https://www.dgi.gouv.ci/",
+          "sourceDate": "2026",
+          "effectiveDate": "2026 fiscal year; article-specific dates to verify",
+          "verification": "Official DGI portal lists current CGI, fiscal annex, doctrine and bulletin."
+        },
+        {
+          "instrument": "Local government tax allocation Law No. 2003-489",
+          "sourceUrl": "https://www.fiscalitelocale.dgi.gouv.ci/legislation.php",
+          "sourceDate": "2003",
+          "effectiveDate": null,
+          "verification": "DGI fiscalité locale official legal page."
+        }
+      ],
+      "verificationIssues": [
+        "Extract all 2026 CGI and annex provisions, rates, thresholds, deadlines and penalties.",
+        "Verify FNE/TERNE electronic invoicing scope and commencement.",
+        "Obtain CNPS contribution tables and payment calendar.",
+        "Confirm Labour Code amendments, minimum wage, OHS decrees and sanctions.",
+        "Verify Law 2013-450 implementing decrees, regulator and cross-border transfer process.",
+        "Confirm current AML/CFT law, CENTIF guidance and UBO filing.",
+        "Map local authority taxes and sector/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "currency": "XOF",
+      "officialWorkingLanguageForLegalSources": [
+        "French",
+        "Bambara"
+      ],
+      "subnationalModel": {
+        "units": [
+          "19 regions and Bamako District; cercles, communes"
+        ],
+        "legalEffect": "National tax, company and labour rules apply with decentralised municipal and regional permissions, local taxes and sectoral licensing. Security conditions and administrative coverage can affect implementation by region.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "cercle",
+          "commune",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Local tax and licensing schedules require commune-level confirmation; no regional CIT rates asserted."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence pour la Promotion des Investissements (API-Mali)",
+          "RCCM",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "OHADA Uniform Acts",
+          "Investment Code and national company registration rules"
+        ],
+        "requirements": [
+          "Register legal entity through API-Mali/one-stop shop and RCCM under OHADA.",
+          "Obtain tax identification and register with DGI; complete employer registration with INPS.",
+          "Foreign investment incentives and sector approvals depend on current Investment Code and activity.",
+          "Obtain local and sector-specific permits before operations."
+        ],
+        "sourceUrls": [
+          "https://apimali.gov.ml/"
+        ],
+        "status": "ohada-api-mali-registration-framework-identified-current-fees-and-annual-filings-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts du Mali",
+        "primaryLaw": [
+          "Code Général des Impôts (CGI) and Livre de Procédures Fiscales, current consolidated edition",
+          "Annual Finance Laws",
+          "UEMOA/ECOWAS tax and customs directives"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "DGI publishes the current CGI portal; extract current CIT rates and minimum tax rules from the live code and latest Finance Law."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT rates, thresholds, exemptions and filing cadence must be confirmed from current CGI; no values enabled."
+        },
+        "obligations": [
+          "DGI portal hosts the Code Général des Impôts and current tax services; monthly tax declarations are publicly reminded by the 15th of the month, but exact tax-specific deadlines and exceptions must be checked.",
+          "Maintain accounting under UEMOA/OHADA accounting rules and register for applicable tax obligations.",
+          "Confirm e-filing, withholding, payroll, VAT, customs and annual return rules from current code and DGI calendar."
+        ],
+        "sourceUrls": [
+          "https://www.dgi.gouv.ml/",
+          "https://www.dgi.gouv.ml/CGI/"
+        ],
+        "status": "official-current-cgi-portal-identified-rate-and-tax-calendar-transcription-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Institut National de Prévoyance Sociale (INPS)",
+          "DGI for payroll withholding"
+        ],
+        "framework": [
+          "Social security legislation and INPS contribution schedules",
+          "Labour Code"
+        ],
+        "requirements": [
+          "Register employers and employees with INPS for applicable social insurance branches.",
+          "Operate salary tax withholding and payroll declarations with DGI.",
+          "Verify current employer/employee contribution rates, ceilings, accident insurance and deadlines."
+        ],
+        "contributionRate": null,
+        "status": "inps-contribution-rates-and-payroll-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code (Law No. 92-020 of 23 September 1992, as amended)",
+          "Occupational safety, health and workplace accident regulations"
+        ],
+        "requirements": [
+          "Apply employment contracts, wages, working hours, leave, termination, collective relations and foreign-worker rules.",
+          "Maintain occupational safety and health, workplace accident reporting and labour inspection controls.",
+          "Confirm current wage orders and OHS implementing regulations."
+        ],
+        "status": "labour-code-and-current-amendments-need-primary-review"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Personal data protection and cybercrime legislation; current comprehensive statute and regulator status require verification"
+        ],
+        "authority": "AMRTP / competent digital regulator; data-protection supervisory designation to verify",
+        "requirements": [
+          "Do not assume absence of data protection law. Confirm enacted privacy, telecom, cybercrime and electronic transaction rules and the competent authority.",
+          "Map registration, data-subject rights, security, breach and international transfer requirements only after primary-source review."
+        ],
+        "status": "primary-data-protection-law-and-authority-identification-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "WAEMU AML/CFT uniform framework and national transposition; current consolidated law to verify"
+        ],
+        "authorities": [
+          "CENTIF-Mali",
+          "BCEAO and sector supervisors"
+        ],
+        "requirements": [
+          "Map obliged entities, CDD, UBO, PEP, record retention, internal controls and STR reporting from current national transposition and CENTIF directives.",
+          "Confirm company UBO disclosure and registry filing rules."
+        ],
+        "status": "national-aml-law-and-beneficial-ownership-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA Uniform Acts and SYSCOHADA; UEMOA accounting regulations"
+        ],
+        "requirements": [
+          "Maintain statutory books and financial statements under applicable SYSCOHADA/UEMOA rules.",
+          "Confirm audit thresholds, filing/publication and retention requirements by entity type."
+        ],
+        "status": "ohada-accounting-framework-identified-audit-thresholds-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "UEMOA/ECOWAS customs instruments",
+          "Mining Code, Petroleum Code, Environmental and Forest laws"
+        ],
+        "requirements": [
+          "Apply ECOWAS/UEMOA customs classification, origin, valuation and import/export controls.",
+          "Mining, gold, petroleum, telecom, banking, transport, health and other regulated activities require permits and reporting.",
+          "Environmental assessment, water, forest, land and community approvals are activity and location specific."
+        ],
+        "status": "sector-and-regional-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI tax audits, assessment and recovery",
+          "INPS contribution collection",
+          "Labour inspection and employment sanctions",
+          "CENTIF and sector AML supervision",
+          "Customs, mining and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty values loaded pending current CGI and sector-law article verification.",
+        "status": "sanctions-and-appeals-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Mali DGI current CGI portal",
+          "sourceUrl": "https://www.dgi.gouv.ml/CGI/",
+          "sourceDate": "2026-12-05",
+          "effectiveDate": null,
+          "verification": "Official DGI portal with current code and tax service notices."
+        },
+        {
+          "instrument": "OHADA Uniform Acts",
+          "sourceUrl": "https://www.ohada.org/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official OHADA repository."
+        }
+      ],
+      "verificationIssues": [
+        "Extract current CGI and Finance Law amendments, rates, thresholds, deadlines and penalties.",
+        "Verify INPS contribution rates and filing calendar.",
+        "Confirm Labour Code amendments, wage orders and OHS rules.",
+        "Identify current data protection law, regulator and cross-border transfer controls.",
+        "Verify AML transposition, CENTIF instructions and UBO register requirements.",
+        "Map local authority charges and mining/environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "currency": "MRU",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic",
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "15 regions (wilayas), departments (moughataas) and communes"
+        ],
+        "legalEffect": "National tax, company and labour rules apply. Wilaya/commune authorities administer premises, land, local fees and sector permits; extractive projects have special fiscal and contractual regimes.",
+        "jurisdictionCaptureRequired": [
+          "wilaya",
+          "moughataa",
+          "commune",
+          "businessAddress",
+          "regulatedActivity",
+          "concessionArea"
+        ],
+        "subnationalRuleStatus": "No regional corporate tax rate asserted; local charges and mining/fisheries permits need locality-specific validation."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Agence de Promotion des Investissements en Mauritanie (APIM)",
+          "Guichet Unique",
+          "Registre du Commerce",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "Commercial Code",
+          "Investment Code Law No. 2012-052 and amendments",
+          "Company registration and tax registration laws"
+        ],
+        "requirements": [
+          "Register legal entity with commercial registry/one-stop shop and obtain tax identification.",
+          "Foreign investment and incentive eligibility must be confirmed with APIM and current Investment Code.",
+          "Register employer with CNSS and obtain sector, municipality and premises approvals.",
+          "Confirm annual filing and change notification obligations under current company law."
+        ],
+        "sourceUrls": [
+          "https://apim.gov.mr/"
+        ],
+        "status": "apim-and-company-registration-framework-identified-current-forms-and-investment-conditions-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts / Ministry of Finance",
+        "primaryLaw": [
+          "Code Général des Impôts and Code des Douanes",
+          "Annual Finance Laws",
+          "Mining and petroleum tax/fiscal regimes"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Obtain consolidated current CGI and 2026 Finance Law before loading CIT rates, minimum tax or special sector bases."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "VAT rates, threshold, exemptions and return periods require current official CGI and DGI calendar verification."
+        },
+        "obligations": [
+          "Register for tax and comply with income, VAT, withholding, payroll, customs and local taxes by taxpayer and sector.",
+          "Mining and petroleum tax regimes, production sharing contracts and incentives may alter ordinary tax treatment.",
+          "Use current DGI filing calendar; no statutory due dates or rates inferred from secondary sources."
+        ],
+        "status": "current-cgi-and-finance-law-primary-source-transcription-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "Caisse Nationale d'Assurance Maladie (CNAM)",
+          "DGI"
+        ],
+        "framework": [
+          "Social security and health insurance legislation",
+          "Labour Code and payroll tax provisions"
+        ],
+        "requirements": [
+          "Register covered employers and employees with CNSS and applicable health insurance scheme.",
+          "Apply payroll withholding and employer/employee contributions under current schedules.",
+          "Verify rates, contribution bases, wage ceilings, expatriate coverage and remittance due dates."
+        ],
+        "contributionRate": null,
+        "status": "cnss-cnam-rates-and-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 2004-017, as amended",
+          "Occupational safety, health and social dialogue regulations"
+        ],
+        "requirements": [
+          "Comply with employment contracts, wages, working hours, leave, termination, labour inspection and migrant-worker rules.",
+          "Apply occupational safety and accident reporting duties; mining and fisheries have additional sector-specific safety requirements.",
+          "Verify minimum wage orders, collective agreements and amendments."
+        ],
+        "status": "labour-code-and-osh-implementing-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 2017-020 on protection of personal data (current amendments and implementation to verify)",
+          "Cybercrime and electronic communications legislation"
+        ],
+        "authority": "Autorité de Protection des Données à caractère Personnel (APD) / competent regulator; current statutory name and mandate to verify",
+        "requirements": [
+          "Map controller/processor duties, rights, authorisations, security, retention and cross-border transfers from official law and implementing decrees.",
+          "Confirm regulator operational status, registration, breach reporting and transfer approval procedures."
+        ],
+        "status": "2017-data-protection-framework-reported-primary-implementation-review-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "AML/CFT Law No. 2019-017 and amendments; current consolidated text to verify"
+        ],
+        "authorities": [
+          "Cellule de Traitement des Informations Financières (CENTIF)",
+          "Central Bank of Mauritania and sector supervisors"
+        ],
+        "requirements": [
+          "Map CDD, UBO, PEP screening, records, internal controls and STR duties by obliged-entity type.",
+          "Verify national beneficial ownership register and company disclosure obligations."
+        ],
+        "status": "aml-law-centif-and-ubo-register-scope-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "OHADA does not apply; national accounting law and applicable IFRS/SME standards require confirmation"
+        ],
+        "requirements": [
+          "Identify the national accounting framework and applicable regional/international standards by legal form and sector.",
+          "Confirm statutory books, annual accounts, audit thresholds, filing and retention periods from primary law."
+        ],
+        "status": "national-accounting-framework-and-audit-rules-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Code and Arab Maghreb Union/AfCFTA trade arrangements where implemented",
+          "Mining Code, Petroleum Code, Fisheries and Environmental laws"
+        ],
+        "requirements": [
+          "Apply customs classification, valuation, origin and import/export authorisations.",
+          "Mining, oil/gas, fisheries, banking, telecom and transport require sector permits and may impose local content, royalty and environmental obligations.",
+          "Environmental assessment, coastal, water and land approvals depend on site and project."
+        ],
+        "status": "sectoral-permit-and-concession-fiscal-rules-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI tax assessment, penalties and collection",
+          "CNSS/CNAM contribution recovery",
+          "Labour inspection",
+          "CENTIF and financial-sector AML enforcement",
+          "Mining, fisheries, customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "No penalty amounts loaded pending official current statute and article-level validation.",
+        "status": "sanctions-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "APIM official investment portal",
+          "sourceUrl": "https://apim.gov.mr/",
+          "sourceDate": null,
+          "effectiveDate": null,
+          "verification": "Official investment promotion portal; retrieve current legal texts."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current consolidated CGI, 2026 Finance Law and tax filing calendar.",
+        "Verify VAT and corporate tax rates, thresholds and special sector rules.",
+        "Confirm CNSS/CNAM contribution rates and remittance deadlines.",
+        "Verify Labour Code amendments, minimum wage and OHS rules.",
+        "Confirm Law 2017-020 data protection status and APD powers.",
+        "Verify AML law, CENTIF guidance and UBO register.",
+        "Determine national accounting and audit framework (do not apply OHADA).",
+        "Map local charges and extractive/fisheries environmental permits."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "currency": "MUR",
+      "officialWorkingLanguageForLegalSources": [
+        "English",
+        "French",
+        "Mauritian Creole"
+      ],
+      "subnationalModel": {
+        "units": [
+          "9 districts and 5 municipalities; Rodrigues Regional Assembly"
+        ],
+        "legalEffect": "National tax, company, labour, data and AML law applies. Municipal/district councils and Rodrigues have local planning, trade, health and permit powers; some sector-specific licences apply.",
+        "jurisdictionCaptureRequired": [
+          "district",
+          "municipality",
+          "rodrigues",
+          "businessAddress",
+          "regulatedActivity"
+        ],
+        "subnationalRuleStatus": "Municipal and Rodrigues local authority permits/fees require separate local schedules."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Corporate and Business Registration Department (CBRD)",
+          "Economic Development Board (EDB)",
+          "Mauritius Revenue Authority (MRA)"
+        ],
+        "framework": [
+          "Companies Act 2001",
+          "Business Registration Act",
+          "Economic Development Board Act 2017"
+        ],
+        "requirements": [
+          "Incorporate/register company and business particulars with CBRD; maintain registered office and beneficial ownership information.",
+          "Register with MRA and obtain business registration card and sector licences as applicable.",
+          "Foreign investors should confirm EDB investment permits, occupation permits and incentive regime eligibility.",
+          "Comply with annual returns, financial statements and company secretarial duties."
+        ],
+        "sourceUrls": [
+          "https://companies.govmu.org/",
+          "https://www.edbmauritius.org/"
+        ],
+        "status": "company-registration-and-edb-framework-identified-current-forms-and-annual-filing-schedule-pending"
+      },
+      "tax": {
+        "authority": "Mauritius Revenue Authority",
+        "primaryLaw": [
+          "Income Tax Act 1995",
+          "Value Added Tax Act 1998",
+          "Customs Act",
+          "Finance (Miscellaneous Provisions) Act 2025 and subsequent Finance Acts"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "Current rate, partial exemption and global business rules depend on activity and regime; use current MRA consolidated law and 2026 budget guidance."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Confirm current standard rate, registration threshold, exemptions and return periods from current MRA law and notices."
+        },
+        "obligations": [
+          "Register for corporate income tax, VAT, PAYE, withholding and other taxes as applicable.",
+          "Apply current MRA filing/payment deadlines, electronic invoicing or fiscal device rules and record retention.",
+          "Financial services and global business entities have separate FSC/MRA requirements and substance tests.",
+          "Annual Finance Acts amend rates, allowances and compliance requirements."
+        ],
+        "status": "MRA-tax-statutes-identified-current-2026-rate-and-return-schedule-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Mauritius Revenue Authority",
+          "National Pensions Fund / Contribution Sociale Généralisée (CSG) administration",
+          "Ministry of Social Integration, Social Security and National Solidarity"
+        ],
+        "framework": [
+          "Social Contribution and Social Benefits Act 2021",
+          "Workers' Rights Act 2019",
+          "Income Tax PAYE rules"
+        ],
+        "requirements": [
+          "Register employers and workers for applicable CSG/social contribution and statutory benefit schemes.",
+          "Operate PAYE withholding and payroll returns with MRA.",
+          "Confirm current CSG rates, ceilings, exemptions, end-of-year adjustments and remittance deadlines for each worker category."
+        ],
+        "contributionRate": null,
+        "status": "current-csg-and-payroll-rates-and-deadlines-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Workers' Rights Act 2019",
+          "Occupational Safety and Health Act 2005",
+          "Employment Relations Act 2008"
+        ],
+        "requirements": [
+          "Comply with employment contracts, remuneration, working hours, leave, termination, severance, foreign worker permits and collective relations.",
+          "Apply workplace risk assessment, accident notification and OHS controls.",
+          "Verify current wage regulations, sectoral Remuneration Orders and amendments."
+        ],
+        "status": "principal-employment-and-osh-statutes-identified-current-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Data Protection Act 2017"
+        ],
+        "authority": "Data Protection Office / Data Protection Commissioner",
+        "requirements": [
+          "Comply with data controller/processor registration, principles, rights, security, DPO, breach and cross-border transfer requirements under Act 2017 and regulations.",
+          "Assess international transfer safeguards and any sector-specific confidentiality duties."
+        ],
+        "status": "primary-data-protection-law-identified-current-guidance-and-transfer-rules-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Financial Intelligence and Anti-Money Laundering Act 2002 (FIAMLA), as amended",
+          "Companies Act 2001 beneficial ownership provisions",
+          "Financial Crimes Commission Act 2023"
+        ],
+        "authorities": [
+          "Financial Intelligence Unit",
+          "Financial Services Commission",
+          "Bank of Mauritius"
+        ],
+        "requirements": [
+          "Apply CDD, UBO, PEP, sanctions, record retention, internal controls and suspicious transaction reporting for obliged persons.",
+          "Comply with reporting person registration and current FIAMLA regulations; FSC/BOM add sectoral rules.",
+          "Confirm Companies Act beneficial owner disclosure and registry access rules."
+        ],
+        "sourceUrls": [
+          "https://www.fscmauritius.org/regulatory-framework/legal-framework/our-enabling-laws"
+        ],
+        "status": "aml-and-company-bo-framework-identified-current-2024-amendments-and-fiu-guidance-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Companies Act 2001",
+          "Financial Reporting Act 2004",
+          "Applicable IFRS/IFRS for SMEs and FSC sector standards"
+        ],
+        "requirements": [
+          "Maintain accounting records, annual financial statements and statutory registers.",
+          "Audit and financial reporting obligations depend on company type, public interest, global business and regulated status.",
+          "Confirm annual return, financial statements filing and retention periods."
+        ],
+        "status": "company-audit-and-reporting-thresholds-pending"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs Act and trade agreements",
+          "Environment Act 2024 and environmental licensing",
+          "Financial Services Act 2007, Banking Act 2004 and sector laws"
+        ],
+        "requirements": [
+          "Apply customs declarations, tariff classification, origin, valuation and import/export licences.",
+          "Financial services, banking, insurance, securities, telecom, gaming, tourism, health and construction require sector approvals.",
+          "Environmental impact assessment, waste, coastal and planning permits are activity/site dependent."
+        ],
+        "status": "sector-and-local-authority-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "MRA audit, assessment, penalties and collection",
+          "CBRD company filing enforcement",
+          "Data Protection Commissioner enforcement",
+          "FIU/FSC/BOM AML and financial sector enforcement",
+          "Labour and environmental inspections"
+        ],
+        "penaltyValues": null,
+        "note": "Use current Finance Acts and regulator instruments for article-specific penalties and appeals.",
+        "status": "current-penalty-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "FSC Mauritius enabling laws including Companies Act 2001, FIAMLA and amendments",
+          "sourceUrl": "https://www.fscmauritius.org/regulatory-framework/legal-framework/our-enabling-laws",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Official FSC legal framework index."
+        },
+        {
+          "instrument": "Financial sector legal framework guide 2026",
+          "sourceUrl": "https://dataprotection.govmu.org/Documents/2026/Financial%20Guide%202026.pdf",
+          "sourceDate": "2026",
+          "effectiveDate": null,
+          "verification": "Government financial guide cites key national statutes."
+        }
+      ],
+      "verificationIssues": [
+        "Obtain current MRA consolidated Income Tax/VAT Acts and Finance Act 2026 rate schedules.",
+        "Verify CSG contribution rates, wage thresholds and monthly deadlines.",
+        "Confirm Workers' Rights amendments, minimum wage orders and OSH regulations.",
+        "Map Data Protection Act registration, breach and international transfer rules.",
+        "Verify FIAMLA 2024 amendments, FIU reporting person requirements and UBO registry.",
+        "Confirm annual filing, audit and retention rules for each entity category.",
+        "Map municipal/Rodrigues permits and environmental licences."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "currency": "MAD",
+      "officialWorkingLanguageForLegalSources": [
+        "Arabic",
+        "Amazigh",
+        "French"
+      ],
+      "subnationalModel": {
+        "units": [
+          "12 regions; 75 provinces/prefectures; communes"
+        ],
+        "legalEffect": "National company, tax, labour, privacy and AML law applies. Regions and communes administer local taxes, land use, planning, building, public health and local economic permits; special zones have distinct regimes.",
+        "jurisdictionCaptureRequired": [
+          "region",
+          "provincePrefecture",
+          "commune",
+          "businessAddress",
+          "regulatedActivity",
+          "specialZone"
+        ],
+        "subnationalRuleStatus": "Local tax, urban planning and business permit requirements must be modelled by commune and zone."
+      },
+      "businessFormation": {
+        "authorities": [
+          "Centres Régionaux d'Investissement (CRI)",
+          "Office Marocain de la Propriété Industrielle et Commerciale (OMPIC)",
+          "Direction Générale des Impôts"
+        ],
+        "framework": [
+          "Law No. 17-95 on sociétés anonymes",
+          "Law No. 5-96 on other commercial companies",
+          "Investment Charter Law No. 03-22"
+        ],
+        "requirements": [
+          "Register company through CRI/OMPIC and obtain commercial register, tax identification and professional tax registration.",
+          "Complete social-security registration with CNSS when employing staff and register with tax authorities.",
+          "Foreign investment and incentives must comply with Investment Charter and sectoral conditions.",
+          "Obtain commune business, premises and sector licences."
+        ],
+        "sourceUrls": [
+          "https://www.ompic.ma/",
+          "https://www.finances.gov.ma/"
+        ],
+        "status": "cri-ompic-and-company-laws-identified-current-filing-and-investment-incentive-procedures-pending"
+      },
+      "tax": {
+        "authority": "Direction Générale des Impôts (DGI) and Administration des Douanes et Impôts Indirects",
+        "primaryLaw": [
+          "Code Général des Impôts 2026",
+          "Finance Law No. 50-25 for 2026, promulgated by Dahir No. 1-25-67 of 10 December 2025",
+          "Tax procedures and customs code"
+        ],
+        "corporateIncomeTax": {
+          "rate": null,
+          "note": "CGI 2026 includes changes under Finance Law 50-25; corporate rates and phased schedules must be transcribed from current code."
+        },
+        "vat": {
+          "standardRate": null,
+          "note": "Current VAT rates, transition rules and sector exceptions require current CGI 2026 extraction."
+        },
+        "obligations": [
+          "DGI published the 2026 CGI updated for Finance Law No. 50-25; it covers IS, IR, VAT, registration duties, tax procedures, controls, disputes and sanctions.",
+          "Use current CGI for corporate tax, VAT, withholding, payroll, solidarity contributions and filing dates.",
+          "Employers must submit annual salary declarations before 1 March under CGI Article 79; verify current article text and any electronic filing requirements.",
+          "Customs, transfer pricing, withholding and local business taxes require taxpayer and transaction-specific analysis."
+        ],
+        "sourceUrls": [
+          "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf",
+          "https://maroc.ma/fr/actualites/la-dgi-publie-ledition-2026-du-code-general-des-impots"
+        ],
+        "status": "2026-cgi-and-finance-law-identified-rate-schedule-and-deadline-by-taxpayer-mapping-pending"
+      },
+      "payrollAndSocialSecurity": {
+        "authorities": [
+          "Caisse Nationale de Sécurité Sociale (CNSS)",
+          "DGI",
+          "Caisse Marocaine des Retraites and other pension schemes"
+        ],
+        "framework": [
+          "Social Security Code and CNSS regulations",
+          "Labour Code Law No. 65-99",
+          "Income Tax Code 2026"
+        ],
+        "requirements": [
+          "Register employers and employees with CNSS and declare wages and statutory contributions.",
+          "Operate payroll withholding and annual employee salary reporting; CGI Article 79 requires annual salary statement before 1 March.",
+          "Verify current employer/employee contribution rates, ceilings, family benefits, AMO health coverage, pension and accident branches."
+        ],
+        "contributionRate": null,
+        "status": "cnss-and-amo-rates-and-monthly-declaration-calendar-pending"
+      },
+      "employmentAndOhs": {
+        "framework": [
+          "Labour Code Law No. 65-99",
+          "Occupational health and safety and workplace accident regulations"
+        ],
+        "requirements": [
+          "Comply with written employment contracts, wages, hours, leave, termination, collective relations, foreign workers and labour inspection.",
+          "Maintain workplace health and safety, occupational medicine, accident notification and compensation obligations.",
+          "Verify current minimum wage rates (SMIG/SMAG), sector orders and amendments."
+        ],
+        "status": "labour-code-and-current-wage-orders-and-osh-regulations-pending"
+      },
+      "dataProtectionAndCyber": {
+        "framework": [
+          "Law No. 09-08 on protection of individuals with regard to personal data",
+          "Law No. 05-20 on cybersecurity and implementing instruments"
+        ],
+        "authority": "Commission Nationale de contrôle de la protection des Données à caractère Personnel (CNDP)",
+        "requirements": [
+          "Comply with CNDP declarations/authorisations, data subject rights, security, processor contracts and transfer abroad approval requirements.",
+          "Assess Law 05-20 cybersecurity obligations for critical infrastructure and regulated entities.",
+          "Verify CNDP current forms, cross-border transfer approvals and breach notification requirements."
+        ],
+        "status": "primary-data-and-cyber-laws-identified-current-cndp-procedures-pending"
+      },
+      "amlAndBeneficialOwnership": {
+        "framework": [
+          "Law No. 43-05 on AML/CFT, as amended",
+          "Companies law and beneficial ownership registry regulations"
+        ],
+        "authorities": [
+          "Autorité Nationale du Renseignement Financier (ANRF)",
+          "Bank Al-Maghrib and sector regulators"
+        ],
+        "requirements": [
+          "Map CDD, UBO identification, PEP, sanctions, record retention, internal controls and STR reporting by obliged entity.",
+          "Confirm current beneficial ownership declaration and update obligations at OMPIC/competent register.",
+          "Financial sector entities follow Bank Al-Maghrib and other regulator directives."
+        ],
+        "status": "aml-framework-and-anrf-identified-current-ubo-register-and-sector-directives-pending"
+      },
+      "accountingAuditAndRecords": {
+        "framework": [
+          "Commercial companies laws",
+          "General Accounting Code (CGNC) and IFRS where applicable",
+          "Chartered Accountants Act and sector reporting"
+        ],
+        "requirements": [
+          "Maintain statutory books and annual accounts under CGNC or applicable sector/IFRS rules.",
+          "Audit requirements depend on legal form, turnover, regulated status and group criteria; confirm statutory thresholds and filing deadlines.",
+          "Retain tax, accounting, employment and AML records for the prescribed periods."
+        ],
+        "status": "accounting-and-audit-thresholds-and-retention-require-primary-mapping"
+      },
+      "sectorCustomsEnvironment": {
+        "framework": [
+          "Customs and indirect tax code",
+          "Law No. 12-03 on environmental impact studies and Law No. 49-17 environmental assessment",
+          "Sector laws and free-zone rules"
+        ],
+        "requirements": [
+          "Apply customs declarations, tariff classification, valuation, origin and import/export permits.",
+          "Banking, insurance, telecom, energy, mining, health, tourism, transport and industrial activities require sector approvals.",
+          "Environmental impact assessment, water, waste, emissions, coastal and land permits depend on activity and location."
+        ],
+        "status": "sector-licence-and-environmental-permit-matrix-pending"
+      },
+      "enforcementAndPenalties": {
+        "mechanisms": [
+          "DGI audit, assessment, penalties, late interest, collection and tax litigation",
+          "CNSS contribution recovery",
+          "Labour inspection and employment sanctions",
+          "CNDP and cybersecurity regulator enforcement",
+          "ANRF and sector AML supervision",
+          "Customs and environmental enforcement"
+        ],
+        "penaltyValues": null,
+        "note": "CGI 2026 contains sanctions and procedures; exact penalty bases and amounts must be linked to each provision and effective date.",
+        "status": "2026-cgi-article-level-sanctions-and-appeal-matrix-pending"
+      },
+      "sourceRegister": [
+        {
+          "instrument": "Morocco Code Général des Impôts 2026 and Finance Law 50-25",
+          "sourceUrl": "https://www.finances.gov.ma/Publication/dgi/2025/CGI-2026-FR.pdf",
+          "sourceDate": "2025-12-10",
+          "effectiveDate": "2026 fiscal year; article-specific dates to verify",
+          "verification": "Official Ministry of Finance DGI-hosted consolidated code."
+        },
+        {
+          "instrument": "DGI publication of CGI 2026",
+          "sourceUrl": "https://maroc.ma/fr/actualites/la-dgi-publie-ledition-2026-du-code-general-des-impots",
+          "sourceDate": "2025-12-31",
+          "effectiveDate": "2026 fiscal year",
+          "verification": "Official Government of Morocco news item."
+        }
+      ],
+      "verificationIssues": [
+        "Transcribe all CGI 2026 and Finance Law 50-25 rate, threshold, filing, penalty and commencement changes.",
+        "Verify CNSS/AMO contribution rates, ceilings and due dates.",
+        "Confirm current SMIG/SMAG and labour/OHS regulations.",
+        "Verify CNDP declarations, authorisations, transfer approvals and cyber obligations.",
+        "Confirm ANRF AML rules and beneficial ownership register filing/update requirements.",
+        "Map local commune taxes, permits, free-zone and sector/environmental requirements."
+      ],
+      "coverageStatus": "draft-researched-profile-not-production-verified"
+    }
+  ]
+}
