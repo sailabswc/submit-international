@@ -92,6 +92,9 @@ export const register = async (req, res, next) => {
       throw new AppError('Invalid email format', 400);
     }
 
+    if (!/^[A-Z]{2}$/.test(String(countryCode).toUpperCase())) throw new AppError('A valid ISO country code is required', 400);
+    if (!/^[a-z]{2,3}(?:-[A-Z]{2})?$/.test(locale)) throw new AppError('A valid BCP-47 locale is required', 400);
+
     // Check if user already exists
     const existingUser = await db.oneOrNone('SELECT id FROM users WHERE email = $1', [email]);
     if (existingUser) throw new AppError('Email already registered', 409);
