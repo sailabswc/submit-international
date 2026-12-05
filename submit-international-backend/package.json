@@ -11,7 +11,9 @@
     "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage",
     "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
     "lint": "eslint src",
-    "migrate": "node scripts/migrate.js"
+    "migrate": "node scripts/migrate.js",
+    "sync:africa-compliance": "node scripts/sync-africa-compliance-profiles.js",
+    "report:africa-compliance": "node scripts/build-africa-research-report.js"
   },
   "dependencies": {
     "axios": "^1.6.0",

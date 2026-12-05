@@ -1,28 +1,9 @@
 import { Router } from 'express';
-import { readFile } from 'node:fs/promises';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { africanJurisdictions, languageCatalogue, southAfricanOfficialLanguages } from '../data/africa-catalogue.js';
+import { getAllCountryProfileEntries, getComplianceBatch, getCountryProfile } from '../services/africaComplianceCatalogue.js';
 
 const router = Router();
-const dataDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../data/compliance');
-const batchCache = new Map();
 const batchIds = Array.from({ length: 11 }, (_, index) => String(index + 1).padStart(3, '0'));
-
-async function getBatch(id) {
-  if (!batchIds.includes(id)) throw new Error(`Unknown compliance batch: ${id}`);
-  if (!batchCache.has(id)) {
-    const pending = readFile(path.join(dataDir, `africa-batch-${id}.json`), 'utf8').then(JSON.parse);
-    batchCache.set(id, pending);
-    pending.catch(() => batchCache.delete(id));
-  }
-  return batchCache.get(id);
-}
-
-async function getAllProfiles() {
-  const batches = await Promise.all(batchIds.map(getBatch));
-  return batches.flatMap((batch) => Array.isArray(batch.countries) ? batch.countries : []);
-}
 
 router.get('/countries', (_req, res) => res.json({
   success: true, total: africanJurisdictions.length, data: africanJurisdictions,
@@ -41,12 +22,12 @@ router.get('/languages', (_req, res) => res.json({
 
 for (const id of batchIds) {
   router.get(`/compliance/batches/${id}`, async (_req, res, next) => {
-    try { return res.json({ success: true, data: await getBatch(id) }); } catch (error) { return next(error); }
+    try { return res.json({ success: true, data: await getComplianceBatch(id) }); } catch (error) { return next(error); }
   });
   router.get(`/countries/:code/compliance-batch-${id}`, async (req, res, next) => {
     try {
       const code = String(req.params.code || '').toUpperCase();
-      const batch = await getBatch(id);
+      const batch = await getComplianceBatch(id);
       const country = batch.countries.find((item) => item.code === code);
       if (!country) return res.status(404).json({ success: false, error: `Research profile not found in batch ${id}` });
       return res.json({ success: true, data: country });
@@ -56,10 +37,30 @@ for (const id of batchIds) {
 router.get('/countries/:code/compliance', async (req, res, next) => {
   try {
     const code = String(req.params.code || '').toUpperCase();
-    const batch = await getBatch('001');
-    const country = batch.countries.find((item) => item.code === code);
-    if (!country) return res.status(404).json({ success: false, error: 'Published research profile not found' });
-    return res.json({ success: true, data: country });
+    const catalogue = africanJurisdictions.find((item) => item.code === code);
+    if (!catalogue) return res.status(404).json({ success: false, error: 'Jurisdiction not found' });
+    if (code === 'ZA') {
+      return res.json({ success: true, data: {
+        catalogue,
+        profile: null,
+        source: 'existing-south-africa-baseline',
+        runtimeStatus: 'existing-south-african-modules',
+      } });
+    }
+    const entry = await getCountryProfile(code);
+    if (!entry) return res.status(404).json({ success: false, error: 'Research profile not found' });
+    return res.json({ success: true, data: {
+      catalogue,
+      profile: entry.profile,
+      source: process.env.AFRICA_COMPLIANCE_PROFILE_STORAGE === 'postgres'
+        ? 'postgres-reference-profile'
+        : `research-batch-${entry.batchId}`,
+      researchAsOf: entry.researchAsOf,
+      sourceHash: entry.sourceHash,
+      publicationStatus: entry.profile.coverageStatus || entry.profile.researchStatus || entry.batchReleaseStatus,
+      runtimeStatus: 'research-only',
+      note: 'Research profile only. Verify each obligation against current official sources before operational reliance.',
+    } });
   } catch (error) { return next(error); }
 });
 router.get('/runtime/:code', async (req, res, next) => {
@@ -71,21 +72,39 @@ router.get('/runtime/:code', async (req, res, next) => {
       catalogue, profile: null, source: 'existing-south-africa-baseline',
       note: 'Existing South African compliance modules remain authoritative and unchanged.',
     } });
-    const profiles = await getAllProfiles();
-    const profile = profiles.find((item) => item.code === code) || null;
+    const entry = await getCountryProfile(code);
+    const profile = entry?.profile || null;
     return res.json({ success: true, data: {
-      catalogue, profile, source: profile ? 'research-profile' : 'catalogue-only',
-      publicationStatus: profile?.coverageStatus || catalogue.legalContentStatus,
+      catalogue,
+      profile,
+      source: profile
+        ? process.env.AFRICA_COMPLIANCE_PROFILE_STORAGE === 'postgres' ? 'postgres-reference-profile' : 'research-profile'
+        : 'catalogue-only',
+      researchAsOf: entry?.researchAsOf || null,
+      publicationStatus: profile?.coverageStatus || profile?.researchStatus || catalogue.legalContentStatus,
       runtimeStatus: 'research-only',
       note: 'Research profile only. Verify all legal obligations against current official sources before operational reliance.',
     } });
   } catch (error) { return next(error); }
 });
-router.get('/coverage', (_req, res) => res.json({
-  success: true, africaCountryCount: africanJurisdictions.length,
-  southAfricaBaseline: 'existing-content-requires-regression-review',
-  researchPending: africanJurisdictions.filter((item) => item.coverageStatus === 'research-pending').length,
-  researchedDraftProfiles: africanJurisdictions.filter((item) => item.legalContentStatus === 'draft-researched-profile-not-production-verified').length,
-  languageCatalogueCount: languageCatalogue.length, publishedNonSouthAfricanLegalModules: 0,
-}));
+router.get('/coverage', async (_req, res, next) => {
+  try {
+    const entries = await getAllCountryProfileEntries();
+    const productionVerified = entries.filter((entry) => (
+      entry.profile.coverageStatus === 'production-verified'
+      || entry.profile.legalContentStatus === 'production-verified'
+    )).length;
+    return res.json({
+      success: true,
+      africaCountryCount: africanJurisdictions.length,
+      nonSouthAfricanProfileCount: entries.length,
+      southAfricaBaseline: 'existing-content-requires-regression-review',
+      researchPending: entries.length - productionVerified,
+      researchedDraftProfiles: entries.length - productionVerified,
+      productionVerifiedProfiles: productionVerified,
+      languageCatalogueCount: languageCatalogue.length,
+      publishedNonSouthAfricanLegalModules: 0,
+    });
+  } catch (error) { return next(error); }
+});
 export default router;
