@@ -507,7 +507,7 @@ export const languageCatalogue = [
     "scope": "South Africa and multiple African states",
     "classification": "official-or-administrative",
     "script": "Latn",
-    "translationStatus": "partial-core-ui-translated-not-legal-reviewed",
+    "translationStatus": "source-language",
     "legalTranslationRequired": true
   },
   {
