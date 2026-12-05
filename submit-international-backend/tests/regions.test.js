@@ -1,0 +1,37 @@
+import { afterAll, beforeAll, describe, expect, it } from '@jest/globals';
+import express from 'express';
+import request from 'supertest';
+import regionsRouter from '../src/routes/regions.js';
+
+const originalStorage = process.env.AFRICA_COMPLIANCE_PROFILE_STORAGE;
+const app = express();
+app.use('/api/regions', regionsRouter);
+
+beforeAll(() => {
+  delete process.env.AFRICA_COMPLIANCE_PROFILE_STORAGE;
+});
+
+afterAll(() => {
+  if (originalStorage === undefined) delete process.env.AFRICA_COMPLIANCE_PROFILE_STORAGE;
+  else process.env.AFRICA_COMPLIANCE_PROFILE_STORAGE = originalStorage;
+});
+
+describe('Africa compliance profile API', () => {
+  it('serves a country profile from the final data batch', async () => {
+    const response = await request(app).get('/api/regions/countries/ZW/compliance');
+
+    expect(response.status).toBe(200);
+    expect(response.body.data.profile.name).toBe('Zimbabwe');
+    expect(response.body.data.source).toBe('research-batch-011');
+    expect(response.body.data.runtimeStatus).toBe('research-only');
+  });
+
+  it('reports the actual draft coverage instead of zero pending profiles', async () => {
+    const response = await request(app).get('/api/regions/coverage');
+
+    expect(response.status).toBe(200);
+    expect(response.body.nonSouthAfricanProfileCount).toBe(53);
+    expect(response.body.researchPending).toBe(53);
+    expect(response.body.publishedNonSouthAfricanLegalModules).toBe(0);
+  });
+});

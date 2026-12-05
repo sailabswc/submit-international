@@ -80,4 +80,23 @@ The installer is written to `release\\`. The build installs backend/frontend dep
 - Ollama Cloud authorization, secure cloud credential storage, and persistent AI provider preferences are not implemented. No cloud fallback is enabled.
 - Windows installer compilation and clean-machine acceptance tests must pass before calling this a customer-ready release. GitHub Actions build output is a test artifact, not a signed production release.
 
+## Africa compliance research and reference data
+
+The 54-jurisdiction catalogue contains the existing South African module baseline plus 53 non-South-African research profiles in `submit-international-backend/src/data/compliance/africa-batch-001.json` through `africa-batch-011.json`. Generate the country-by-country research index and four-pass execution plan with:
+
+```cmd
+npm run report:africa-compliance --prefix submit-international-backend
+```
+
+The report is written to `docs/AFRICA_COMPLIANCE_RESEARCH_AND_EXECUTION_PLAN.md`. It reproduces the existing profile findings, source URLs, and open verification gaps; it does not refresh or independently validate linked laws. All 53 non-South-African profiles remain research-only and are not yet normalized into exactly ten verified obligation records each. The ten minimum obligation slots are a research scaffold, not activated filing duties.
+
+When PostgreSQL is configured, apply the migrations and seed versioned copies of all 53 research profiles:
+
+```cmd
+npm run migrate --prefix submit-international-backend
+npm run sync:africa-compliance --prefix submit-international-backend
+```
+
+The source JSON remains the research authoring format. Set `AFRICA_COMPLIANCE_PROFILE_STORAGE=postgres` only after migration and sync to make country-profile API and Emma-i lookups use the persisted PostgreSQL snapshot. The AI and APIs continue to label these profiles as unverified. Current AI grounding is limited to country selection and keyword-selected profile topics; embeddings/vector search, live official-source retrieval, and user-document-grounded compliance evaluation are not implemented. Government filing connectors and automated submissions are not available until each authority publishes a supported interface and the relevant authentication, consent, legal review, and audit controls are implemented.
+
 Local AI output is assistive and must not be treated as legal advice, proof of compliance, or an authoritative statement of current filing requirements. Cloud inference is not enabled as an automatic fallback.
