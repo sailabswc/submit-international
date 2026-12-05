@@ -20,6 +20,7 @@ import Integrations from './pages/Integrations';
 import WhatsAppAlerts from './pages/WhatsAppAlerts';
 import IndustryIntel from './pages/IndustryIntel';
 import Settings from './pages/Settings';
+import AfricaExpansion from './pages/AfricaExpansion';
 import { useAuthStore } from './stores/authStore';
 import { startUpdateCheck } from './services/updateService';
 import './App.css';
@@ -29,14 +30,10 @@ function App() {
   const fetchUser = useAuthStore((state) => state.fetchUser);
   const [updateAvailable, setUpdateAvailable] = useState(false);
 
-  // Recover session on app load
   useEffect(() => {
-    if (localStorage.getItem('token') && !isAuthenticated) {
-      fetchUser();
-    }
+    if (localStorage.getItem('token') && !isAuthenticated) fetchUser();
   }, []);
 
-  // Poll for new builds every 60s
   useEffect(() => {
     const stop = startUpdateCheck(() => setUpdateAvailable(true));
     return stop;
@@ -47,18 +44,9 @@ function App() {
       {updateAvailable && <UpdateBanner />}
       <Toaster position="top-right" />
       <Routes>
-        {/* Public Routes */}
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
-
-        {/* Protected Routes */}
-        <Route
-          element={
-            <ProtectedRoute>
-              <MainLayout />
-            </ProtectedRoute>
-          }
-        >
+        <Route element={<ProtectedRoute><MainLayout /></ProtectedRoute>}>
           <Route path="/" element={<Dashboard />} />
           <Route path="/compliance/*" element={<CompliancePage />} />
           <Route path="/vault" element={<VaultPage />} />
@@ -72,10 +60,9 @@ function App() {
           <Route path="/whatsapp-alerts" element={<WhatsAppAlerts />} />
           <Route path="/industry-intel" element={<IndustryIntel />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/africa-expansion" element={<AfricaExpansion />} />
           <Route path="/admin/*" element={<AdminPanel />} />
         </Route>
-
-        {/* Catch all - redirect to dashboard if authenticated, login otherwise */}
         <Route path="*" element={<Navigate to={isAuthenticated ? '/' : '/login'} replace />} />
       </Routes>
     </BrowserRouter>
