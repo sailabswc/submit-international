@@ -14,6 +14,7 @@ const complianceBatch005Path = path.resolve(__dirname, '../data/compliance/afric
 const complianceBatch006Path = path.resolve(__dirname, '../data/compliance/africa-batch-006.json');
 const complianceBatch007Path = path.resolve(__dirname, '../data/compliance/africa-batch-007.json');
 const complianceBatch008Path = path.resolve(__dirname, '../data/compliance/africa-batch-008.json');
+const complianceBatch009Path = path.resolve(__dirname, '../data/compliance/africa-batch-009.json');
 let complianceBatch001Promise;
 let complianceBatch002Promise;
 let complianceBatch003Promise;
@@ -22,6 +23,7 @@ let complianceBatch005Promise;
 let complianceBatch006Promise;
 let complianceBatch007Promise;
 let complianceBatch008Promise;
+let complianceBatch009Promise;
 const getComplianceBatch001 = () => {
   if (!complianceBatch001Promise) {
     complianceBatch001Promise = readFile(complianceBatchPath, 'utf8').then((raw) => JSON.parse(raw));
@@ -31,6 +33,10 @@ const getComplianceBatch001 = () => {
 const getComplianceBatch003 = () => {
   if (!complianceBatch003Promise) complianceBatch003Promise = readFile(complianceBatch003Path, 'utf8').then((raw) => JSON.parse(raw));
   return complianceBatch003Promise;
+};
+const getComplianceBatch009 = () => {
+  if (!complianceBatch009Promise) complianceBatch009Promise = readFile(complianceBatch009Path, 'utf8').then((raw) => JSON.parse(raw));
+  return complianceBatch009Promise;
 };
 const getComplianceBatch008 = () => {
   if (!complianceBatch008Promise) complianceBatch008Promise = readFile(complianceBatch008Path, 'utf8').then((raw) => JSON.parse(raw));
@@ -125,6 +131,20 @@ router.get('/countries/:code/compliance', async (req, res, next) => {
 });
 
 
+router.get('/compliance/batches/009', async (_req, res, next) => {
+  try { return res.json({ success: true, data: await getComplianceBatch009() }); }
+  catch (error) { return next(error); }
+});
+router.get('/countries/:code/compliance-batch-009', async (req, res, next) => {
+  try {
+    const code = String(req.params.code || '').toUpperCase();
+    const batch = await getComplianceBatch009();
+    const country = batch.countries.find((item) => item.code === code);
+    if (!country) return res.status(404).json({ success: false, error: 'Research profile not found in batch 009' });
+    return res.json({ success: true, data: country });
+  } catch (error) { return next(error); }
+});
+
 router.get('/compliance/batches/008', async (_req, res, next) => {
   try { return res.json({ success: true, data: await getComplianceBatch008() }); }
   catch (error) { return next(error); }
@@ -215,8 +235,8 @@ router.get('/runtime/:code', async (req, res, next) => {
     const catalogue = africanJurisdictions.find((item) => item.code === code);
     if (!catalogue) return res.status(404).json({ success: false, error: 'Jurisdiction not found' });
     if (code === 'ZA') return res.json({ success: true, data: { catalogue, profile: null, source: 'existing-south-africa-baseline', note: 'Existing South African compliance modules remain authoritative and unchanged.' } });
-    const [one, two, three, four, five, six, seven, eight] = await Promise.all([getComplianceBatch001(), getComplianceBatch002(), getComplianceBatch003(), getComplianceBatch004(), getComplianceBatch005(), getComplianceBatch006(), getComplianceBatch007(), getComplianceBatch008()]);
-    const profile = [...one.countries, ...two.countries, ...three.countries, ...four.countries, ...five.countries, ...six.countries, ...seven.countries, ...eight.countries].find((item) => item.code === code) || null;
+    const [one, two, three, four, five, six, seven, eight, nine] = await Promise.all([getComplianceBatch001(), getComplianceBatch002(), getComplianceBatch003(), getComplianceBatch004(), getComplianceBatch005(), getComplianceBatch006(), getComplianceBatch007(), getComplianceBatch008(), getComplianceBatch009()]);
+    const profile = [...one.countries, ...two.countries, ...three.countries, ...four.countries, ...five.countries, ...six.countries, ...seven.countries, ...eight.countries, ...nine.countries].find((item) => item.code === code) || null;
     return res.json({ success: true, data: { catalogue, profile, source: profile ? 'research-profile' : 'catalogue-only', publicationStatus: profile?.coverageStatus || catalogue.legalContentStatus, note: profile ? 'Research profile only. Verify every legal obligation against current official sources before operational reliance.' : 'No country compliance profile is currently available.' } });
   } catch (error) { return next(error); }
 });
